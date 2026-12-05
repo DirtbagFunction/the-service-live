@@ -27,4 +27,5 @@ th{background:#f1efe8}
 .finding dt{font:700 13px system-ui,sans-serif;color:var(--dim);text-transform:uppercase;letter-spacing:.04em;margin-top:10px}
 .finding dd{margin:2px 0 0}
 footer{margin-top:44px;border-top:1px solid var(--line);padding-top:14px;color:var(--dim);font:14px/1.5 system-ui,sans-serif}
+footer p{margin:0 0 6px;max-width:none}
 @media print{header.site,footer{display:none}body{background:#fff}}
