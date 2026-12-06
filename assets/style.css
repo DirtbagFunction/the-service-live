@@ -29,6 +29,6 @@ th{background:#f1efe8}
 footer{margin-top:44px;border-top:1px solid var(--line);padding-top:14px;color:var(--dim);font:14px/1.5 system-ui,sans-serif}
 footer p{margin:0 0 6px;max-width:none}
 @media print{header.site,footer{display:none}body{background:#fff}}
-.mailhold{position:relative;overflow:hidden;display:inline-block;padding:1px 10px;border:1px dashed var(--accent);border-radius:6px;background:transparent;color:var(--accent);font:inherit;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:none}
-.mailhold .mh-fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--line)}
-.mailhold .mh-label{position:relative}
+.mailhold,.gatehold{position:relative;overflow:hidden;display:inline-block;padding:1px 10px;border:1px dashed var(--accent);border-radius:6px;background:transparent;color:var(--accent);font:inherit;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:none}
+.mailhold .mh-fill,.gatehold .mh-fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--line)}
+.mailhold .mh-label,.gatehold .mh-label{position:relative}
