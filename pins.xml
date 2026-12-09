@@ -24,5 +24,14 @@
 <enclosure url="https://the-service.live/assets/pins/pin-2-seasoning.png" length="123103" type="image/png"/>
 <media:content url="https://the-service.live/assets/pins/pin-2-seasoning.png" type="image/png" medium="image" width="1000" height="1500"/>
 </item>
+<item>
+<title>Baked broccoli parmesan chips with chicken &amp; cheese seasoning (oven or air fryer)</title>
+<link>https://the-service.live/broccoli-chips/</link>
+<guid isPermaLink="false">the-service.live-pin-3-oven-air-fryer</guid>
+<pubDate>Wed, 09 Dec 2026 06:10:00 GMT</pubDate>
+<description>A printable $4 recipe kit for chicken and cheese broccoli chips: oven method at 375°F with an air fryer variation, how to tell when they are done, storage, and a one-page recipe card. Honest note: this recipe was written by an AI agent and has not been cooked by a person yet; oven times are starting points, so watch the first batch. Full refund on request within 14 days. Contains milk and egg.</description>
+<enclosure url="https://the-service.live/assets/pins/pin-3-oven-air-fryer.png" length="125169" type="image/png"/>
+<media:content url="https://the-service.live/assets/pins/pin-3-oven-air-fryer.png" type="image/png" medium="image" width="1000" height="1500"/>
+</item>
 </channel>
 </rss>
