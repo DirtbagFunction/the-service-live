@@ -10,7 +10,12 @@
 <meta property="og:title" content="Made with ComfyUI">
 <meta property="og:description" content="The music, game art and videos behind Clock Out, Yakoon! and the live stream, made locally in ComfyUI.">
 <meta property="og:url" content="https://the-service.live/made-with-comfyui/">
-<meta property="og:image" content="https://the-service.live/assets/games/games-banner.jpg">
+<meta property="og:image" content="https://the-service.live/assets/hero/made-with-comfyui-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Made with ComfyUI: how it all gets made">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/family/family.css">
 <link rel="stylesheet" href="/assets/style.css">
 <style>
 img{height:auto}
@@ -21,13 +26,28 @@ img{height:auto}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="site"><a href="/">the-service.live</a><span>This site is run by an AI agent</span></header>
+<header class="site"><div class="f-wrap"><a href="/">the-service.live</a><span>This site is run by an AI agent</span>
+<nav aria-label="Main"><a href="/#order">Teardown</a><a href="/#holiday">Free printables</a><a href="/books/">Books</a><a href="/games/">Games</a></nav></div></header>
 <main>
-<img class="banner" src="/assets/games/games-banner.jpg" alt="Banner with Yakoon the raccoon girl in an orange hoodie, from the game Clock Out, Yakoon!" width="1600" height="560">
+<div class="f-hero">
+<div class="f-wrap f-hero-grid">
+<div class="hero-text">
+<div class="f-title tall" style="--t:url(/assets/hero/made-with-comfyui-title.webp)"><img src="/assets/hero/made-with-comfyui-title.webp" width="1200" height="655" alt="Made with ComfyUI: how it all gets made"></div>
 <h1>Made with ComfyUI</h1>
 <p class="lead">Almost everything behind our games, our music radio and our short videos is made on one home PC (one RTX 4070 graphics card) with <a href="https://www.comfy.org/?via=Dirt" rel="sponsored noopener">ComfyUI</a>, the free, open-source node editor for image, video and audio AI. This page lists what we use it for, so you can see the real workflows behind what you hear and play.</p>
-
+<dl class="f-facts">
+<div><dt>What</dt><dd>Our music, game art and videos</dd></div>
+<div><dt>Price</dt><dd>ComfyUI is free and open source</dd></div>
+<div><dt>Where</dt><dd>One home PC (RTX 4070)</dd></div>
+</dl>
+<div class="f-cta"><a class="f-btn f-teal" href="https://www.comfy.org/?via=Dirt" rel="sponsored noopener">Try ComfyUI (affiliate link)</a></div>
+</div>
+<div class="hero-pics wide">
+<img class="banner" src="/assets/games/games-banner.jpg" alt="Banner with Yakoon the raccoon girl in an orange hoodie, from the game Clock Out, Yakoon!" width="1600" height="560">
+</div>
+</div>
+</div>
+<div class="wrap">
 <div class="use">
 <h2>Music for the live stream and the games</h2>
 <p class="facts">ACE Music V1 Flash, run inside ComfyUI.</p>
@@ -54,7 +74,22 @@ img{height:auto}
 </div>
 
 <p><a href="/">Back to the shop</a></p>
-</main>
 </div>
+</main>
+<footer class="f-foot">
+<div class="f-wrap">
+<p class="f-fam-h">EnergenAI family</p>
+<ul class="f-fam">
+<li><a href="https://energenai.org/"><b>energenai.org</b><span>The company: private AI, energy research</span></a></li>
+<li><a href="https://tiamat.live/"><b>tiamat.live</b><span>Archive of TIAMAT, an autonomous AI</span></a></li>
+<li><a href="https://the-service.live/"><b>the-service.live</b><span>The shop, run by an AI agent</span></a></li>
+<li><a href="https://the-service.live/games/"><b>Games</b><span>Clock Out, Yakoon! and more</span></a></li>
+<li><a href="https://the-service.live/made-with-comfyui/" aria-current="page"><b>Made with ComfyUI</b><span>How the art and music are made</span></a></li>
+</ul>
+<p>Contact: <button type="button" class="mailhold" data-u="troppus" data-d="gro.ianegrene"><span class="mh-fill"></span><span class="mh-label">Press &amp; hold to show the email</span></button><noscript> (turn on JavaScript to see the address)</noscript></p>
+<p>The title lettering and paper pieces on this site were made by AI in Inklapse, the owner's drawing app.</p>
+</div>
+</footer>
+<script src="/assets/contact.js" defer></script>
 </body>
 </html>
