@@ -1,0 +1,685 @@
+/* Words for the games, the quiz, the placard and the sign-off sheet. Written by the generator; every sentence is checked against the source it names. */
+window.KIT = {
+ "slug": "tornado",
+ "url": "https://the-service.live/safety/tornado/",
+ "short": "Tornado",
+ "games": [
+  {
+   "type": "spot",
+   "id": "g1",
+   "h": "Where would you not shelter?",
+   "intro": "A tornado warning sounds. This is the ground floor. Six places are unsafe to shelter in. Find them all. Two places are good.",
+   "img": "img/plan.svg",
+   "iw": 1200,
+   "ih": 1320,
+   "alt": "Floor plan of a ground floor. On the left a large warehouse floor with racks and dock doors. In the middle, one above the other: an elevator, a restroom and a closet, all without windows. On the right a cafeteria with large windows and an office with windows. At the bottom a lobby with a glass front. Outside, a parked delivery truck.",
+   "items": [
+    {
+     "id": "ware",
+     "at": [
+      5,
+      4.6,
+      34,
+      70
+     ],
+     "n": "Look at the warehouse floor",
+     "ok": 1,
+     "t": "A big open room. Do not shelter in one. When a wide roof is held up only by the outside walls, it can come down.",
+     "s": [
+      "src-du",
+      "src-cd"
+     ]
+    },
+    {
+     "id": "lift",
+     "at": [
+      40,
+      4.6,
+      25,
+      14.6
+     ],
+     "n": "Look at the elevator",
+     "ok": 1,
+     "t": "Not the elevator. If the power goes out, you could be trapped in it.",
+     "s": [
+      "src-sp"
+     ]
+    },
+    {
+     "id": "rest",
+     "at": [
+      40,
+      20,
+      25,
+      19
+     ],
+     "n": "Look at the restroom",
+     "good": 1,
+     "t": "A good place: a small inside room with no windows, on the lowest floor.",
+     "s": [
+      "src-ww",
+      "src-sp"
+     ]
+    },
+    {
+     "id": "closet",
+     "at": [
+      40,
+      40,
+      25,
+      18.6
+     ],
+     "n": "Look at the closet",
+     "good": 1,
+     "t": "A good place: small, inside, no windows, lowest floor.",
+     "s": [
+      "src-ww",
+      "src-r"
+     ]
+    },
+    {
+     "id": "cafe",
+     "at": [
+      66,
+      4.6,
+      29,
+      26
+     ],
+     "n": "Look at the cafeteria",
+     "ok": 1,
+     "t": "A large open room, and it has big windows. Do not go there.",
+     "s": [
+      "src-du",
+      "src-r"
+     ]
+    },
+    {
+     "id": "office",
+     "at": [
+      66,
+      32.4,
+      29,
+      26
+     ],
+     "n": "Look at the office",
+     "ok": 1,
+     "t": "Windows and an outside wall. Flying debris is the greatest danger. Go further inside.",
+     "s": [
+      "src-r",
+      "src-sp"
+     ]
+    },
+    {
+     "id": "lobby",
+     "at": [
+      40,
+      60,
+      55,
+      15
+     ],
+     "n": "Look at the lobby",
+     "ok": 1,
+     "t": "A glass front and outside doors. Stay away from them.",
+     "s": [
+      "src-r"
+     ]
+    },
+    {
+     "id": "truck",
+     "at": [
+      25,
+      77,
+      36,
+      21
+     ],
+     "n": "Look at the delivery truck outside",
+     "ok": 1,
+     "t": "A vehicle is one of the worst places to be. Cars, buses and trucks are easily tossed by the wind.",
+     "s": [
+      "src-cd"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "id": "g2",
+   "h": "The warning sounds: what do you do?",
+   "intro": "You are at work, and the tornado warning sounds. Put the five steps in order.",
+   "steps": [
+    {
+     "t": "Stop what you are doing. Do not wait to see the tornado",
+     "short": "Stop",
+     "s": [
+      "src-cp"
+     ]
+    },
+    {
+     "t": "Go to the shelter, quickly and calmly",
+     "short": "Go",
+     "s": [
+      "src-du"
+     ]
+    },
+    {
+     "t": "Inside the shelter, crouch down low",
+     "short": "Down",
+     "s": [
+      "src-sp"
+     ]
+    },
+    {
+     "t": "Cover your head and neck with your arms",
+     "short": "Cover",
+     "s": [
+      "src-r"
+     ]
+    },
+    {
+     "t": "Stay there and listen until the danger has ended",
+     "short": "Stay",
+     "s": [
+      "src-af"
+     ]
+    }
+   ],
+   "end": {
+    "t": "That is it: stop, go, down, cover, stay. Ask today where your own shelter is.",
+    "s": [
+     "src-cp",
+     "src-du",
+     "src-sp",
+     "src-r",
+     "src-af"
+    ]
+   }
+  },
+  {
+   "type": "pick",
+   "id": "g3",
+   "h": "Get ready, or go now?",
+   "intro": "Eight moments. Do you get ready, or do you take shelter right now?",
+   "ask": "What do you do?",
+   "opts": [
+    "Get ready",
+    "Take shelter now"
+   ],
+   "cols": "two",
+   "look": "wide",
+   "cards": [
+    {
+     "q": "Your phone says: tornado watch.",
+     "pic": "img/w1.svg",
+     "alt": "",
+     "a": "Get ready",
+     "t": "A watch means tornadoes are possible. Go over the plan, check the shelter, and be ready to move fast.",
+     "s": [
+      "src-ww"
+     ]
+    },
+    {
+     "q": "Your phone says: tornado warning.",
+     "pic": "img/w2.svg",
+     "alt": "",
+     "a": "Take shelter now",
+     "t": "A warning means a tornado was seen or shows on radar. Go now.",
+     "s": [
+      "src-cp"
+     ]
+    },
+    {
+     "q": "The radio says: tornadoes are possible here until 9 pm.",
+     "pic": "img/w3.svg",
+     "alt": "",
+     "a": "Get ready",
+     "t": "Possible means a watch. Get ready and keep listening.",
+     "s": [
+      "src-ww",
+      "src-cp"
+     ]
+    },
+    {
+     "q": "The radio says: radar shows a tornado, and your area is in the warning.",
+     "pic": "img/w4.svg",
+     "alt": "",
+     "a": "Take shelter now",
+     "t": "Seen on radar means a warning. Do not wait until you can see it yourself.",
+     "s": [
+      "src-cp"
+     ]
+    },
+    {
+     "q": "No alert yet. You hear a loud roar, like a freight train.",
+     "pic": "img/w5.svg",
+     "alt": "",
+     "a": "Take shelter now",
+     "t": "That is a sign of a tornado. Some strike before there is time for a warning.",
+     "s": [
+      "src-cd",
+      "src-cp"
+     ]
+    },
+    {
+     "q": "You see a cloud that turns and hangs down like a funnel.",
+     "pic": "img/w6.svg",
+     "alt": "",
+     "a": "Take shelter now",
+     "t": "A turning, funnel-shaped cloud is a sign of a tornado. Take cover right away.",
+     "s": [
+      "src-cd",
+      "src-cp"
+     ]
+    },
+    {
+     "q": "The alert says: tornado emergency.",
+     "pic": "img/w7.svg",
+     "alt": "",
+     "a": "Take shelter now",
+     "t": "The highest alert there is: a violent tornado is on the ground. Get to the safest place you can reach, right now.",
+     "s": [
+      "src-ww"
+     ]
+    },
+    {
+     "q": "There is a watch, and you do not know where the shelter is.",
+     "pic": "img/w8.svg",
+     "alt": "",
+     "a": "Get ready",
+     "t": "A watch is the time to find out. Ask now, and check the way there.",
+     "s": [
+      "src-ww"
+     ]
+    }
+   ],
+   "end": {
+    "t": "Watch: get ready. Warning, or any sign of a tornado: go.",
+    "s": [
+     "src-ww",
+     "src-cp"
+    ]
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "name": "Now",
+   "day": 0,
+   "q": [
+    {
+     "q": "What does a tornado warning mean?",
+     "o": [
+      "A tornado was seen or shows on radar: shelter now",
+      "Tornadoes are possible later today",
+      "The tornado is over"
+     ],
+     "t": "Warning means take shelter right away.",
+     "s": [
+      "src-cp"
+     ]
+    },
+    {
+     "q": "What does a tornado watch mean?",
+     "o": [
+      "Tornadoes are possible: get ready",
+      "Go outside and watch the sky",
+      "A tornado is on the ground"
+     ],
+     "t": "Watch means be prepared: go over the plan and be ready to act fast.",
+     "s": [
+      "src-ww"
+     ]
+    },
+    {
+     "q": "Which is the best place to shelter?",
+     "o": [
+      "A small inside room on the lowest floor",
+      "A big open room",
+      "A room with a good view outside"
+     ],
+     "t": "An inside room on the lowest floor of a sturdy building, away from windows.",
+     "s": [
+      "src-ww"
+     ]
+    },
+    {
+     "q": "You are in the shelter. What do you do with your arms?",
+     "o": [
+      "Cover my head and neck",
+      "Hold the door open",
+      "Fold them and wait"
+     ],
+     "t": "Crouch down, and cover your head and neck with your arms.",
+     "s": [
+      "src-sp",
+      "src-r"
+     ]
+    },
+    {
+     "q": "Should you open the windows before a tornado comes?",
+     "o": [
+      "No, stay away from them",
+      "Yes, to let the pressure out",
+      "Yes, but only one"
+     ],
+     "t": "Opening windows is an old myth. Stay away from windows and go to the shelter.",
+     "s": [
+      "src-sp",
+      "src-r"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tomorrow",
+   "day": 1,
+   "q": [
+    {
+     "q": "You are upstairs when the warning sounds. How do you get down?",
+     "o": [
+      "By the stairs",
+      "By the elevator",
+      "I wait upstairs by the window"
+     ],
+     "t": "Stay off the elevators: you could be trapped if the power goes out.",
+     "s": [
+      "src-sp"
+     ]
+    },
+    {
+     "q": "Why not shelter in a cafeteria or a gym?",
+     "o": [
+      "The wide roof can come down",
+      "It is too noisy",
+      "The floor is slippery"
+     ],
+     "t": "When a wide roof is held up only by the outside walls, the building can collapse.",
+     "s": [
+      "src-du",
+      "src-cd"
+     ]
+    },
+    {
+     "q": "No alert, but you hear a roar like a freight train. What do you do?",
+     "o": [
+      "Take cover right away",
+      "Wait for the alert",
+      "Go outside to look"
+     ],
+     "t": "It can be a tornado. Some strike before there is time for a warning.",
+     "s": [
+      "src-cd",
+      "src-cp"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "In a week",
+   "day": 7,
+   "q": [
+    {
+     "q": "The tornado has passed. May you go back into the damaged part of the building?",
+     "o": [
+      "Not until the authorities say it is safe",
+      "Yes, to get my things",
+      "Yes, if I am quick"
+     ],
+     "t": "Stay out of damaged buildings until local authorities say they are safe.",
+     "s": [
+      "src-ca"
+     ]
+    },
+    {
+     "q": "A power line lies in a puddle. What do you do?",
+     "o": [
+      "Stay well away and report it",
+      "Step over it",
+      "Move it with a stick"
+     ],
+     "t": "Wires in a puddle may still carry electricity. Keep away and tell the electric company.",
+     "s": [
+      "src-sp",
+      "src-ca"
+     ]
+    },
+    {
+     "q": "You are driving and a tornado is coming. What do you not do?",
+     "o": [
+      "Try to outrun it",
+      "Drive to the closest shelter",
+      "Cover my head and neck if I cannot reach a shelter"
+     ],
+     "t": "Never try to outrun a tornado, and never shelter under an overpass.",
+     "s": [
+      "src-cd"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "In a month",
+   "day": 30,
+   "q": [
+    {
+     "q": "It is dark inside after a tornado, and it may smell of gas. What do you leave alone?",
+     "o": [
+      "Matches, lighters and light switches",
+      "My phone's text messages",
+      "My work gloves"
+     ],
+     "t": "A spark can set off leaking gas.",
+     "s": [
+      "src-sp",
+      "src-ca"
+     ]
+    },
+    {
+     "q": "You are trapped under debris. What helps rescuers find you?",
+     "o": [
+      "Banging on a pipe or wall, or a whistle",
+      "Lighting a match",
+      "Staying silent"
+     ],
+     "t": "Send a text, bang on a wall or pipe, or use a whistle.",
+     "s": [
+      "src-ca"
+     ]
+    },
+    {
+     "q": "When is the time to find out where your shelter is?",
+     "o": [
+      "Today, before there is an alert",
+      "When the warning sounds",
+      "After the tornado"
+     ],
+     "t": "Some warnings come with only a minute or two, or no time at all.",
+     "s": [
+      "src-sc"
+     ]
+    }
+   ]
+  }
+ ],
+ "placard": {
+  "intro": "A sign that shows the way to your tornado shelter. Fill in the place your workplace has chosen, print it, and post it where people will see it.",
+  "head": "TORNADO SHELTER",
+  "color": "green",
+  "h": "Tornado warning? Go now.",
+  "first": {
+   "t": "Do not wait to see the tornado.",
+   "s": [
+    "src-cp"
+   ]
+  },
+  "steps": [
+   {
+    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M56 6h38v88H56z\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><circle cx=\"28\" cy=\"16\" r=\"9\"/><path d=\"M22 28l14 2 8 14 12 4-2 7-15-4-5-8-3 18 13 12 3 22h-9l-4-18-13-11-8 14-13 6-3-8 11-5 8-16 3-17-7 5-3 12-7-2 4-16z\"/><path d=\"M66 50h20M78 41l9 9-9 9\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
+    "b": "GO",
+    "t": "quickly and calmly. Stay off the elevators.",
+    "s": [
+     "src-du",
+     "src-sp"
+    ]
+   },
+   {
+    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M6 6h88v88H6z\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M34 34h32v32H34z\"/><path d=\"M6 34h28M66 34h28M34 66V94M66 66V94\" stroke=\"#000\" stroke-width=\"4\"/><path d=\"M34 50h-8M66 50h8\" stroke=\"#000\" stroke-width=\"4\"/><\/svg>",
+    "b": "INSIDE",
+    "t": "Keep away from windows, doors and outside walls.",
+    "s": [
+     "src-r"
+    ]
+   },
+   {
+    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M6 88h88\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M12 84q-6-10 6-14h16q-8-28 20-32 12-2 20 8l-10 12q-8-6-12 0-6 10-4 26z\"/><circle cx=\"72\" cy=\"66\" r=\"13\"/><path d=\"M88 20v24M80 36l8 9 8-9\" stroke=\"#000\" stroke-width=\"5\" fill=\"none\"/><\/svg>",
+    "b": "DOWN",
+    "t": "Crouch down low.",
+    "s": [
+     "src-sp"
+    ]
+   },
+   {
+    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"42\" r=\"17\"/><path d=\"M22 96V76q0-14 14-14h28q14 0 14 14v20z\"/><path d=\"M26 70L10 40 36 14M74 70L90 40 64 14\" fill=\"none\" stroke=\"#000\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M36 14h28\" stroke=\"#000\" stroke-width=\"11\" stroke-linecap=\"round\"/><\/svg>",
+    "b": "COVER",
+    "t": "your head and neck with your arms.",
+    "s": [
+     "src-r"
+    ]
+   }
+  ],
+  "boxes": [
+   {
+    "h": "Watch: get ready",
+    "t": "Tornadoes are possible. Check the way to the shelter.",
+    "s": [
+     "src-ww"
+    ]
+   },
+   {
+    "h": "Warning: go now",
+    "t": "A tornado was seen or shows on radar.",
+    "s": [
+     "src-cp"
+    ]
+   }
+  ],
+  "ticks": {
+   "legend": "Do not shelter here (optional: tick what your building has)",
+   "look": "lines",
+   "none": {
+    "t": "Stay out of large open rooms.",
+    "s": [
+     "src-du"
+    ]
+   },
+   "opts": [
+    {
+     "k": "open",
+     "label": "Large open rooms",
+     "t": "Not in large open rooms, such as a cafeteria or gym.",
+     "s": [
+      "src-du"
+     ]
+    },
+    {
+     "k": "ware",
+     "label": "Open warehouse floor",
+     "t": "Not on the open warehouse floor.",
+     "s": [
+      "src-du",
+      "src-cd"
+     ]
+    },
+    {
+     "k": "glass",
+     "label": "Rooms with windows",
+     "t": "Not in rooms with windows or a glass front.",
+     "s": [
+      "src-r"
+     ]
+    },
+    {
+     "k": "veh",
+     "label": "Trucks, trailers, sheds",
+     "t": "Not in trucks, trailers or sheds.",
+     "s": [
+      "src-cd",
+      "src-du"
+     ]
+    }
+   ]
+  },
+  "fields": [
+   {
+    "name": "company",
+    "label": "Company name (optional)",
+    "max": 44,
+    "ph": "Example Freight LLC",
+    "row": "Company",
+    "optional": 1
+   },
+   {
+    "name": "place",
+    "label": "Where the shelter is",
+    "max": 60,
+    "ph": "Restrooms, ground floor, middle hallway",
+    "row": "Shelter"
+   },
+   {
+    "name": "second",
+    "label": "Second shelter (optional)",
+    "max": 60,
+    "ph": "Supply closet next to the stairs",
+    "row": "If full",
+    "optional": 1
+   },
+   {
+    "name": "lead",
+    "label": "Who counts heads",
+    "max": 44,
+    "ph": "Shift lead, ext. 12",
+    "row": "Head count"
+   },
+   {
+    "name": "alarm",
+    "label": "What the alarm sounds like",
+    "max": 50,
+    "ph": "Three long horn blasts",
+    "row": "Alarm"
+   },
+   {
+    "name": "emergency",
+    "label": "Emergency number",
+    "max": 20,
+    "type": "tel",
+    "value": "911",
+    "row": "Emergency"
+   }
+  ],
+  "qr": "#shelter",
+  "qrText": "Scan: where to shelter, in a minute"
+ },
+ "signoff": {
+  "h": "Tornado safety training: sign-off sheet",
+  "topic": "tornado watch and warning, where to shelter, how to protect yourself, and what to do afterwards.",
+  "col": "Shown the shelter",
+  "fine": {
+   "t": "Where OSHA requires an emergency action plan, the employer must go over it with each employee: 29 CFR 1910.38(f).",
+   "s": [
+    "src-e"
+   ]
+  }
+ },
+ "src": {
+  "src-ww": "NWS: alerts",
+  "src-cp": "CDC: prepare",
+  "src-cd": "CDC: during",
+  "src-du": "NWS: during",
+  "src-r": "Ready.gov: tornadoes",
+  "src-sp": "NOAA: tornado safety",
+  "src-af": "NWS: after",
+  "src-ca": "CDC: after",
+  "src-k": "NIOSH: storm work",
+  "src-sc": "NOAA: safety plans",
+  "src-e": "OSHA 1910.38"
+ }
+};
