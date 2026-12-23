@@ -176,10 +176,11 @@ window.KIT = {
      ]
     },
     {
-     "t": "Stay there and listen until the danger has ended",
+     "t": "Stay there and keep listening for the all clear",
      "short": "Stay",
      "s": [
-      "src-af"
+      "src-af",
+      "src-r"
      ]
     }
    ],
@@ -330,7 +331,7 @@ window.KIT = {
      ]
     },
     {
-     "q": "Which is the best place to shelter?",
+     "q": "Which of these is the best place to shelter?",
      "o": [
       "A small inside room on the lowest floor",
       "A big open room",
@@ -461,16 +462,17 @@ window.KIT = {
    "day": 30,
    "q": [
     {
-     "q": "It is dark inside after a tornado, and it may smell of gas. What do you leave alone?",
+     "q": "You smell gas inside after a tornado. What do you do?",
      "o": [
-      "Matches, lighters and light switches",
-      "My phone's text messages",
-      "My work gloves"
+      "Get out, and call for help from outside",
+      "Turn on the lights to look for the leak",
+      "Light a match to see better"
      ],
-     "t": "A spark can set off leaking gas.",
+     "t": "Get out right away. A spark, even from a light switch, can set off leaking gas.",
      "s": [
-      "src-sp",
-      "src-ca"
+      "src-cl",
+      "src-ca",
+      "src-sp"
      ]
     },
     {
@@ -502,9 +504,9 @@ window.KIT = {
  ],
  "placard": {
   "intro": "A sign that shows the way to your tornado shelter. Fill in the place your workplace has chosen, print it, and post it where people will see it.",
-  "head": "TORNADO SHELTER",
+  "head": "GO TO THE SHELTER",
   "color": "green",
-  "h": "Tornado warning? Go now.",
+  "h": "Tornado warning? Go now to the shelter: {place}",
   "first": {
    "t": "Do not wait to see the tornado.",
    "s": [
@@ -513,16 +515,16 @@ window.KIT = {
   },
   "steps": [
    {
-    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M56 6h38v88H56z\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><circle cx=\"28\" cy=\"16\" r=\"9\"/><path d=\"M22 28l14 2 8 14 12 4-2 7-15-4-5-8-3 18 13 12 3 22h-9l-4-18-13-11-8 14-13 6-3-8 11-5 8-16 3-17-7 5-3 12-7-2 4-16z\"/><path d=\"M66 50h20M78 41l9 9-9 9\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
+    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"24\" cy=\"17\" r=\"10\"/><path d=\"M17 31h14l12 15 13 3-2 8-16-4-5-6-2 15 11 14 3 20h-10l-3-16-9-10-6 26H7l7-34 1-13-6 7-2 13H0l2-17z\"/><path d=\"M60 8h36v84H60zM60 50h12\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M70 66l7 8 13-17\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M66 28h22M81 20l8 8-8 8\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
     "b": "GO",
-    "t": "quickly and calmly. Stay off the elevators.",
+    "t": "to the shelter, quickly and calmly. No elevators.",
     "s": [
      "src-du",
      "src-sp"
     ]
    },
    {
-    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M6 6h88v88H6z\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M34 34h32v32H34z\"/><path d=\"M6 34h28M66 34h28M34 66V94M66 66V94\" stroke=\"#000\" stroke-width=\"4\"/><path d=\"M34 50h-8M66 50h8\" stroke=\"#000\" stroke-width=\"4\"/><\/svg>",
+    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 10h80v80H10z\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M34 34h32v32H34z\" fill=\"#000\"/><path d=\"M41 50l7 8 12-16\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><path d=\"M2 42l16 16M18 42L2 58M82 42l16 16M98 42L82 58M42 82l16 16M58 82L42 98M42 2l16 16M58 2L42 18\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
     "b": "INSIDE",
     "t": "Keep away from windows, doors and outside walls.",
     "s": [
@@ -538,7 +540,7 @@ window.KIT = {
     ]
    },
    {
-    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"42\" r=\"17\"/><path d=\"M22 96V76q0-14 14-14h28q14 0 14 14v20z\"/><path d=\"M26 70L10 40 36 14M74 70L90 40 64 14\" fill=\"none\" stroke=\"#000\" stroke-width=\"11\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M36 14h28\" stroke=\"#000\" stroke-width=\"11\" stroke-linecap=\"round\"/><\/svg>",
+    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M4 94h92\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M6 90q-6-16 12-20h12q-6-44 30-50 20-2 30 14L76 50q-10-8-18 2-6 12-4 38z\"/><circle cx=\"76\" cy=\"66\" r=\"18\"/><path d=\"M52 34L88 40 70 56\" fill=\"none\" stroke=\"#fff\" stroke-width=\"20\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M52 34L88 40 70 56\" fill=\"none\" stroke=\"#000\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><\/svg>",
     "b": "COVER",
     "t": "your head and neck with your arms.",
     "s": [
@@ -625,6 +627,13 @@ window.KIT = {
     "row": "Shelter"
    },
    {
+    "name": "way",
+    "label": "How to get there from this sign",
+    "max": 60,
+    "ph": "Left, then the second door",
+    "row": "Way there"
+   },
+   {
     "name": "second",
     "label": "Second shelter (optional)",
     "max": 60,
@@ -656,14 +665,14 @@ window.KIT = {
    }
   ],
   "qr": "#shelter",
-  "qrText": "Scan: where to shelter, in a minute"
+  "qrText": "Training clip. Not during a warning!"
  },
  "signoff": {
   "h": "Tornado safety training: sign-off sheet",
   "topic": "tornado watch and warning, where to shelter, how to protect yourself, and what to do afterwards.",
   "col": "Shown the shelter",
   "fine": {
-   "t": "Where OSHA requires an emergency action plan, the employer must go over it with each employee: 29 CFR 1910.38(f).",
+   "t": "Where OSHA requires an emergency action plan, the employer must go over it with each employee the plan covers: 29 CFR 1910.38(f).",
    "s": [
     "src-e"
    ]
@@ -672,6 +681,7 @@ window.KIT = {
  "src": {
   "src-ww": "NWS: alerts",
   "src-cp": "CDC: prepare",
+  "src-sc": "NOAA: safety plans",
   "src-cd": "CDC: during",
   "src-du": "NWS: during",
   "src-r": "Ready.gov: tornadoes",
@@ -679,7 +689,7 @@ window.KIT = {
   "src-af": "NWS: after",
   "src-ca": "CDC: after",
   "src-k": "NIOSH: storm work",
-  "src-sc": "NOAA: safety plans",
+  "src-cl": "CDC: safe cleanup",
   "src-e": "OSHA 1910.38"
  }
 };

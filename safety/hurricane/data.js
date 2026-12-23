@@ -12,7 +12,7 @@ window.KIT = {
    "img": "img/yard.svg",
    "iw": 1200,
    "ih": 1320,
-   "alt": "Drawing of a workplace after a storm: a garage with a burning charcoal grill in it; a generator running right under an open window; a window covered with boards; a leaning power pole with its wire down in a puddle; a car driving into flood water on the road; a lit candle on a cardboard box; a flashlight; and a traffic cone.",
+   "alt": "Drawing of a workplace after a storm: a garage with a burning charcoal grill in it; a generator running right under an open window; a window covered with a sheet of plywood; a leaning power pole with its wire down in a puddle; a car driving into flood water on the road; a lit candle on a cardboard box; a flashlight; and a traffic cone.",
    "items": [
     {
      "id": "grill",
@@ -55,10 +55,12 @@ window.KIT = {
      ],
      "n": "Look at the power pole",
      "ok": 1,
-     "t": "The wire is down in a puddle. Never touch it. Stay at least 10 feet away, and stay out of water that a wire is in.",
+     "t": "The wire is down in a puddle. Never touch it. Stay far away from it and from the water, and tell the power company.",
      "s": [
       "src-k",
-      "src-r"
+      "src-ca",
+      "src-r",
+      "src-el"
      ]
     },
     {
@@ -71,9 +73,10 @@ window.KIT = {
      ],
      "n": "Look at the car",
      "ok": 1,
-     "t": "The car is driving into flood water. One foot of moving water can sweep a vehicle away. Turn back.",
+     "t": "The car is driving into flood water. One foot of moving water can sweep a vehicle away, and six inches can stall it. Turn back.",
      "s": [
-      "src-r"
+      "src-r",
+      "src-cp"
      ]
     },
     {
@@ -99,9 +102,9 @@ window.KIT = {
       15,
       14
      ],
-     "n": "Look at the boarded window",
+     "n": "Look at the covered window",
      "good": 1,
-     "t": "Good: the window was covered with boards before the storm.",
+     "t": "Good: this window is covered with plywood cut to fit.",
      "s": [
       "src-ac"
      ]
@@ -158,7 +161,7 @@ window.KIT = {
      ]
     },
     {
-     "t": "Hurricane warning: finish getting ready",
+     "t": "Hurricane warning: finish getting ready before the strong winds come",
      "short": "Finish",
      "s": [
       "src-ww"
@@ -236,10 +239,10 @@ window.KIT = {
      "pic": "img/h4.svg",
      "alt": "",
      "a": "Not safe",
-     "t": "Not safe. It may be deeper than it looks, and one foot of moving water can sweep a vehicle away.",
+     "t": "Not safe. It may be deeper than it looks, and a car can stall in just six inches of moving water.",
      "s": [
       "src-fl",
-      "src-r"
+      "src-cp"
      ]
     },
     {
@@ -404,11 +407,11 @@ window.KIT = {
     {
      "q": "You feel dizzy and have a headache near a running generator. What do you do?",
      "o": [
-      "Get to fresh air and get medical help",
+      "Get to fresh air and call 911",
       "Sit down next to it and rest",
       "Drink coffee and keep working"
      ],
-     "t": "These can be signs of carbon monoxide poisoning. Get to fresh air and get medical help right away.",
+     "t": "These can be signs of carbon monoxide poisoning. Get to fresh air and call 911. Do not drive yourself.",
      "s": [
       "src-co",
       "src-nc"
@@ -421,16 +424,18 @@ window.KIT = {
    "day": 7,
    "q": [
     {
-     "q": "A power line is lying on the wet ground. How close may you go?",
+     "q": "A power line is lying on the wet ground. What do you do?",
      "o": [
-      "Not closer than 10 feet, and I report it",
-      "Close enough to see if it sparks",
-      "Right up to it, with rubber boots on"
+      "Stay far away and call the power company",
+      "Go closer to see if it sparks",
+      "Move it, with rubber boots on"
      ],
-     "t": "Never touch it. Stay at least 10 feet away and report it to the power company.",
+     "t": "Never touch it, and stay well clear. It can put electricity in the water around it.",
      "s": [
       "src-k",
-      "src-el"
+      "src-ca",
+      "src-el",
+      "src-r"
      ]
     },
     {
@@ -470,15 +475,16 @@ window.KIT = {
       "It makes the lights too bright",
       "It uses more fuel"
      ],
-     "t": "Without the approved switch it can start a fire and endanger the people who repair the lines.",
+     "t": "Without the approved switch, put in by a qualified electrician, it can start a fire and endanger the people who repair the lines.",
      "s": [
-      "src-el"
+      "src-el",
+      "src-k"
      ]
     },
     {
      "q": "Your arm got wet with flood water. What do you do?",
      "o": [
-      "Wash with soap and clean water soon",
+      "Wash with soap and clean water as soon as I can",
       "Let it dry in the sun",
       "Nothing, it is only rain"
      ],
@@ -528,9 +534,10 @@ window.KIT = {
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M8 44Q50 -4 92 44z\"/><path d=\"M50 44v10\" stroke=\"#000\" stroke-width=\"5\"/><g transform=\"translate(50 90) scale(1.1)\"><path d=\"M-22 0v-30h44V0\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M-17 -22h34v18h-34zM-26 -3h52v6h-52z\"/><\/g><path d=\"M12 56l-6 12M90 56l6 12M10 78l-5 10M91 78l5 10\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
     "b": "DRY",
-    "t": "Keep it out of rain and flood water.",
+    "t": "No rain, no flood water. But never inside.",
     "s": [
-     "src-pw"
+     "src-pw",
+     "src-k"
     ]
    },
    {
@@ -553,14 +560,14 @@ window.KIT = {
   "boxes": [
    {
     "h": "Never",
-    "t": "in a building or garage, even with the doors open.",
+    "t": "in a building, garage, shed or tent, or any partly closed space.",
     "s": [
      "src-k"
     ]
    },
    {
     "h": "Dizzy, headache, sick?",
-    "t": "Get to fresh air. Get medical help right away.",
+    "t": "Get to fresh air. Call 911. Do not drive yourself.",
     "s": [
      "src-co",
      "src-nc"
@@ -580,9 +587,10 @@ window.KIT = {
     {
      "k": "wire",
      "label": "Building wiring",
-     "t": "Never connect it to the building's wiring without the approved switch.",
+     "t": "Never connect it to the building's wiring unless a qualified electrician put in the approved switch.",
      "s": [
-      "src-el"
+      "src-el",
+      "src-k"
      ]
     },
     {
@@ -596,9 +604,11 @@ window.KIT = {
     {
      "k": "line",
      "label": "Power lines",
-     "t": "Downed power line: never touch it. Stay at least 10 feet away.",
+     "t": "Downed power line: never touch it. Stay far away. Call the power company.",
      "s": [
-      "src-k"
+      "src-k",
+      "src-ca",
+      "src-el"
      ]
     },
     {
@@ -681,6 +691,7 @@ window.KIT = {
   "src-nc": "NIOSH: CO at work",
   "src-pw": "Ready.gov: power",
   "src-el": "CDC: electrical",
+  "src-bp": "Ready.gov: business plan",
   "src-e": "OSHA 1910.38"
  }
 };
