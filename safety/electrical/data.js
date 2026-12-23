@@ -628,7 +628,6 @@ window.KIT = {
   "src-ue": "USFA: escape plans",
   "src-g": "OSHA 1910.303",
   "src-l": "OSHA 1910.147",
-  "src-lg": "NIOSH: hazardous energy",
   "src-ca": "CDC: cardiac arrest",
   "src-t": "OSHA 1910.332"
  }
