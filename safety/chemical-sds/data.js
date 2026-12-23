@@ -806,7 +806,7 @@ window.KIT = {
    }
   ],
   "ticks": {
-   "legend": "Pictograms on the containers here (optional, copy them from the labels)",
+   "legend": "Pictograms on the containers here (copy them from the labels). Gas cylinders or cold liquid gas? Tick Gas cylinder: it adds the frozen skin warning.",
    "look": "pics",
    "none": {
     "t": "Red diamonds on the label show hazards. No diamond? Still read the label and the SDS.",
