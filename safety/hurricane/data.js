@@ -339,11 +339,11 @@ window.KIT = {
      ]
     },
     {
-     "q": "How deep must fast water be to knock you down?",
+     "q": "How little fast water can knock you down?",
      "o": [
       "Six inches",
-      "Four feet",
-      "Over your head"
+      "Two feet",
+      "Four feet"
      ],
      "t": "Just six inches of fast-moving water can knock you down.",
      "s": [
@@ -554,7 +554,7 @@ window.KIT = {
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"22\" y=\"26\" width=\"56\" height=\"56\" rx=\"9\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><text x=\"50\" y=\"63\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Arial\">CO<\/text><path d=\"M12 40L2 34M10 56H0M88 40l10-6M90 56h10M50 18V6\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
     "b": "ALARM",
-    "t": "It beeps? Or you are dizzy, sick, with a headache? Get out to fresh air. Call 911.",
+    "t": "It beeps? Or you are dizzy, sick, with a headache? Get out to fresh air. Call 911. Stay out.",
     "s": [
      "src-ca",
      "src-co",

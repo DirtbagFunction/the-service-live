@@ -413,7 +413,7 @@ window.KIT = {
       "Drive to the closest shelter",
       "Cover my head and neck if I cannot reach a shelter"
      ],
-     "t": "Never try to outrun a tornado, and never shelter under an overpass.",
+     "t": "Never try to outrun a tornado. Drive to the closest shelter. Never shelter under an overpass.",
      "s": [
       "src-cd"
      ]
@@ -466,8 +466,8 @@ window.KIT = {
   }
  ],
  "placard": {
-  "intro": "A sign that shows the way to your tornado shelter. Put in the shelter your workplace has chosen before you print it. The words already there are only for a sign with no place filled in. Print it, and post it where people will see it.",
-  "head": "TORNADO? SHELTER!",
+  "intro": "A sign that shows the way to your tornado shelter. Put in the shelter your workplace has chosen before you print it. The words already there are only for a sign with no place filled in. Print it, and post it where people will see it. Make a new sign for each spot: the way to the shelter is different from each one.",
+  "head": "TORNADO: TAKE SHELTER",
   "color": "green",
   "h": "Tornado warning? Go now to: {place}. {way}",
   "first": {
@@ -525,7 +525,7 @@ window.KIT = {
    },
    {
     "h": "Warning: go now",
-    "t": "A tornado was seen or shows on radar. Do not wait to see it. Stay until the threat is over. Never in a truck, trailer or shed.",
+    "t": "A tornado was seen or shows on radar. Do not wait to see it. Stay until the threat is over. Do not shelter in a truck, trailer or shed.",
     "s": [
      "src-cp",
      "src-af",
