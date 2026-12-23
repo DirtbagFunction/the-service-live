@@ -40,7 +40,7 @@ window.KIT = {
      },
      {
       "h": "Composition/information on ingredients",
-      "t": "Section 3: It tells you what is in the product.",
+      "t": "Section 3: It lists the ingredients that are health hazards.",
       "body": [
        "Example ingredient A: 10 to 15%"
       ],
@@ -321,7 +321,7 @@ window.KIT = {
      "s": [
       "src-n",
       "src-np",
-      "src-g"
+      "src-h"
      ]
     },
     {
@@ -350,7 +350,7 @@ window.KIT = {
      "t": "Gas cylinder: gas under pressure. It may explode if heated.",
      "s": [
       "src-n",
-      "src-g"
+      "src-ca"
      ]
     },
     {
@@ -573,15 +573,17 @@ window.KIT = {
      ]
     },
     {
-     "q": "Something spilled. Which SDS section is about spills and leaks?",
+     "q": "You are planning ahead. Which SDS section is about spills and leaks?",
      "o": [
       "Section 6",
       "Section 1",
       "Section 14"
      ],
-     "t": "Section 6, accidental release measures.",
+     "t": "Section 6, accidental release measures. In a real spill, stay back, warn others and tell your supervisor first.",
      "s": [
-      "src-d"
+      "src-d",
+      "src-r",
+      "src-np"
      ]
     },
     {
@@ -756,9 +758,10 @@ window.KIT = {
   "color": "green",
   "h": "Chemicals are used here",
   "first": {
-   "t": "On skin or in eyes? Flush with water now. Get help.",
+   "t": "On skin or in eyes? Flush with water now. Eyes: at least 15 minutes. Get help.",
    "s": [
     "src-r",
+    "src-np",
     "src-fa",
     "src-c"
    ]
@@ -847,7 +850,7 @@ window.KIT = {
      "t": "gas, may explode if hot",
      "s": [
       "src-n",
-      "src-g"
+      "src-ca"
      ]
     },
     {
@@ -966,7 +969,7 @@ window.KIT = {
   "src-c": "CDC: chemicals",
   "src-n": "NOAA: pictogram table",
   "src-np": "NOAA: hazcom program",
-  "src-g": "UN: GHS book",
+  "src-ca": "NOAA: CAMEO",
   "src-d": "OSHA: SDS table",
   "src-r": "Ready.gov: hazmat",
   "src-fa": "OSHA 1910.151",
@@ -974,6 +977,7 @@ window.KIT = {
   "src-p": "OSHA 1910.132",
   "src-ha": "OSHA 1910.138",
   "src-em": "OSHA 1910.120",
+  "src-npg": "NIOSH: first aid",
   "src-nd": "NIOSH: disinfectants"
  }
 };

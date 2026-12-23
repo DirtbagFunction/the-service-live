@@ -323,11 +323,11 @@ window.KIT = {
      ]
     },
     {
-     "q": "Where may you leave a pallet for five minutes?",
+     "q": "You need to put a pallet down for five minutes. What is right?",
      "o": [
-      "Not in an aisle or in front of an exit",
-      "In front of the exit, if you come back soon",
-      "In the aisle, if you put a cone on it"
+      "Keep it out of aisles and away from exits",
+      "In front of the exit is fine, if you come back soon",
+      "In the aisle is fine, if you put a cone on it"
      ],
      "t": "Exit routes must stay clear, even for a short time. Aisles must be kept clear too.",
      "s": [
@@ -412,7 +412,7 @@ window.KIT = {
     {
      "q": "Why should you never step out in front of a moving forklift?",
      "o": [
-      "A sudden stop can throw the load onto you",
+      "If it stops suddenly, the load can fall on you",
       "The driver may lose the way",
       "The forklift may get dirty"
      ],
@@ -543,7 +543,7 @@ window.KIT = {
     {
      "k": "conveyor",
      "label": "Conveyor",
-     "t": "Conveyor jam: do not reach in. Stop it and call someone trained to lock it out. Know where the emergency stop is.",
+     "t": "Conveyor jam: never reach in, even when it is stopped. Call someone trained to lock it out. Know where the emergency stop is.",
      "s": [
       "src-c1",
       "src-lo",
@@ -622,6 +622,7 @@ window.KIT = {
   "src-t": "OSHA 1910.178",
   "src-nt": "NIOSH: forklift talk",
   "src-f": "OSHA 1910.28",
+  "src-s": "OSHA 1910.22",
   "src-tr": "OSHA 1910.30",
   "src-db": "OSHA 1910.26",
   "src-l": "NIOSH: lifting",
@@ -632,7 +633,6 @@ window.KIT = {
   "src-c2": "NIOSH: conveyor death 2",
   "src-c3": "NIOSH: precast plants",
   "src-x": "OSHA 1910.37",
-  "src-s": "OSHA 1910.22",
   "src-fl": "NIOSH: falls",
   "src-g": "OSHA 1910.212"
  }
