@@ -407,11 +407,11 @@ window.KIT = {
      ]
     },
     {
-     "q": "You are driving and a tornado is coming. Which of these is dangerous?",
+     "q": "You are driving and a tornado is coming. Which of these should you never do?",
      "o": [
-      "Trying to outrun it",
-      "Driving to the closest shelter",
-      "Covering my head and neck if I cannot reach a shelter"
+      "Try to outrun it",
+      "Drive to the closest shelter",
+      "Cover my head and neck if I cannot reach a shelter"
      ],
      "t": "Never try to outrun a tornado, and never shelter under an overpass.",
      "s": [
@@ -467,11 +467,11 @@ window.KIT = {
  ],
  "placard": {
   "intro": "A sign that shows the way to your tornado shelter. Put in the shelter your workplace has chosen before you print it. The words already there are only for a sign with no place filled in. Print it, and post it where people will see it.",
-  "head": "TORNADO: GO INSIDE",
+  "head": "TORNADO? SHELTER!",
   "color": "green",
-  "h": "Tornado warning? Go now to: {place}",
+  "h": "Tornado warning? Go now to: {place}. {way}",
   "first": {
-   "t": "A funnel, flying debris or a roar like a train? Go now, too.",
+   "t": "See a funnel or flying debris, or hear a roar like a train? Go now.",
    "s": [
     "src-cd",
     "src-cp"
@@ -489,7 +489,7 @@ window.KIT = {
    },
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 10h80v80H10z\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M34 34h32v32H34z\" fill=\"#000\"/><path d=\"M41 50l7 8 12-16\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><path d=\"M2 42l16 16M18 42L2 58M82 42l16 16M98 42L82 58M42 82l16 16M58 82L42 98M42 2l16 16M58 2L42 18\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
-    "b": "INSIDE",
+    "b": "WHERE",
     "t": "Lowest floor of a sturdy building. Not in a big open room. Away from windows, doors and outside walls.",
     "s": [
      "src-cd",
@@ -525,10 +525,12 @@ window.KIT = {
    },
    {
     "h": "Warning: go now",
-    "t": "A tornado was seen or shows on radar. Do not wait to see it. Stay until the threat is over.",
+    "t": "A tornado was seen or shows on radar. Do not wait to see it. Stay until the threat is over. Never in a truck, trailer or shed.",
     "s": [
      "src-cp",
-     "src-af"
+     "src-af",
+     "src-cd",
+     "src-du"
     ]
    }
   ],
@@ -536,10 +538,9 @@ window.KIT = {
    "legend": "Do not shelter here (optional: tick what your building has)",
    "look": "lines",
    "none": {
-    "t": "Not in trucks, trailers or sheds.",
+    "t": "Stay out of rooms with windows or a glass front.",
     "s": [
-     "src-cd",
-     "src-du"
+     "src-r"
     ]
    },
    "opts": [
@@ -566,15 +567,6 @@ window.KIT = {
      "t": "Not in rooms with windows or a glass front.",
      "s": [
       "src-r"
-     ]
-    },
-    {
-     "k": "veh",
-     "label": "Trucks, trailers, sheds",
-     "t": "Not in trucks, trailers or sheds.",
-     "s": [
-      "src-cd",
-      "src-du"
      ]
     }
    ]
