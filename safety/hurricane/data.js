@@ -142,7 +142,7 @@ window.KIT = {
    "type": "order",
    "id": "g2",
    "h": "A hurricane is on its way",
-   "intro": "From long before the storm until after it. Put the five steps in order.",
+   "intro": "From long before the storm until after it. Put the five steps in order. Nobody has ordered you to leave. If officials do, at any step, stop and go right away.",
    "steps": [
     {
      "t": "Before the season: find out if you are in an evacuation area",
@@ -168,22 +168,23 @@ window.KIT = {
      ]
     },
     {
-     "t": "Officials order you to leave: go right away",
-     "short": "Leave",
+     "t": "The storm is here: stay inside, away from windows",
+     "short": "Stay in",
      "s": [
-      "src-ac"
+      "src-ac",
+      "src-cp"
      ]
     },
     {
-     "t": "Officials say it is safe: come back",
-     "short": "Return",
+     "t": "Officials say it is over: now you can go out",
+     "short": "Over",
      "s": [
-      "src-af"
+      "src-cp"
      ]
     }
    ],
    "end": {
-    "t": "That is it. If officials order you to leave sooner, go sooner. Do not wait for the next step.",
+    "t": "That is it. And if officials order you to leave, at any step, stop and go right away.",
     "s": [
      "src-ac"
     ]
@@ -229,7 +230,7 @@ window.KIT = {
      "pic": "img/h3.svg",
      "alt": "",
      "a": "Not safe",
-     "t": "Not safe. Let it cool first. Fuel on hot parts can catch fire.",
+     "t": "Not safe. Turn it off and let it cool first. Fuel on hot parts can catch fire.",
      "s": [
       "src-pw"
      ]
@@ -445,9 +446,10 @@ window.KIT = {
       "Into the basement",
       "Into a closed attic"
      ],
-     "t": "Go up. In a closed attic, rising water could trap you.",
+     "t": "Go up, and call 911 if you can. In a closed attic, rising water could trap you.",
      "s": [
-      "src-r"
+      "src-r",
+      "src-fl"
      ]
     },
     {
@@ -532,9 +534,9 @@ window.KIT = {
     ]
    },
    {
-    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M8 44Q50 -4 92 44z\"/><path d=\"M50 44v10\" stroke=\"#000\" stroke-width=\"5\"/><g transform=\"translate(50 90) scale(1.1)\"><path d=\"M-22 0v-30h44V0\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M-17 -22h34v18h-34zM-26 -3h52v6h-52z\"/><\/g><path d=\"M12 56l-6 12M90 56l6 12M10 78l-5 10M91 78l5 10\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
+    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"translate(50 94) scale(1.15)\"><path d=\"M-22 0v-30h44V0\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M-17 -22h34v18h-34zM-26 -3h52v6h-52z\"/><\/g><path d=\"M28 28a11 11 0 0 1 4-21 17 17 0 0 1 32-2 12 12 0 0 1 8 23zM36 34l-5 12M52 34l-5 12M68 34l-5 12\" stroke=\"#000\" stroke-width=\"4\"/><path d=\"M14 4L86 50M86 4L14 50\" stroke=\"#fff\" stroke-width=\"13\"/><path d=\"M14 4L86 50M86 4L14 50\" stroke=\"#000\" stroke-width=\"7\"/><\/svg>",
     "b": "DRY",
-    "t": "No rain, no flood water. But never inside.",
+    "t": "Keep rain and flood water off it. But never inside.",
     "s": [
      "src-pw",
      "src-k"
@@ -543,7 +545,7 @@ window.KIT = {
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 40h40v52H10zM18 40V26h22v14\" stroke=\"#000\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M48 46L66 28\" stroke=\"#000\" stroke-width=\"7\"/><circle cx=\"74\" cy=\"66\" r=\"21\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M74 52v15h11\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
     "b": "COOL",
-    "t": "Let it cool before you add fuel.",
+    "t": "Turn it off and let it cool before you add fuel.",
     "s": [
      "src-pw"
     ]
@@ -560,7 +562,7 @@ window.KIT = {
   "boxes": [
    {
     "h": "Never",
-    "t": "in a building, garage, shed or tent, or any partly closed space.",
+    "t": "in a building, garage, shed or tent, or any partly closed space. Never plugged into a wall outlet.",
     "s": [
      "src-k"
     ]
@@ -578,9 +580,10 @@ window.KIT = {
    "legend": "Also at this workplace (optional)",
    "look": "lines",
    "none": {
-    "t": "Stay out of flood water.",
+    "t": "Never connect it to the building's wiring unless a qualified electrician put in the approved switch.",
     "s": [
-     "src-r"
+     "src-el",
+     "src-k"
     ]
    },
    "opts": [
@@ -683,8 +686,8 @@ window.KIT = {
   "src-nh": "NOAA: hazards",
   "src-kt": "Ready.gov: kit",
   "src-ev": "Ready.gov: evacuation",
-  "src-af": "NWS: after",
   "src-fl": "NWS: floods",
+  "src-af": "NWS: after",
   "src-k": "NIOSH: storm work",
   "src-ca": "CDC: after",
   "src-co": "CDC: carbon monoxide",
