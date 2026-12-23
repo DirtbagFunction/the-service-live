@@ -543,7 +543,7 @@ window.KIT = {
     {
      "k": "conveyor",
      "label": "Conveyor",
-     "t": "Conveyor jam: never reach in, even when it is stopped. Call someone trained to lock it out. Know where the emergency stop is.",
+     "t": "Conveyor jam: stop it. Never reach in, even when it is stopped. Call someone trained to lock it out. Know where the emergency stop is.",
      "s": [
       "src-c1",
       "src-lo",
