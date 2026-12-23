@@ -176,7 +176,7 @@ window.KIT = {
      ]
     },
     {
-     "t": "Officials say it is over: now you can go out",
+     "t": "Officials say it is over: now you can go out, with care",
      "short": "Over",
      "s": [
       "src-cp"
@@ -208,7 +208,7 @@ window.KIT = {
      "pic": "img/h1.svg",
      "alt": "",
      "a": "Not safe",
-     "t": "Not safe. Never in a garage, even with doors and windows open. Carbon monoxide builds up within minutes.",
+     "t": "Not safe. Never in a garage, even with doors and windows open. Carbon monoxide can build up within minutes.",
      "s": [
       "src-k",
       "src-nc"
@@ -272,9 +272,10 @@ window.KIT = {
      "pic": "img/h7.svg",
      "alt": "",
      "a": "Not safe",
-     "t": "Not safe. Get out right away and call 911.",
+     "t": "Not safe. Get out right away, call 911, and stay out until you are told it is safe.",
      "s": [
-      "src-ca"
+      "src-ca",
+      "src-nc"
      ]
     },
     {
@@ -526,7 +527,7 @@ window.KIT = {
   },
   "steps": [
    {
-    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M4 88V44L24 24 44 44v44z\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M18 60h12v28H18z\"/><g transform=\"translate(76 86) scale(0.8)\"><path d=\"M-22 0v-30h44V0\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M-17 -22h34v18h-34zM-26 -3h52v6h-52z\"/><\/g><path d=\"M52 36h42M52 28v16M94 28v16\" stroke=\"#000\" stroke-width=\"5\"/><text x=\"73\" y=\"24\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Arial\">20 ft+<\/text><\/svg>",
+    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M3 88V56L16 40 29 56v32z\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M12 68h8v20h-8z\"/><g transform=\"translate(84 88) scale(0.6)\"><path d=\"M-22 0v-30h44V0\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M-17 -22h34v18h-34zM-26 -3h52v6h-52z\"/><\/g><path d=\"M31 50h38M31 42v16M69 42v16\" stroke=\"#000\" stroke-width=\"5\"/><text x=\"60\" y=\"32\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Arial\">20 ft+<\/text><\/svg>",
     "b": "FAR AWAY",
     "t": "More than 20 feet from any window, door or vent.",
     "s": [
@@ -534,9 +535,9 @@ window.KIT = {
     ]
    },
    {
-    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"translate(50 94) scale(1.15)\"><path d=\"M-22 0v-30h44V0\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M-17 -22h34v18h-34zM-26 -3h52v6h-52z\"/><\/g><path d=\"M28 28a11 11 0 0 1 4-21 17 17 0 0 1 32-2 12 12 0 0 1 8 23zM36 34l-5 12M52 34l-5 12M68 34l-5 12\" stroke=\"#000\" stroke-width=\"4\"/><path d=\"M14 4L86 50M86 4L14 50\" stroke=\"#fff\" stroke-width=\"13\"/><path d=\"M14 4L86 50M86 4L14 50\" stroke=\"#000\" stroke-width=\"7\"/><\/svg>",
+    "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><g transform=\"translate(50 94) scale(1.15)\"><path d=\"M-22 0v-30h44V0\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M-17 -22h34v18h-34zM-26 -3h52v6h-52z\"/><\/g><path d=\"M28 28a11 11 0 0 1 4-21 17 17 0 0 1 32-2 12 12 0 0 1 8 23zM36 34l-5 12M52 34l-5 12M68 34l-5 12\" fill=\"none\" stroke=\"#000\" stroke-width=\"4.5\"/><path d=\"M16 4L84 54\" stroke=\"#fff\" stroke-width=\"12\"/><path d=\"M16 4L84 54\" stroke=\"#000\" stroke-width=\"6\"/><\/svg>",
     "b": "DRY",
-    "t": "Keep rain and flood water off it. But never inside.",
+    "t": "Keep rain and flood water off it. But never run it inside.",
     "s": [
      "src-pw",
      "src-k"
@@ -553,26 +554,28 @@ window.KIT = {
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"22\" y=\"26\" width=\"56\" height=\"56\" rx=\"9\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><text x=\"50\" y=\"63\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Arial\">CO<\/text><path d=\"M12 40L2 34M10 56H0M88 40l10-6M90 56h10M50 18V6\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
     "b": "ALARM",
-    "t": "Carbon monoxide alarm beeps? Get out. Call 911.",
+    "t": "It beeps? Or you are dizzy, sick, with a headache? Go to fresh air. Call 911.",
     "s": [
-     "src-ca"
+     "src-ca",
+     "src-co",
+     "src-nc"
     ]
    }
   ],
   "boxes": [
    {
-    "h": "Never",
-    "t": "in a building, garage, shed or tent, or any partly closed space. Never plugged into a wall outlet.",
+    "h": "Never run it inside",
+    "t": "No building, garage, shed or tent, and no partly closed space, even with doors and windows open.",
     "s": [
      "src-k"
     ]
    },
    {
-    "h": "Dizzy, headache, sick?",
-    "t": "Get to fresh air. Call 911. Do not drive yourself.",
+    "h": "Never plug it into the building",
+    "t": "Not into a wall outlet. Not into the wiring, unless a qualified electrician put in the approved switch.",
     "s": [
-     "src-co",
-     "src-nc"
+     "src-k",
+     "src-el"
     ]
    }
   ],
@@ -580,22 +583,12 @@ window.KIT = {
    "legend": "Also at this workplace (optional)",
    "look": "lines",
    "none": {
-    "t": "Never connect it to the building's wiring unless a qualified electrician put in the approved switch.",
+    "t": "Never walk, swim or drive through flood water.",
     "s": [
-     "src-el",
-     "src-k"
+     "src-r"
     ]
    },
    "opts": [
-    {
-     "k": "wire",
-     "label": "Building wiring",
-     "t": "Never connect it to the building's wiring unless a qualified electrician put in the approved switch.",
-     "s": [
-      "src-el",
-      "src-k"
-     ]
-    },
     {
      "k": "flood",
      "label": "Flood water",

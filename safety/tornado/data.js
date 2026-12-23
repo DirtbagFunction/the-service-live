@@ -20,7 +20,7 @@ window.KIT = {
     {
      "q": "The warehouse floor",
      "pic": "img/p-ware.svg",
-     "alt": "Floor plan with this place lit up.",
+     "alt": "Floor plan with one place lit up: The warehouse floor",
      "a": "Not here",
      "t": "A big open room. Do not shelter in one. When a wide roof is held up only by the outside walls, it can come down.",
      "s": [
@@ -31,7 +31,7 @@ window.KIT = {
     {
      "q": "The elevator",
      "pic": "img/p-lift.svg",
-     "alt": "Floor plan with this place lit up.",
+     "alt": "Floor plan with one place lit up: The elevator",
      "a": "Not here",
      "t": "Not the elevator. If the power goes out, you could be trapped in it.",
      "s": [
@@ -41,7 +41,7 @@ window.KIT = {
     {
      "q": "The restroom: inside, no windows",
      "pic": "img/p-rest.svg",
-     "alt": "Floor plan with this place lit up.",
+     "alt": "Floor plan with one place lit up: The restroom: inside, no windows",
      "a": "Good place",
      "t": "A good place: a small inside room with no windows, on the lowest floor.",
      "s": [
@@ -52,7 +52,7 @@ window.KIT = {
     {
      "q": "The closet: inside, no windows",
      "pic": "img/p-closet.svg",
-     "alt": "Floor plan with this place lit up.",
+     "alt": "Floor plan with one place lit up: The closet: inside, no windows",
      "a": "Good place",
      "t": "A good place: small, inside, no windows, lowest floor.",
      "s": [
@@ -63,7 +63,7 @@ window.KIT = {
     {
      "q": "The cafeteria",
      "pic": "img/p-cafe.svg",
-     "alt": "Floor plan with this place lit up.",
+     "alt": "Floor plan with one place lit up: The cafeteria",
      "a": "Not here",
      "t": "A large open room, and it has big windows. Do not go there.",
      "s": [
@@ -74,7 +74,7 @@ window.KIT = {
     {
      "q": "The office with the windows",
      "pic": "img/p-office.svg",
-     "alt": "Floor plan with this place lit up.",
+     "alt": "Floor plan with one place lit up: The office with the windows",
      "a": "Not here",
      "t": "Windows and an outside wall. Flying debris is the greatest danger. Go further inside.",
      "s": [
@@ -85,7 +85,7 @@ window.KIT = {
     {
      "q": "The lobby with the glass front",
      "pic": "img/p-lobby.svg",
-     "alt": "Floor plan with this place lit up.",
+     "alt": "Floor plan with one place lit up: The lobby with the glass front",
      "a": "Not here",
      "t": "A glass front and outside doors. Stay away from them.",
      "s": [
@@ -95,7 +95,7 @@ window.KIT = {
     {
      "q": "The delivery truck outside",
      "pic": "img/p-truck.svg",
-     "alt": "Floor plan with this place lit up.",
+     "alt": "Floor plan with one place lit up: The delivery truck outside",
      "a": "Not here",
      "t": "A vehicle is one of the worst places to be. Cars, buses and trucks are easily tossed by the wind.",
      "s": [
@@ -115,7 +115,7 @@ window.KIT = {
    "type": "order",
    "id": "g2",
    "h": "The warning sounds: what do you do?",
-   "intro": "You are at work, and the tornado warning sounds. Put the five steps in order.",
+   "intro": "You are at work, and the tornado warning sounds. Put the four steps in order.",
    "steps": [
     {
      "t": "Stop what you are doing. Do not wait to see the tornado",
@@ -132,30 +132,23 @@ window.KIT = {
      ]
     },
     {
-     "t": "Inside the shelter, crouch down low",
+     "t": "In the shelter, crouch down low and cover your head and neck",
      "short": "Down",
      "s": [
-      "src-sp"
-     ]
-    },
-    {
-     "t": "Cover your head and neck with your arms",
-     "short": "Cover",
-     "s": [
+      "src-sp",
       "src-r"
      ]
     },
     {
-     "t": "Stay there, keep listening, and do what officials say",
+     "t": "Stay until the threat is over. Keep listening",
      "short": "Stay",
      "s": [
-      "src-af",
-      "src-r"
+      "src-af"
      ]
     }
    ],
    "end": {
-    "t": "That is it: stop, go, down, cover, stay. Ask today where your own shelter is.",
+    "t": "That is it: stop, go, down, stay. Ask today where your own shelter is.",
     "s": [
      "src-cp",
      "src-du",
@@ -473,8 +466,8 @@ window.KIT = {
   }
  ],
  "placard": {
-  "intro": "A sign that shows the way to your tornado shelter. Fill in the place your workplace has chosen, print it, and post it where people will see it.",
-  "head": "TORNADO: GO NOW",
+  "intro": "A sign that shows the way to your tornado shelter. Put in the shelter your workplace has chosen before you print it. The words already there are only for a sign with no place filled in. Print it, and post it where people will see it.",
+  "head": "TORNADO: GO INSIDE",
   "color": "green",
   "h": "Tornado warning? Go now to: {place}",
   "first": {
@@ -497,7 +490,7 @@ window.KIT = {
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M10 10h80v80H10z\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M34 34h32v32H34z\" fill=\"#000\"/><path d=\"M41 50l7 8 12-16\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\"/><path d=\"M2 42l16 16M18 42L2 58M82 42l16 16M98 42L82 58M42 82l16 16M58 82L42 98M42 2l16 16M58 2L42 18\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
     "b": "INSIDE",
-    "t": "Lowest floor. Not in a big open room. Away from windows, doors and outside walls.",
+    "t": "Lowest floor of a sturdy building. Not in a big open room. Away from windows, doors and outside walls.",
     "s": [
      "src-cd",
      "src-du",
@@ -524,16 +517,18 @@ window.KIT = {
   "boxes": [
    {
     "h": "Watch: get ready",
-    "t": "Tornadoes are possible. Check the way to the shelter.",
+    "t": "Tornadoes are possible. Check the way to the shelter. In a trailer? Move to a sturdy building.",
     "s": [
-     "src-ww"
+     "src-ww",
+     "src-sc"
     ]
    },
    {
     "h": "Warning: go now",
-    "t": "A tornado was seen or shows on radar. Do not wait to see it.",
+    "t": "A tornado was seen or shows on radar. Do not wait to see it. Stay until the threat is over.",
     "s": [
-     "src-cp"
+     "src-cp",
+     "src-af"
     ]
    }
   ],
