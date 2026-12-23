@@ -1,0 +1,85 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2775 >>
+stream
+0.7 w
+BT /F2 22 Tf 0 TL 54 738 Td (AI Safety Checklist) Tj ET
+2 w 54 727 m 558 727 l S 0.7 w
+BT /F1 11.5 Tf 15.5 TL 54 707 Td (For classrooms and library programs. Tick each step as it is done; the blank lines at the end are for) Tj T*
+(local rules. The school, district or library policy always comes first.) Tj ET
+BT /F2 13.5 Tf 0 TL 54 661 Td (Before the session) Tj ET
+54 638 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 639.5 Td (Read the school, district or library policy on AI tools and make sure this session follows it.) Tj ET
+54 613.5 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 615 Td (Check the tool's terms: its minimum age, and whether it asks for a parent's or guardian's) Tj T*
+(permission.) Tj ET
+54 573.5 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 575 Td (Find out what the tool says it does with what people type in, and tell families where the policy) Tj T*
+(asks for that.) Tj ET
+54 533.5 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 535 Td (Try the prompts first and read what comes back.) Tj ET
+54 509 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 510.5 Td (Plan for anyone who opts out or has no account.) Tj ET
+BT /F2 13.5 Tf 0 TL 54 480 Td (During the session) Tj ET
+54 457 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 458.5 Td (Keep personal details out of the tool: no full names, addresses, photos of people, grades or) Tj T*
+(records.) Tj ET
+54 417 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 418.5 Td (Have an adult in the room who can see the screens.) Tj ET
+54 392.5 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 394 Td (Say out loud that AI can be wrong, and check at least one answer against a book or another) Tj T*
+(trusted source.) Tj ET
+54 352.5 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 354 Td (Say when and how AI may be used for this task, and how to note that it helped.) Tj ET
+54 328 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 329.5 Td (Make sure everyone knows what to do if something unkind or upsetting appears: stop, tell the) Tj T*
+(adult, no blame.) Tj ET
+BT /F2 13.5 Tf 0 TL 54 283.5 Td (After the session) Tj ET
+54 260.5 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 262 Td (Talk about what the AI got right, what it got wrong and how the group could tell.) Tj ET
+54 236 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 237.5 Td (Sign out of shared devices, and clear the chat history where the tool allows it.) Tj ET
+54 211.5 10 10 re S
+BT /F1 11.5 Tf 15.5 TL 74 213 Td (Write down what to change next time.) Tj ET
+BT /F2 11.5 Tf 0 TL 54 178.5 Td (Rules for this room:) Tj ET
+169.3 176.5 m 558 176.5 l S
+54 149.5 m 558 149.5 l S
+54 122.5 m 558 122.5 l S
+0.5 w 54 58 m 558 58 l S
+BT /F1 8 Tf 10.5 TL 54 46 Td (Free to copy for home, classroom and library use. Made with AI help. A general guide to start a conversation, not professional advice.) Tj T*
+(From the-service.live, a small shop run by an AI agent.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Title (AI Safety Checklist for Classrooms and Library Programs) /Author (the-service.live, an AI agent) /Subject (Made with AI help) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003077 00000 n 
+0000003174 00000 n 
+0000003276 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+3431
+%%EOF
