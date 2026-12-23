@@ -17,14 +17,23 @@
   var CN = { A: 'paper, cloth, wood', B: 'flammable liquids', C: 'electrical equipment', D: 'metals', K: 'cooking oils and fats' };
   var val = function (n) { return form.elements[n].value.trim(); };
   function row(t, v) { return '<dt>' + t + '</dt><dd' + (v ? '' : ' class="blank"') + '>' + esc(v) + '</dd>'; }
+  function classLine(c) {
+    if (!c.length) return '<p class="cls"><b>Check the label for the types of fire it is approved for.</b></p>';
+    var has = function (x) { return c.indexOf(x) >= 0; }, no = [];
+    if (!has('B')) no.push('flammable liquids like gasoline'); if (!has('C')) no.push('electrical fires'); if (!has('K')) no.push('deep fryer fires');
+    no = no.length > 1 ? no.slice(0, -1).join(', ') + ' or ' + no[no.length - 1] : no.join('');
+    return '<p class="cls"><b>This extinguisher: class ' + c.join(', ') + '</b><br>' + c.map(function (x) { return x + ': ' + CN[x]; }).join('. ') + '. Use it only on ' + (c.length > 1 ? 'these types' : 'this type') + ' of fire.' + (no ? '<br><b>Do not use on ' + no + '.</b>' : '') +
+      (has('B') && has('C') && !has('A') ? '<br>If this is a CO2 extinguisher: do not touch the horn. Never use it in a small closed space with people in it.' : '') +
+      (has('K') ? '<br><b>In case of appliance fire, use this extinguisher only after the fixed fire suppression system has been actuated.</b> Shut off power to the appliance first.' : '') + '</p>';
+  }
   function placard() {
     var num = val('emergency') || '911', cls = 'ABCDK'.split('').filter(function (c) { return form.elements['c' + c].checked; });
     return '<div class="pl"><div class="pl-in"><div class="pl-head">SAFETY INSTRUCTIONS</div><div class="pl-body"><h4>How to use this fire extinguisher</h4>' +
       '<p class="first">First: sound the alarm. Call ' + esc(num) + '. Keep your way out behind you.</p>' +
+      '<div class="pl-two"><p><b>Use it only if</b>you are trained and allowed to, the fire is small and contained, your way out is clear, and this is the right type.</p><p><b>Get out if</b>the fire spreads, smoke is filling the room, it is hard to breathe, the extinguisher is empty, or you have any doubt.</p></div>' +
       '<div class="pl-pass"><div>' + pic('pull') + '<div><b>PULL</b><span>the pin</span></div></div><div>' + pic('aim') + '<div><b>AIM</b><span>low, at the base of the fire</span></div></div><div>' + pic('squeeze') + '<div><b>SQUEEZE</b><span>the handle</span></div></div><div>' + pic('sweep') + '<div><b>SWEEP</b><span>from side to side</span></div></div></div>' +
-      '<div class="pl-two"><p><b>Use it only if</b>you have been trained, the fire is small and contained, and this is the right type of extinguisher.</p><p><b>Get out if</b>the fire spreads, smoke fills the room, the extinguisher is empty, or you have any doubt.</p></div>' +
-      (cls.length ? '<p class="cls"><b>This extinguisher: class ' + cls.join(', ') + '</b><br>' + cls.map(function (c) { return c + ': ' + CN[c]; }).join('. ') + '.' + (cls.indexOf('K') >= 0 ? ' Class K: use only after the hood fire system has gone off.' : '') + '</p>' : '<p class="cls"><b>Check the label for the types of fire it is approved for.</b></p>') +
-      '<div class="pl-foot"><dl>' + (val('company') ? row('Company', val('company')) : '') + row('Extinguisher', val('location')) + row('Meet at', val('assembly')) + row('Emergency', num) + '</dl><div class="pl-qr">' + QR + 'Scan: 60-second refresher</div></div>' +
+      classLine(cls) +
+      '<div class="pl-foot"><dl>' + (val('company') ? row('Company', val('company')) : '') + row('Extinguisher', val('location')) + row('Meet at', val('assembly')) + row('Emergency', num) + '</dl><div class="pl-qr">' + QR + 'Scan before you need it: 60-second refresher</div></div>' +
       '<p class="fine">Training aid, not a certification. Follow your workplace\u2019s emergency plan.</p></div></div></div>';
   }
   var fit = 1;

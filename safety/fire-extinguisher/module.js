@@ -5,7 +5,7 @@
   document.documentElement.classList.add('js');
   function el(tag, props, kids) { var e = document.createElement(tag); for (var k in props || {}) { if (k === 'class') e.className = props[k]; else if (k === 'text') e.textContent = props[k]; else if (k.slice(0, 2) === 'on') e.addEventListener(k.slice(2), props[k]); else e.setAttribute(k, props[k]); } (kids || []).forEach(function (c) { e.appendChild(c); }); return e; }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  function say(box, text, src, bad) { box.className = 'say' + (bad ? ' no' : ''); box.textContent = ''; var p = el('p', { text: text + ' ' }); if (src) p.appendChild(el('span', { 'class': 's-src' }, [el('a', { href: '#' + src, text: '(' + D.src[src] + ')' })])); box.appendChild(p); }
+  function say(box, text, src, bad) { box.className = 'say' + (bad ? ' no' : ''); box.textContent = ''; var p = el('p', { text: text + ' ' }); [].concat(src || []).forEach(function (x) { p.appendChild(el('span', { 'class': 's-src' }, [el('a', { href: '#' + x, text: '(' + D.src[x] + ')' })])); }); box.appendChild(p); }
 
   /* ---- clips ---- */
   var voices = 'speechSynthesis' in window ? window.speechSynthesis : null, stopAll = [];
@@ -93,9 +93,9 @@
       box.appendChild(el('h4', { style: 'font:23px/1.2 var(--ui);margin:12px 0 0', text: w.q }));
       var o = el('div', { 'class': 'opts five' }); 'ABCDK'.split('').forEach(function (c) { var b = el('button', { type: 'button', 'class': 'opt', 'aria-label': 'Class ' + c, text: c }); b.addEventListener('click', function () {
         if (c === w.a) { b.classList.add('good'); $$('button', o).forEach(function (x) { x.disabled = true; }); if (!tried) right++; say(out, w.t, w.s); var n = el('button', { type: 'button', 'class': 's-btn', text: i < list.length - 1 ? 'Next fire' : 'See the result', onclick: function () { i++; i < list.length ? card() : end(); } }); box.appendChild(el('div', { 'class': 's-row' }, [n, el('span', { 'class': 'count', text: (i + 1) + ' of ' + list.length })])); n.focus({ preventScroll: true }); }
-        else { tried = true; b.classList.add('bad'); b.disabled = true; say(out, c + ' is for ' + names[c] + '. Try again.', 's6', true); } }); o.appendChild(b); });
+        else { tried = true; b.classList.add('bad'); b.disabled = true; say(out, c + ' is for ' + names[c] + '. ' + (w.a === 'K' ? 'Never use water or CO2 on a deep fryer fire. ' : '') + 'Try again.', w.a === 'K' ? ['s6', 's4'] : 's6', true); } }); o.appendChild(b); });
       box.appendChild(o); say(out, 'Which letter do you need on the label?'); box.appendChild(out); }
-    function end() { box.textContent = ''; var out = el('div', { 'class': 'say', 'aria-live': 'polite' }); say(out, 'You got ' + right + ' of ' + list.length + ' on the first try. At work, read the label before you need it: a multi-purpose A-B-C one covers classes A, B and C.', 's4'); box.appendChild(out); box.appendChild(el('div', { 'class': 's-row' }, [el('button', { type: 'button', 'class': 's-btn alt', text: 'Play again', onclick: start })])); }
+    function end() { box.textContent = ''; var out = el('div', { 'class': 'say', 'aria-live': 'polite' }); say(out, 'You got ' + right + ' of ' + list.length + ' on the first try. At work, read the label before you need it: a multi-purpose A-B-C one covers classes A, B and C. It is not for D (metals) or K (cooking oils).', ['s4', 's6']); box.appendChild(out); box.appendChild(el('div', { 'class': 's-row' }, [el('button', { type: 'button', 'class': 's-btn alt', text: 'Play again', onclick: start })])); }
     start();
   })();
 
