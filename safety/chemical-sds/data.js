@@ -385,7 +385,7 @@ window.KIT = {
      "pic": "img/health.svg",
      "name": "Health hazard",
      "m": "Serious harm, such as cancer",
-     "t": "Health hazard: serious harm to health, such as cancer, breathing allergy or organ damage.",
+     "t": "Health hazard: serious harm to health, such as cancer, breathing allergy, organ damage, or harm to fertility or an unborn baby.",
      "s": [
       "src-n"
      ]
@@ -669,7 +669,7 @@ window.KIT = {
       "Only one person may use it",
       "It is only bad for you if you swallow it"
      ],
-     "t": "Health hazard: serious harm to health, such as cancer, breathing allergy or organ damage.",
+     "t": "Health hazard: serious harm to health, such as cancer, breathing allergy, organ damage, or harm to fertility or an unborn baby.",
      "pic": "img/health.svg",
      "alt": "A red diamond with a black symbol",
      "s": [
@@ -776,7 +776,7 @@ window.KIT = {
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M16 10h52l16 16v66H16z\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linejoin=\"round\"/><text x=\"50\" y=\"50\" font-size=\"25\" font-weight=\"700\" text-anchor=\"middle\" font-family=\"Arial\">SDS<\/text><path d=\"M28 63h44M28 76h32\" stroke=\"#000\" stroke-width=\"6\"/><\/svg>",
     "b": "CHECK",
-    "t": "the SDS: section 4 first aid, 6 spills, 8 gear",
+    "t": "the SDS before you start: section 4 first aid, 6 spills, 8 gear",
     "s": [
      "src-d"
     ]
@@ -806,7 +806,7 @@ window.KIT = {
    "legend": "Pictograms on the containers here (optional, copy them from the labels)",
    "look": "pics",
    "none": {
-    "t": "Look for the red diamonds on the label: they show the hazard.",
+    "t": "Red diamonds on the label show hazards. No diamond? Still read the label and the SDS.",
     "s": [
      "src-h"
     ]

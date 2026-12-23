@@ -13,9 +13,9 @@
     if (P.first) h += '<p class="first">' + fill(P.first.t) + '</p>';
     if (P.steps) h += '<div class="pl-pass">' + P.steps.map(function (s) { return '<div>' + s.pic + '<div><b>' + esc(s.b) + '</b><span>' + fill(s.t) + '</span></div></div>'; }).join('') + '</div>';
     if (P.boxes) h += '<div class="pl-two">' + P.boxes.map(function (b) { return '<p><b>' + esc(b.h) + '</b>' + fill(b.t) + '</p>'; }).join('') + '</div>';
-    if (P.ticks) h += on.length ? (P.ticks.look === 'pics' ? '<div class="k-tick' + (on.length > 5 ? ' many' : '') + '">' + on.map(function (o) { return '<div>' + o.pic + '<b>' + esc(o.label) + '</b><span>' + esc(o.t) + '</span></div>'; }).join('') + '</div>' : '<ul class="k-lines">' + on.map(function (o) { return '<li>' + fill(o.t) + '</li>'; }).join('') + '</ul>') : P.ticks.none ? '<p class="cls"><b>' + esc(P.ticks.none.t) + '</b></p>' : '';
+    if (P.ticks) h += on.length ? (P.ticks.look === 'pics' ? '<div class="k-tick' + (on.length > 5 ? ' many' : '') + '">' + on.map(function (o) { return '<div>' + o.pic + '<b>' + esc(o.label) + '</b><span>' + esc(o.t) + '</span></div>'; }).join('') + '</div>' : '<ul class="k-lines">' + on.map(function (o) { return '<li>' + fill(o.t) + '</li>'; }).join('') + '</ul>') : P.ticks.none ? '<p class="cls"><b>' + fill(P.ticks.none.t) + '</b></p>' : '';
     h += '<div class="pl-foot"><dl>' + P.fields.map(function (f) { var v = val(f.name) || def[f.name]; return f.row && (v || !f.optional) ? '<dt>' + esc(f.row) + '</dt><dd' + (v ? '' : ' class="blank"') + '>' + esc(v) + '</dd>' : ''; }).join('') + (P.fixed || []).map(function (x) { return '<dt>' + esc(x.row) + '</dt><dd>' + esc(x.t) + '</dd>'; }).join('') + '</dl><div class="pl-qr">' + QR + esc(P.qrText) + '</div></div>';
-    return h + '<p class="fine">Training aid, not a certification. Follow your workplace\u2019s plan.</p></div></div></div>';
+    return h + '<p class="fine">Training aid, not a certification. ' + (document.querySelector('meta[name=robots]') ? 'Not yet reviewed by a qualified professional. ' : '') + 'Follow your workplace\u2019s plan.' + (P.fine ? ' ' + esc(P.fine) : '') + '</p></div></div></div>';
   }
   function size() { return form.elements.size.value; }
   function draw() { var h = $('#placardHost'); h.classList.toggle('s4', size() === '4x6'); h.innerHTML = '<div class="pl-frame">' + placard() + '</div>';

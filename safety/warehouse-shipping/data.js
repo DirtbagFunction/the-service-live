@@ -54,9 +54,10 @@ window.KIT = {
      ],
      "n": "Look at the back of the forklift",
      "ok": 1,
-     "t": "Someone is riding on the back. Never ride along unless you are allowed to and there is a safe place made for it.",
+     "t": "Someone is riding on the back. Never ride along unless you are allowed to and there is a seat for you.",
      "s": [
-      "src-t"
+      "src-t",
+      "src-nf"
      ]
     },
     {
@@ -69,7 +70,7 @@ window.KIT = {
      ],
      "n": "Look at the tall stack of boxes",
      "ok": 1,
-     "t": "This stack leans. Stacks must be stable, and not so high that they can slide or fall over. Stay away from it and tell someone.",
+     "t": "This stack leans, and it stands in the walkway. Stacks must be stable, and not so high that they can slide or fall over. Walkways must be kept clear. Stay away from it and tell someone.",
      "s": [
       "src-m",
       "src-y"
@@ -291,9 +292,10 @@ window.KIT = {
       "Yes, if it goes slowly",
       "Yes, but only inside the building"
      ],
-     "t": "Never ride along unless you are authorized and there is a safe place made for riding.",
+     "t": "Never ride along unless you are allowed to and there is a seat for you.",
      "s": [
-      "src-t"
+      "src-t",
+      "src-nf"
      ]
     },
     {
@@ -389,9 +391,10 @@ window.KIT = {
       "Anyone with a car license",
       "Anyone, if the boss is not there"
      ],
-     "t": "Operators must complete forklift training and an evaluation first. This page is not that training.",
+     "t": "Operators must complete forklift training and an evaluation first. Outside farming, nobody under 18 may use a forklift. This page is not that training.",
      "s": [
-      "src-t"
+      "src-t",
+      "src-nf"
      ]
     },
     {
@@ -524,7 +527,7 @@ window.KIT = {
     {
      "k": "dock",
      "label": "Dock edge",
-     "t": "Dock edge: stay back unless your job is there and you are trained.",
+     "t": "Dock edge: stay back unless you are working there, trained and allowed.",
      "s": [
       "src-f"
      ]
@@ -599,7 +602,8 @@ window.KIT = {
    }
   ],
   "qr": "#forklift",
-  "qrText": "Scan: one-minute refresher"
+  "qrText": "Scan: one-minute refresher",
+  "fine": "Not forklift operator training."
  },
  "signoff": {
   "h": "Warehouse and shipping floor: sign-off sheet",
