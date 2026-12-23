@@ -32,7 +32,7 @@ window.KIT = {
       "t": "Section 2: It lists the hazards, with the signal word, the hazard statements and the symbols.",
       "body": [
        "Signal word: DANGER",
-       "Flammable. Causes severe skin burns."
+       "Flammable. Causes severe skin burns and eye damage."
       ],
       "s": [
        "src-d"
@@ -190,11 +190,13 @@ window.KIT = {
    },
    "asks": [
     {
-     "q": "It splashed in a coworker's eye. What first aid does it need?",
+     "q": "A coworker is already flushing a splashed eye with water. Where are the rest of the first-aid steps?",
      "a": 4,
-     "t": "Section 4, first-aid measures. It covers eyes, skin, breathing it in and swallowing it.",
+     "t": "Section 4, first-aid measures. Flushing with water comes first, then somebody gets the sheet.",
      "s": [
-      "src-d"
+      "src-d",
+      "src-r",
+      "src-fa"
      ]
     },
     {
@@ -214,11 +216,12 @@ window.KIT = {
      ]
     },
     {
-     "q": "It is burning. Which extinguisher suits it?",
+     "q": "You are planning ahead for a fire. Which kinds of extinguisher suit this product?",
      "a": 5,
-     "t": "Section 5, fire-fighting measures. It names suitable and unsuitable ones.",
+     "t": "Section 5, fire-fighting measures. Look it up ahead of time. In a real fire, get out right away.",
      "s": [
-      "src-d"
+      "src-d",
+      "src-rh"
      ]
     },
     {
@@ -238,7 +241,7 @@ window.KIT = {
      ]
     },
     {
-     "q": "What must it not be mixed with?",
+     "q": "Which section is about dangerous reactions with other materials?",
      "a": 10,
      "t": "Section 10, stability and reactivity, lists incompatible materials.",
      "s": [
@@ -254,7 +257,7 @@ window.KIT = {
      ]
     },
     {
-     "q": "What symptoms can it cause, now or years later?",
+     "q": "Can it harm your health after years of use? Where are the details?",
      "a": 11,
      "t": "Section 11, toxicological information.",
      "s": [
@@ -312,9 +315,11 @@ window.KIT = {
      "pic": "img/flame.svg",
      "name": "Flame",
      "m": "It can catch fire",
-     "t": "Flame: it can catch fire.",
+     "t": "Flame: it can catch fire. Some kinds catch fire by themselves, or give off gas that burns when they get wet.",
      "s": [
-      "src-n"
+      "src-n",
+      "src-np",
+      "src-g"
      ]
     },
     {
@@ -340,9 +345,10 @@ window.KIT = {
      "pic": "img/cylinder.svg",
      "name": "Gas cylinder",
      "m": "Gas under pressure",
-     "t": "Gas cylinder: gas under pressure.",
+     "t": "Gas cylinder: gas under pressure. It may explode if heated.",
      "s": [
-      "src-n"
+      "src-n",
+      "src-g"
      ]
     },
     {
@@ -401,7 +407,7 @@ window.KIT = {
    "img": "img/room.svg",
    "iw": 1200,
    "ih": 1320,
-   "alt": "Drawing of a chemical store room: a shelf with a labeled bottle, a labeled drum and a jug with no label; a binder and a labeled spray bottle on the shelf below; a cabinet marked safety data sheets with a chain and padlock around it; protective gloves with a hole and tears; an eyewash station behind stacked boxes; a tipped bottle and a green puddle on the floor with nobody there; and a traffic cone.",
+   "alt": "Drawing of a chemical store room: a shelf with a labeled bottle, a labeled drum and a jug with no label; a cardboard box, a notice and a labeled spray bottle on the shelf below; a cabinet marked safety data sheets with a chain and padlock around it; protective gloves with a hole and tears; an eyewash station behind stacked boxes; a tipped bottle and a green puddle on the floor with nobody there; and a traffic cone.",
    "items": [
     {
      "id": "jug",
@@ -413,9 +419,10 @@ window.KIT = {
      ],
      "n": "Look at the plain jug on the top shelf",
      "ok": 1,
-     "t": "No label. Containers of hazardous chemicals at work must be labeled. Do not guess what is in it and do not use it. Tell your supervisor.",
+     "t": "No label. Containers of hazardous chemicals at work must be labeled. Do not open it, move it or use it. Tell your supervisor.",
      "s": [
-      "src-h"
+      "src-h",
+      "src-c"
      ]
     },
     {
@@ -576,11 +583,11 @@ window.KIT = {
     {
      "q": "You find a jug with no label. What do you do?",
      "o": [
-      "Do not use it, and tell your supervisor",
+      "Leave it alone and tell your supervisor",
       "Smell it to find out",
       "Pour it down the drain"
      ],
-     "t": "Containers of hazardous chemicals at work must be labeled. Do not guess, and do not empty chemicals into drains.",
+     "t": "Do not open it, move it or use it. Containers of hazardous chemicals at work must be labeled. Never empty chemicals into drains.",
      "s": [
       "src-h",
       "src-c"
@@ -620,14 +627,16 @@ window.KIT = {
      ]
     },
     {
-     "q": "Someone got the product in their eye. Which SDS section has the first aid?",
+     "q": "Someone got the product in their eye. What comes first?",
      "o": [
-      "Section 4",
-      "Section 9",
-      "Section 12"
+      "Flush the eye with water right away",
+      "Read the whole safety data sheet",
+      "Wait to see if it hurts"
      ],
-     "t": "Section 4, first-aid measures.",
+     "t": "Flush with water first and get help. Then somebody checks section 4 of the SDS for the rest of the first aid.",
      "s": [
+      "src-r",
+      "src-fa",
       "src-d"
      ]
     },
@@ -743,20 +752,21 @@ window.KIT = {
   "color": "green",
   "h": "Chemicals are used here",
   "first": {
-   "t": "Spill or exposure? Stay back, warn others, tell {spill}.",
+   "t": "On skin or in eyes? Flush with water now. Get help.",
    "s": [
-    "src-np",
-    "src-h",
-    "src-r"
+    "src-r",
+    "src-fa",
+    "src-c"
    ]
   },
   "steps": [
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><rect x=\"22\" y=\"8\" width=\"56\" height=\"84\" rx=\"5\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\"/><path d=\"M50 16L64 30 50 44 36 30z\" fill=\"none\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M32 56h36M32 67h36M32 78h24\" stroke=\"#000\" stroke-width=\"5\"/><\/svg>",
     "b": "READ",
-    "t": "the label before you use it. No label: do not use it.",
+    "t": "the label first. No label: leave it alone.",
     "s": [
-     "src-h"
+     "src-h",
+     "src-c"
     ]
    },
    {
@@ -778,8 +788,10 @@ window.KIT = {
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M8 82q-6-12 10-13 6-9 20-4 14-8 26 2 18-2 22 9 4 12-20 12H22q-10 0-14-6z\"/><path d=\"M50 6L74 48H26z\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M50 20v14M50 38v5\" stroke=\"#000\" stroke-width=\"6\"/><\/svg>",
     "b": "SPILL",
-    "t": "Clean up only if you are trained and the plan says so.",
+    "t": "Stay back, warn others, report it. Clean up only if trained.",
     "s": [
+     "src-r",
+     "src-np",
      "src-em",
      "src-h"
     ]
@@ -827,9 +839,10 @@ window.KIT = {
      "k": "cylinder",
      "label": "Gas cylinder",
      "pic": "<svg viewBox=\"0 0 100 100\" role=\"img\"><path d=\"M50 3.5L96.5 50 50 96.5 3.5 50z\" fill=\"#fff\" stroke=\"#d3222a\" stroke-width=\"5\"/><path transform=\"translate(20 20) scale(0.6)\" fill-rule=\"evenodd\" d=\"M99.3 35.3L98.5 32.9L96.9 31.7L94.6 32.6L92.2 32.6L90.8 33.3L88.8 33.4L86.8 34.5L85.1 34.5L82.2 35.3L79.3 35.3L78.3 35.0L76.9 33.4L73.3 31.2L72.3 30.9L69.6 31.2L54.3 36.0L45.3 37.9L37.5 40.4L29.2 41.9L21.6 44.7L13.8 46.0L4.9 48.7L2.5 50.1L1.5 52.0L0.5 55.9L1.2 60.3L2.9 64.0L5.6 68.1L7.1 68.3L8.0 68.9L10.7 68.8L33.6 61.8L44.0 59.6L60.4 54.5L69.1 53.0L77.2 50.4L79.8 48.2L80.1 46.0L80.8 45.2L80.8 44.0L81.8 42.6L83.4 41.8L88.5 40.9L91.2 39.7L94.6 39.2L96.6 38.2L98.0 38.2L98.6 37.7z\"/><\/svg>",
-     "t": "gas under pressure",
+     "t": "gas, may explode if hot",
      "s": [
-      "src-n"
+      "src-n",
+      "src-g"
      ]
     },
     {
@@ -898,10 +911,10 @@ window.KIT = {
    },
    {
     "name": "wash",
-    "label": "Where the eyewash or sink is",
+    "label": "Where to flush eyes and skin",
     "max": 60,
-    "ph": "Next to the mop sink",
-    "row": "Eyewash"
+    "ph": "Eyewash by the dock door",
+    "row": "Flush eyes, skin"
    },
    {
     "name": "spill",
@@ -945,15 +958,16 @@ window.KIT = {
  },
  "src": {
   "src-h": "OSHA 1910.1200",
+  "src-c": "CDC: chemicals",
   "src-n": "NOAA: pictogram table",
   "src-np": "NOAA: hazcom program",
+  "src-g": "UN: GHS book",
   "src-d": "OSHA: SDS table",
+  "src-r": "Ready.gov: hazmat",
+  "src-fa": "OSHA 1910.151",
+  "src-rh": "Ready.gov: chemicals",
   "src-p": "OSHA 1910.132",
   "src-ha": "OSHA 1910.138",
-  "src-r": "Ready.gov: hazmat",
-  "src-em": "OSHA 1910.120",
-  "src-fa": "OSHA 1910.151",
-  "src-c": "CDC: chemicals",
-  "src-rh": "Ready.gov: chemicals"
+  "src-em": "OSHA 1910.120"
  }
 };
