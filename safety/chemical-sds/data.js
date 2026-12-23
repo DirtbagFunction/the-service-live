@@ -200,11 +200,13 @@ window.KIT = {
      ]
     },
     {
-     "q": "A jug tipped over and it is spreading. How is a spill handled?",
+     "q": "You are planning ahead. How should a spill of this product be handled?",
      "a": 6,
-     "t": "Section 6, accidental release measures: precautions, gear, containing it and cleaning up.",
+     "t": "Section 6, accidental release measures. In a real spill, stay back, warn others and tell your supervisor first.",
      "s": [
-      "src-d"
+      "src-d",
+      "src-r",
+      "src-np"
      ]
     },
     {
@@ -363,8 +365,8 @@ window.KIT = {
     {
      "pic": "img/skull.svg",
      "name": "Skull and crossbones",
-     "m": "Poison: a short contact can kill",
-     "t": "Skull and crossbones: poison. Even a short contact can make you very ill or kill you.",
+     "m": "Poison: even one exposure can kill",
+     "t": "Skull and crossbones: poison. Breathing it in, swallowing it or getting it on your skin, even once, can make you very ill or kill you.",
      "s": [
       "src-n",
       "src-h"
@@ -465,10 +467,12 @@ window.KIT = {
      ],
      "n": "Look at the puddle on the floor",
      "ok": 1,
-     "t": "A spill, and nobody is dealing with it. Stay back, warn others, tell your supervisor right away, and follow the plan.",
+     "t": "A spill, and nobody is dealing with it. Stay back, warn others, tell your supervisor right away, and follow the plan. If there are fumes or danger of fire, get out.",
      "s": [
       "src-np",
-      "src-h"
+      "src-h",
+      "src-r",
+      "src-rh"
      ]
     },
     {
@@ -707,11 +711,11 @@ window.KIT = {
     {
      "q": "What does this pictogram mean?",
      "o": [
-      "Poison: even a short contact can kill",
+      "Poison: even one short exposure can kill",
       "It is out of date",
       "Keep it away from children only"
      ],
-     "t": "Skull and crossbones: it can poison you, and even kill, after a short contact.",
+     "t": "Skull and crossbones: it can poison you, and even kill, if you breathe it in, swallow it or get it on your skin, even once.",
      "pic": "img/skull.svg",
      "alt": "A red diamond with a black symbol",
      "s": [
@@ -738,7 +742,7 @@ window.KIT = {
       "No, the drum has one",
       "Only if it smells"
      ],
-     "t": "Yes. Only a container that you filled yourself, that only you use, and that you use up in that same shift can go without a label.",
+     "t": "Yes. You may skip the label on a portable container only if you filled it yourself from a labeled container, only you use it, and you use it only during that same shift.",
      "s": [
       "src-h"
      ]
@@ -788,10 +792,11 @@ window.KIT = {
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M8 82q-6-12 10-13 6-9 20-4 14-8 26 2 18-2 22 9 4 12-20 12H22q-10 0-14-6z\"/><path d=\"M50 6L74 48H26z\" fill=\"none\" stroke=\"#000\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M50 20v14M50 38v5\" stroke=\"#000\" stroke-width=\"6\"/><\/svg>",
     "b": "SPILL",
-    "t": "Stay back, warn others, report it. Clean up only if trained.",
+    "t": "Stay back, warn, report. Fumes or fire danger: get out. Clean up only if trained.",
     "s": [
      "src-r",
      "src-np",
+     "src-rh",
      "src-em",
      "src-h"
     ]
@@ -950,7 +955,7 @@ window.KIT = {
   "topic": "labels, the nine pictograms, the safety data sheet (SDS), protective gear, and what to do about a spill.",
   "col": "Shown where the SDS are",
   "fine": {
-   "t": "OSHA requires training on the hazardous chemicals in the work area when employees start there and when a new kind of hazard comes in: 29 CFR 1910.1200(h).",
+   "t": "OSHA requires training on the hazardous chemicals in the work area when employees start there and when a new kind of hazard comes in: 29 CFR 1910.1200(h). This page alone does not meet that rule: people must also be trained on the chemicals, labels and emergency steps at their own workplace.",
    "s": [
     "src-h"
    ]
@@ -968,6 +973,7 @@ window.KIT = {
   "src-rh": "Ready.gov: chemicals",
   "src-p": "OSHA 1910.132",
   "src-ha": "OSHA 1910.138",
-  "src-em": "OSHA 1910.120"
+  "src-em": "OSHA 1910.120",
+  "src-nd": "NIOSH: disinfectants"
  }
 };

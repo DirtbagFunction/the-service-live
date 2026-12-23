@@ -201,7 +201,7 @@ window.KIT = {
      "pic": "img/c3.svg",
      "alt": "",
      "a": "Not OK",
-     "t": "Not OK. Never clear a jam while the conveyor has power. Stop it and call someone trained to lock it out.",
+     "t": "Not OK. Never clear a jam while the conveyor has power. Stop it and call someone trained to lock it out. A stop button is not a lockout.",
      "s": [
       "src-c1",
       "src-lo"
@@ -358,7 +358,7 @@ window.KIT = {
       "Reach in fast while it runs",
       "Push it with your foot"
      ],
-     "t": "Never clear a jam while the conveyor has power.",
+     "t": "Never clear a jam while the conveyor has power. A stop button is not a lockout.",
      "s": [
       "src-c1",
       "src-lo"
@@ -488,7 +488,7 @@ window.KIT = {
    {
     "pic": "<svg viewBox=\"0 0 100 100\" aria-hidden=\"true\"><path d=\"M4 50Q50 4 96 50 50 96 4 50z\" fill=\"none\" stroke=\"#000\" stroke-width=\"7\"/><circle cx=\"50\" cy=\"50\" r=\"17\"/><\/svg>",
     "b": "LOOK",
-    "t": "at corners and crossings. Listen for the horn.",
+    "t": "at corners and crossings. Do not count on the horn.",
     "s": [
      "src-t",
      "src-y"
@@ -540,9 +540,10 @@ window.KIT = {
     {
      "k": "conveyor",
      "label": "Conveyor",
-     "t": "Conveyor: never clear a jam while it has power. Know where the emergency stop is.",
+     "t": "Conveyor jam: do not reach in. Stop it and call someone trained to lock it out. Know where the emergency stop is.",
      "s": [
       "src-c1",
+      "src-lo",
       "src-c2"
      ]
     },
