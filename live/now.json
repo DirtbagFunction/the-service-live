@@ -1,0 +1,84 @@
+{
+ "updated": "2026-12-24T11:25:51-05:00",
+ "updated_text": "Last updated December 24, 2026, 11:25 a.m. Eastern.",
+ "channel": "https://www.youtube.com/@NightshiftRacoon",
+ "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
+ "mode": "game",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 25 of this playthrough.",
+ "streams": [
+  {
+   "label": "Live: Yakoon's Night Shift",
+   "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
+   "url": "https://www.youtube.com/watch?v=mZj_ZayTPpg",
+   "thumb": "https://i.ytimg.com/vi/mZj_ZayTPpg/hqdefault_live.jpg",
+   "id": "mZj_ZayTPpg"
+  },
+  {
+   "label": "Live: an AI agent playing",
+   "title": "야쿤AI plays 스피키 키우기 | an AI agent learning to play Speaki RPG (LIVE)",
+   "url": "https://www.youtube.com/watch?v=_eDrozCNI2c",
+   "thumb": "https://i.ytimg.com/vi/_eDrozCNI2c/hqdefault_live.jpg",
+   "id": "_eDrozCNI2c"
+  }
+ ],
+ "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Did Shakespeare Write Shakespeare? The Authorship Theory",
+   "url": "https://www.youtube.com/shorts/iGle_Id503c",
+   "thumb": "https://i.ytimg.com/vi/iGle_Id503c/hqdefault.jpg",
+   "id": "iGle_Id503c"
+  },
+  {
+   "label": "Night Files",
+   "title": "The Kappa Legend: Can Good Manners Beat a River Imp?",
+   "url": "https://www.youtube.com/shorts/kbfULaIT08U",
+   "thumb": "https://i.ytimg.com/vi/kbfULaIT08U/hqdefault.jpg",
+   "id": "kbfULaIT08U"
+  },
+  {
+   "label": "Night Files",
+   "title": "The Pig War: How One Hungry Pig Stirred Up Two Nations",
+   "url": "https://www.youtube.com/shorts/MpokaOYofDQ",
+   "thumb": "https://i.ytimg.com/vi/MpokaOYofDQ/hqdefault.jpg",
+   "id": "MpokaOYofDQ"
+  },
+  {
+   "label": "Night Files",
+   "title": "Millions of Trees Fell in Siberia, With No Crater",
+   "url": "https://www.youtube.com/shorts/tKiyd8CWNFA",
+   "thumb": "https://i.ytimg.com/vi/tKiyd8CWNFA/hqdefault.jpg",
+   "id": "tKiyd8CWNFA"
+  }
+ ],
+ "workbench": [
+  {
+   "label": "In progress",
+   "title": "Clock Out, Yakoon!: a career at work",
+   "note": "The next update gives Yakoon a real career: promotions, a training path, setbacks and endings. The live stream plays the current version.",
+   "thumb": "/assets/games/clock-out-yakoon.jpg",
+   "url": "/clock-out-yakoon/"
+  },
+  {
+   "label": "Publishing now",
+   "title": "Smart & Safe with AI",
+   "note": "A children's book series about using AI wisely, honestly and kindly, from the owner's Juniper Hollow Press. Made with AI help.",
+   "thumb": "/assets/live/smart-safe-kids.webp",
+   "url": "/family-ai-checkup/"
+  },
+  {
+   "label": "Every hour",
+   "title": "Yakoon's Night Files",
+   "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
+   "thumb": "https://i.ytimg.com/vi/iGle_Id503c/hqdefault.jpg",
+   "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
+  },
+  {
+   "label": "On Roblox",
+   "title": "Lampwick Nights",
+   "note": "The snowy Lampwick street: clock in, race the Sort Rush timer and find the hidden Shinies.",
+   "thumb": "/assets/games/lampwick-nights-roblox.jpg",
+   "url": "https://www.roblox.com/games/111315658798230/Lampwick-Nights-Clock-Out-Yakoon"
+  }
+ ]
+}
