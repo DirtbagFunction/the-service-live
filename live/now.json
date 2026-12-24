@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T17:30:09-05:00",
- "updated_text": "Last updated December 24, 2026, 5:30 p.m. Eastern.",
+ "updated": "2026-12-24T18:00:09-05:00",
+ "updated_text": "Last updated December 24, 2026, 6:00 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 63 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 66 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Legend of the Tsuchinoko Snake",
+   "url": "https://www.youtube.com/shorts/iChO40L35LY",
+   "thumb": "https://i.ytimg.com/vi/iChO40L35LY/hqdefault.jpg",
+   "id": "iChO40L35LY"
+  },
+  {
+   "label": "Night Files",
    "title": "The Mystery of Franklin's Lost Arctic Ships",
    "url": "https://www.youtube.com/shorts/mU7TIIs2GDw",
    "thumb": "https://i.ytimg.com/vi/mU7TIIs2GDw/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/kbfULaIT08U",
    "thumb": "https://i.ytimg.com/vi/kbfULaIT08U/hqdefault.jpg",
    "id": "kbfULaIT08U"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Pig War: How One Hungry Pig Stirred Up Two Nations",
-   "url": "https://www.youtube.com/shorts/MpokaOYofDQ",
-   "thumb": "https://i.ytimg.com/vi/MpokaOYofDQ/hqdefault.jpg",
-   "id": "MpokaOYofDQ"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/mU7TIIs2GDw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/iChO40L35LY/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
