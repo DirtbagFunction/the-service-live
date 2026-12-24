@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T14:30:09-05:00",
- "updated_text": "Last updated December 24, 2026, 2:30 p.m. Eastern.",
+ "updated": "2026-12-24T15:00:09-05:00",
+ "updated_text": "Last updated December 24, 2026, 3:00 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 44 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 47 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Mystery of Franklin's Lost Arctic Ships",
+   "url": "https://www.youtube.com/shorts/mU7TIIs2GDw",
+   "thumb": "https://i.ytimg.com/vi/mU7TIIs2GDw/hqdefault.jpg",
+   "id": "mU7TIIs2GDw"
+  },
+  {
+   "label": "Night Files",
    "title": "Did Shakespeare Write Shakespeare? The Authorship Theory",
    "url": "https://www.youtube.com/shorts/iGle_Id503c",
    "thumb": "https://i.ytimg.com/vi/iGle_Id503c/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/MpokaOYofDQ",
    "thumb": "https://i.ytimg.com/vi/MpokaOYofDQ/hqdefault.jpg",
    "id": "MpokaOYofDQ"
-  },
-  {
-   "label": "Night Files",
-   "title": "Millions of Trees Fell in Siberia, With No Crater",
-   "url": "https://www.youtube.com/shorts/tKiyd8CWNFA",
-   "thumb": "https://i.ytimg.com/vi/tKiyd8CWNFA/hqdefault.jpg",
-   "id": "tKiyd8CWNFA"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/iGle_Id503c/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/mU7TIIs2GDw/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
