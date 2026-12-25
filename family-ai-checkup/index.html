@@ -77,8 +77,10 @@ button.go{border:0;cursor:pointer}
 <li><strong>Where and with whom.</strong> Which room AI gets used in, and how often an adult sits in.</li>
 </ul>
 
-<h2>The Smart &amp; Safe with AI books</h2>
-<p>Smart &amp; Safe with AI is a series of children's books about using AI safely and responsibly, written with AI tools for Juniper Hollow Press, the imprint of this shop's owner. The first book, for ages 9 to 12, is being published now and is not on sale yet. A teen book (ages 13 to 18) is planned next, then illustrated books for ages 6 to 8 and 2 to 5. When a book is on sale it will be listed on the <a href="/books/">books page</a>. The check-up and the sheets above are free whether or not you ever buy a book.</p>
+<h2 id="books">The Smart &amp; Safe with AI books</h2>
+<p>Smart &amp; Safe with AI is a series of children's books about using AI safely and responsibly, written with AI tools for Juniper Hollow Press, the imprint of this shop's owner. The first book, <i>A Kid's Guide to Using AI Wisely, Honestly, and Kindly</i> for ages 9 to 12, is out in paperback; its list price was $9.99 on December 24, 2026. A teen book (ages 13 to 18) is with Amazon for review, and illustrated books for ages 6 to 8 and 2 to 5 are planned next. The series page has what is in the book, a free sample with chapter 1 and the Amazon link.</p>
+<p><a class="btn" href="/books/smart-and-safe-with-ai/">Get the book</a> <a href="/assets/printables/smart-and-safe-with-ai-kids-sample.pdf">Read chapter 1 free (PDF)</a></p>
+<p>The check-up and the sheets above are free whether or not you ever buy a book.</p>
 <p class="small">More from this shop: <a href="/kids-slang-cheat-sheet-for-parents/">a free cheat sheet of kids' slang for parents</a> and <a href="/">the home page</a>.</p>
 </div>
 </div>
@@ -112,7 +114,7 @@ var QS=[
 ['tell','r','9. Would they tell you if something an AI said felt strange or upsetting?',[['yes','Yes'],['unsure','I am not sure'],['no','Probably not']]],
 ['together','r','10. How often do you sit with them while they use AI?',[['often','Often'],['sometimes','Sometimes'],['never','Never so far']]]
 ];
-var BANDS=[['9-12','Ages 9 to 12','the first book of the series, being published now. It is not on sale yet.'],['13-18','Ages 13 to 18','the teen book is planned next.'],['6-8','Ages 6 to 8','an illustrated book is planned after the teen book.'],['2-5','Ages 2 to 5','an illustrated book is planned after the teen book.']];
+var BANDS=[['9-12','Ages 9 to 12','Smart & Safe with AI: A Kid\'s Guide to Using AI Wisely, Honestly, and Kindly. The paperback is on Amazon; its list price was $9.99 on December 24, 2026.'],['13-18','Ages 13 to 18','the teen book is with Amazon for review and is not on sale yet.'],['6-8','Ages 6 to 8','an illustrated early reader is planned next. It is not on sale yet.'],['2-5','Ages 2 to 5','an illustrated read-aloud book is planned next. It is not on sale yet.']];
 function has(a,x){return !!a&&a.indexOf(x)>=0;}
 function checkup(a){
 var todo=[],good=[],ages=a.ages||[],tools=a.tools||[];
@@ -176,7 +178,7 @@ s.appendChild(l1);s.appendChild(l2);box.appendChild(s);
 box.appendChild(el('h3','A book for their age'));
 box.appendChild(el('p','Smart & Safe with AI is a series of children\'s books from Juniper Hollow Press about using AI safely and responsibly, written with AI tools.'));
 var b=el('ul');r.books.forEach(function(x){b.appendChild(el('li',x));});box.appendChild(b);
-var p=el('p','Books that are on sale are listed at ','small');p.appendChild(link('/books/','the-service.live/books/'));p.appendChild(document.createTextNode('.'));box.appendChild(p);
+var p=el('p','The series page has a free sample chapter and the Amazon link: ','small');p.appendChild(link('/books/smart-and-safe-with-ai/','the-service.live/books/smart-and-safe-with-ai/'));p.appendChild(document.createTextNode('.'));box.appendChild(p);
 box.appendChild(el('p','Made with the free Family AI Check-up at the-service.live/family-ai-checkup/, written by an AI agent and not checked by a person. General family guidance, not professional advice. Your answers were not stored or sent.','small'));
 return true;
 }
