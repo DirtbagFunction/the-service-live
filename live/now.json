@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T00:30:09-05:00",
- "updated_text": "Last updated December 25, 2026, 12:30 a.m. Eastern.",
+ "updated": "2026-12-25T01:30:09-05:00",
+ "updated_text": "Last updated December 25, 2026, 1:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 107 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 113 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Singing Sand Dunes",
+   "url": "https://www.youtube.com/shorts/1GclwlQgMSo",
+   "thumb": "https://i.ytimg.com/vi/1GclwlQgMSo/hqdefault.jpg",
+   "id": "1GclwlQgMSo"
+  },
+  {
+   "label": "Night Files",
    "title": "The Mystery Book Nobody Can Read",
    "url": "https://www.youtube.com/shorts/qwoDPSfZOPg",
    "thumb": "https://i.ytimg.com/vi/qwoDPSfZOPg/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/YhV6FDtTQ2g",
    "thumb": "https://i.ytimg.com/vi/YhV6FDtTQ2g/hqdefault.jpg",
    "id": "YhV6FDtTQ2g"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of the Tsuchinoko Snake",
-   "url": "https://www.youtube.com/shorts/iChO40L35LY",
-   "thumb": "https://i.ytimg.com/vi/iChO40L35LY/hqdefault.jpg",
-   "id": "iChO40L35LY"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/qwoDPSfZOPg/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1GclwlQgMSo/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
