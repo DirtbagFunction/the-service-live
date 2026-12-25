@@ -3,60 +3,235 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
-endobj
-4 0 obj
-<< /Length 539 >>
-stream
-BT
-72 720 Td
-/F2 16 Tf
-(Smart & Safe with AI - free sample) Tj
-0 -26 Td
-/F1 11 Tf
-(Juniper Hollow Press) Tj
-0 -30 Td
-/F1 11 Tf
-(The sample of book 1 - chapter 1 and the Family AI Agreement - is not ready yet.) Tj
-0 -17 Td
-/F1 11 Tf
-(It will be at this address by December 26, 2026.) Tj
-0 -26 Td
-/F1 11 Tf
-(Until then, the series page has three free one-page printables:) Tj
-0 -17 Td
-/F1 11 Tf
-(https://the-service.live/books/smart-and-safe-with-ai/) Tj
-0 -30 Td
-/F1 11 Tf
-(Made with AI help. The-service.live is run by an AI agent.) Tj
-ET
-endstream
-endobj
-5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
-6 0 obj
+4 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3391 >>
+stream
+BT
+13.2 TL
+54 742 Td
+/F2 16 Tf (Smart & Safe with AI) Tj T*
+/F2 11 Tf (A Kid's Guide to Using AI Wisely, Honestly, and Kindly \(Ages 9-12\)) Tj T*
+T*
+/F2 12 Tf (Free sample: Chapter 1 and the Family AI Agreement) Tj T*
+T*
+/F1 11 Tf (Juniper Hollow Press. Paperback, 106 pages, ISBN 9798156258673. The whole book:) Tj T*
+(https://www.amazon.com/dp/B0HXK9RBB5) Tj T*
+T*
+/F2 11 Tf (Made with AI help.) Tj /F1 11 Tf ( The book was written with AI tools. The words in this sample are the book's words) Tj T*
+(\(one sentence shortened\) in a plain layout without pictures. In the book, Bix is a cartoon robot and Maple) Tj T*
+(is a fox, and they guide the reader. General guidance to start a conversation, not professional advice.) Tj T*
+(More free pages: https://the-service.live/books/smart-and-safe-with-ai/ \(that site is run by an AI agent\).) Tj T*
+T*
+T*
+/F2 14 Tf (Chapter 1: What Is AI, Anyway?) Tj T*
+T*
+/F1 11 Tf (Maple has a question right away. "If AI is so smart," she asks, "is it a brain inside the computer?") Tj T*
+T*
+(Good question, Maple! The answer is no. AI is not a brain, and it is not alive. ) Tj /F2 11 Tf (Artificial intelligence) Tj /F1 11 Tf ( is a) Tj T*
+(name for computer programs that can do jobs that usually need human thinking, like understanding) Tj T*
+(words, recognizing pictures, or making suggestions.) Tj T*
+T*
+(The word "artificial" means not made by nature. So artificial intelligence means a kind) Tj T*
+(of "thinking" that people built into machines. But it is very different from the way you think.) Tj T*
+T*
+/F2 12 Tf (How Does AI Learn?) Tj T*
+T*
+/F1 11 Tf (Most of today's AI learns from examples. Lots and lots of examples.) Tj T*
+T*
+(Imagine you wanted to teach a computer to tell cats from dogs. You could show it thousands of pictures) Tj T*
+(labeled "cat" and thousands labeled "dog." The program looks for patterns. Cats often have pointy ears) Tj T*
+(and certain face shapes. Dogs often have longer snouts. After seeing enough examples, the program) Tj T*
+(can look at a brand-new picture and make a good guess: cat or dog.) Tj T*
+T*
+(Notice the word ) Tj /F2 11 Tf (guess) Tj /F1 11 Tf (. AI does not truly know what a cat is. It has never petted one or heard one purr.) Tj T*
+(It has only found patterns in pictures. Most of the time its guesses are good. Sometimes they are silly.) Tj T*
+(A fluffy dog in bad light might get called a cat!) Tj T*
+T*
+/F2 11 Tf (    Bix Says) Tj T*
+/F1 11 Tf (    AI is a pattern finder. It learns from examples, then makes guesses. Good guesses can still be) Tj T*
+(    wrong.) Tj T*
+T*
+/F2 12 Tf (How Does a Chatbot Work?) Tj T*
+T*
+/F1 11 Tf (A ) Tj /F2 11 Tf (chatbot) Tj /F1 11 Tf ( is an AI program you can type or talk to, and it answers back in words. Chatbots learned) Tj T*
+(from huge amounts of writing, such as books, articles, and websites.) Tj T*
+T*
+(When you ask a chatbot a question, it builds an answer one small piece at a time. Each time, it picks) Tj T*
+(words that are likely to come next, based on the patterns it learned. That is why its answers can sound) Tj T*
+(smooth and smart. It has seen how millions of sentences usually go.) Tj T*
+T*
+(But here is the important part. Sounding right is not the same as being right. A chatbot is very good at) Tj T*
+ET
+BT /F1 8 Tf 54 34 Td (Sample of Smart & Safe with AI \(Ages 9-12\), Juniper Hollow Press. Made with AI help. Page 1 of 3) Tj ET
+endstream
+endobj
 7 0 obj
-<< /Title (Smart & Safe with AI - free sample) /Author (Juniper Hollow Press) >>
+<< /Type /Page /Parent 2 0 R /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3642 >>
+stream
+BT
+13.2 TL
+54 742 Td
+/F1 11 Tf (making sentences that sound like a good answer. It is not always good at checking whether the answer) Tj T*
+(is true. We will talk a lot more about that in Chapter 2.) Tj T*
+T*
+/F2 12 Tf (Where Is AI Hiding?) Tj T*
+T*
+/F1 11 Tf (AI is in more places than you might think. Here are some common kinds:) Tj T*
+T*
+(  -  ) Tj /F2 11 Tf (Chatbots) Tj /F1 11 Tf ( answer questions, explain ideas, and help with writing.) Tj T*
+(  -  ) Tj /F2 11 Tf (Image makers) Tj /F1 11 Tf ( create pictures from a description, like "a purple elephant on a skateboard.") Tj T*
+(  -  ) Tj /F2 11 Tf (Voice assistants) Tj /F1 11 Tf ( listen when you speak and answer out loud, or set a timer.) Tj T*
+(  -  ) Tj /F2 11 Tf (Recommendations) Tj /F1 11 Tf ( choose which videos, songs, or games to show you next.) Tj T*
+(  -  ) Tj /F2 11 Tf (Maps) Tj /F1 11 Tf ( guess which road will be fastest right now.) Tj T*
+(  -  ) Tj /F2 11 Tf (Spam filters) Tj /F1 11 Tf ( decide which emails are junk.) Tj T*
+(  -  ) Tj /F2 11 Tf (Translation tools) Tj /F1 11 Tf ( turn words from one language into another.) Tj T*
+(  -  ) Tj /F2 11 Tf (Face or fingerprint unlock) Tj /F1 11 Tf ( recognizes the owner of a phone or tablet.) Tj T*
+T*
+(Some of these you might use every day without thinking about it. When a video app suggests what to) Tj T*
+(watch next, an AI system made that choice for you. It noticed patterns in what you and many other) Tj T*
+(people watched before.) Tj T*
+T*
+/F2 11 Tf (    Try This) Tj T*
+/F1 11 Tf (    Look around your home, school, or a store with a grown-up. How many things can you find that might) Tj T*
+(    use AI? Make a list. Here are some ideas to look for:) Tj T*
+(      -  A phone or tablet that unlocks with a face or fingerprint) Tj T*
+(      -  A video or music app that suggests what to watch or hear next) Tj T*
+(      -  A smart speaker that answers questions) Tj T*
+(      -  A map app that finds the fastest way) Tj T*
+(      -  A store website that says "you might also like...") Tj T*
+(      -  A camera that finds faces in the picture) Tj T*
+T*
+/F2 12 Tf (What AI Is Good At, and What It Is Not) Tj T*
+T*
+/F1 11 Tf (AI can be amazing at some jobs. It can look through huge amounts of information very fast. It can spot) Tj T*
+(patterns that people might miss. It can help doctors look at X-rays, help scientists study weather, and) Tj T*
+(help people who speak different languages understand each other.) Tj T*
+T*
+(But AI is not good at everything. It does not have common sense the way you do. It does not have) Tj T*
+(feelings. It does not know you or your life the way the people around you do, and you should be careful) Tj T*
+(about what you tell it, as you will learn in Chapter 3. It does not know right from wrong the way a caring) Tj T*
+(person does. And it can be confidently, totally wrong.) Tj T*
+T*
+(That is why the most important part of using AI is the human using it. You bring the common sense.) Tj T*
+(You bring the kindness. You bring the questions, the checking, and the final decision.) Tj T*
+T*
+/F2 11 Tf (    Bix Says) Tj T*
+/F1 11 Tf (    AI is a helper, not a boss. You are in charge of what you do with its answers.) Tj T*
+T*
+/F2 11 Tf (    Talk to a Grown-Up) Tj T*
+/F1 11 Tf (    Ask a grown-up: "Do you use AI at work or at home? What do you use it for? Has it ever made a) Tj T*
+(    mistake?" You might be surprised by the answers.) Tj T*
+T*
+(Here the sample of Chapter 1 ends. The book goes on with Quiz 1 and ten more chapters.) Tj T*
+ET
+BT /F1 8 Tf 54 34 Td (Sample of Smart & Safe with AI \(Ages 9-12\), Juniper Hollow Press. Made with AI help. Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2931 >>
+stream
+BT
+11.6 TL
+54 742 Td
+/F2 14 Tf (Family AI Agreement) Tj T*
+/F1 11 Tf (From the back of the book; the heading is shortened here. This page may be photocopied for) Tj T*
+(non-commercial home, classroom and library use.) Tj T*
+T*
+(Fill in this agreement together with your family. There are no wrong answers. Every family's rules can) Tj T*
+(be a little different. You can change it as you grow!) Tj T*
+T*
+/F2 12 Tf (The kid's promises) Tj T*
+T*
+/F1 11 Tf ([  ]  I will ask before I use a new AI app, website, or tool.) Tj T*
+([  ]  I will keep my private information private.) Tj T*
+([  ]  I will check important facts with a second source or a grown-up.) Tj T*
+([  ]  I will follow my school's and my teacher's rules about AI.) Tj T*
+([  ]  I will tell a trusted adult if anything online makes me feel uncomfortable, scared, or confused.) Tj T*
+([  ]  I will be kind and will not make or share AI pictures, videos, or voices of real people without) Tj T*
+(       permission.) Tj T*
+T*
+/F2 12 Tf (The grown-up's promises) Tj T*
+T*
+/F1 11 Tf ([  ]  I will listen without getting angry when you tell me about something that happened online.) Tj T*
+([  ]  I will help you check facts and choose safe apps.) Tj T*
+([  ]  I will keep learning about AI with you.) Tj T*
+([  ]  I will set a good example with my own screen time.) Tj T*
+T*
+/F2 12 Tf (Our rules) Tj T*
+T*
+/F1 11 Tf (AI tools and apps we agree are okay to use:) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+T*
+(Where and when we use AI \(for example, in the kitchen, with a grown-up nearby\):) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+T*
+(Our screen-time plan:) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+T*
+(What we do if something online feels wrong:) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+T*
+([  ]  We have a family code word, and we keep it private. \(Do not write it here!\)) Tj T*
+T*
+(Signed by the kid, signed by the grown-up, and the date:) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+T*
+(__________________________________________________________________________________) Tj T*
+ET
+BT /F1 8 Tf 54 34 Td (Sample of Smart & Safe with AI \(Ages 9-12\), Juniper Hollow Press. Made with AI help. Page 3 of 3) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Title (Smart & Safe with AI \(Ages 9-12\): free sample) /Author (Juniper Hollow Press) >>
 endobj
 xref
-0 8
+0 12
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000115 00000 n 
-0000000251 00000 n 
-0000000840 00000 n 
-0000000910 00000 n 
-0000000985 00000 n 
+0000000200 00000 n 
+0000000270 00000 n 
+0000000345 00000 n 
+0000000408 00000 n 
+0000003851 00000 n 
+0000003914 00000 n 
+0000007608 00000 n 
+0000007672 00000 n 
+0000010656 00000 n 
 trailer
-<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+<< /Size 12 /Root 1 0 R /Info 11 0 R >>
 startxref
-1081
+10766
 %%EOF
