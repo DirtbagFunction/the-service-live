@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T07:30:09-05:00",
- "updated_text": "Last updated December 25, 2026, 7:30 a.m. Eastern.",
+ "updated": "2026-12-25T08:30:09-05:00",
+ "updated_text": "Last updated December 25, 2026, 8:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 149 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 156 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Aswang: A Filipino Folklore Tale",
+   "url": "https://www.youtube.com/shorts/M6-JrFOOVEw",
+   "thumb": "https://i.ytimg.com/vi/M6-JrFOOVEw/hqdefault.jpg",
+   "id": "M6-JrFOOVEw"
+  },
+  {
+   "label": "Night Files",
    "title": "The Pastry War",
    "url": "https://www.youtube.com/shorts/WjH0AyqRFlc",
    "thumb": "https://i.ytimg.com/vi/WjH0AyqRFlc/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/ooauWCs-dK0",
    "thumb": "https://i.ytimg.com/vi/ooauWCs-dK0/hqdefault.jpg",
    "id": "ooauWCs-dK0"
-  },
-  {
-   "label": "Night Files",
-   "title": "Area 51: The Alien Theory and the Spy Planes",
-   "url": "https://www.youtube.com/shorts/zCnkGYscKj0",
-   "thumb": "https://i.ytimg.com/vi/zCnkGYscKj0/hqdefault.jpg",
-   "id": "zCnkGYscKj0"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/WjH0AyqRFlc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/M6-JrFOOVEw/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
