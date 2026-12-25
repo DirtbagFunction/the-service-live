@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T00:00:09-05:00",
- "updated_text": "Last updated December 25, 2026, 12:00 a.m. Eastern.",
+ "updated": "2026-12-25T00:30:09-05:00",
+ "updated_text": "Last updated December 25, 2026, 12:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 103 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 107 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Mystery Book Nobody Can Read",
+   "url": "https://www.youtube.com/shorts/qwoDPSfZOPg",
+   "thumb": "https://i.ytimg.com/vi/qwoDPSfZOPg/hqdefault.jpg",
+   "id": "qwoDPSfZOPg"
+  },
+  {
+   "label": "Night Files",
    "title": "Who Built the Pyramids? The Alien Theory",
    "url": "https://www.youtube.com/shorts/bBJ8AYY3MQs",
    "thumb": "https://i.ytimg.com/vi/bBJ8AYY3MQs/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/iChO40L35LY",
    "thumb": "https://i.ytimg.com/vi/iChO40L35LY/hqdefault.jpg",
    "id": "iChO40L35LY"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery of Franklin's Lost Arctic Ships",
-   "url": "https://www.youtube.com/shorts/mU7TIIs2GDw",
-   "thumb": "https://i.ytimg.com/vi/mU7TIIs2GDw/hqdefault.jpg",
-   "id": "mU7TIIs2GDw"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/bBJ8AYY3MQs/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/qwoDPSfZOPg/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
