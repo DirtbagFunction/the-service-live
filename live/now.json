@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T02:30:10-05:00",
- "updated_text": "Last updated December 25, 2026, 2:30 a.m. Eastern.",
+ "updated": "2026-12-25T03:30:09-05:00",
+ "updated_text": "Last updated December 25, 2026, 3:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 119 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 125 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Legend of the Gumiho Nine-Tailed Fox",
+   "url": "https://www.youtube.com/shorts/PDNH6q-VoWI",
+   "thumb": "https://i.ytimg.com/vi/PDNH6q-VoWI/hqdefault.jpg",
+   "id": "PDNH6q-VoWI"
+  },
+  {
+   "label": "Night Files",
    "title": "The Shortest War in History",
    "url": "https://www.youtube.com/shorts/r5HbvqeXjlY",
    "thumb": "https://i.ytimg.com/vi/r5HbvqeXjlY/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/qwoDPSfZOPg",
    "thumb": "https://i.ytimg.com/vi/qwoDPSfZOPg/hqdefault.jpg",
    "id": "qwoDPSfZOPg"
-  },
-  {
-   "label": "Night Files",
-   "title": "Who Built the Pyramids? The Alien Theory",
-   "url": "https://www.youtube.com/shorts/bBJ8AYY3MQs",
-   "thumb": "https://i.ytimg.com/vi/bBJ8AYY3MQs/hqdefault.jpg",
-   "id": "bBJ8AYY3MQs"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/r5HbvqeXjlY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/PDNH6q-VoWI/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
