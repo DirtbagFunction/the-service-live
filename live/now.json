@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T13:30:09-05:00",
- "updated_text": "Last updated December 25, 2026, 1:30 p.m. Eastern.",
+ "updated": "2026-12-25T14:30:08-05:00",
+ "updated_text": "Last updated December 25, 2026, 2:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "off",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Cloud That Rolls Like a Giant Tube",
+   "url": "https://www.youtube.com/shorts/tOHgT2hd1eo",
+   "thumb": "https://i.ytimg.com/vi/tOHgT2hd1eo/hqdefault.jpg",
+   "id": "tOHgT2hd1eo"
+  },
   {
    "label": "Night Files",
    "title": "The Mystery of the Indus Valley Signs",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/pmuoK9Ucx3A",
    "thumb": "https://i.ytimg.com/vi/pmuoK9Ucx3A/hqdefault.jpg",
    "id": "pmuoK9Ucx3A"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery of the Minoan Code",
-   "url": "https://www.youtube.com/shorts/vspD8RuJHqw",
-   "thumb": "https://i.ytimg.com/vi/vspD8RuJHqw/hqdefault.jpg",
-   "id": "vspD8RuJHqw"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/4KaDkjOkK0g/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/tOHgT2hd1eo/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
