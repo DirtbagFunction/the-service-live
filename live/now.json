@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T10:30:09-05:00",
- "updated_text": "Last updated December 25, 2026, 10:30 a.m. Eastern.",
+ "updated": "2026-12-25T11:30:09-05:00",
+ "updated_text": "Last updated December 25, 2026, 11:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 167 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 173 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Rocks That Move By Themselves",
+   "url": "https://www.youtube.com/shorts/pmuoK9Ucx3A",
+   "thumb": "https://i.ytimg.com/vi/pmuoK9Ucx3A/hqdefault.jpg",
+   "id": "pmuoK9Ucx3A"
+  },
+  {
+   "label": "Night Files",
    "title": "The Mystery of the Minoan Code",
    "url": "https://www.youtube.com/shorts/vspD8RuJHqw",
    "thumb": "https://i.ytimg.com/vi/vspD8RuJHqw/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/M6-JrFOOVEw",
    "thumb": "https://i.ytimg.com/vi/M6-JrFOOVEw/hqdefault.jpg",
    "id": "M6-JrFOOVEw"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Pastry War",
-   "url": "https://www.youtube.com/shorts/WjH0AyqRFlc",
-   "thumb": "https://i.ytimg.com/vi/WjH0AyqRFlc/hqdefault.jpg",
-   "id": "WjH0AyqRFlc"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/vspD8RuJHqw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/pmuoK9Ucx3A/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
