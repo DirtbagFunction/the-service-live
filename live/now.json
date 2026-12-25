@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-25T01:30:09-05:00",
- "updated_text": "Last updated December 25, 2026, 1:30 a.m. Eastern.",
+ "updated": "2026-12-25T02:30:10-05:00",
+ "updated_text": "Last updated December 25, 2026, 2:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 113 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 119 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=mZj_ZayTPpg",
-   "thumb": "/assets/live/stream-now.webp?v=1798173009",
+   "thumb": "/assets/live/stream-now.webp?v=1798183810",
    "id": "mZj_ZayTPpg",
-   "note": "A real frame from the stream at 11:30 p.m. Eastern."
+   "note": "A real frame from the stream at 2:30 a.m. Eastern."
   },
   {
    "label": "Live: an AI agent playing",
@@ -23,6 +23,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Shortest War in History",
+   "url": "https://www.youtube.com/shorts/r5HbvqeXjlY",
+   "thumb": "https://i.ytimg.com/vi/r5HbvqeXjlY/hqdefault.jpg",
+   "id": "r5HbvqeXjlY"
+  },
   {
    "label": "Night Files",
    "title": "The Singing Sand Dunes",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/bBJ8AYY3MQs",
    "thumb": "https://i.ytimg.com/vi/bBJ8AYY3MQs/hqdefault.jpg",
    "id": "bBJ8AYY3MQs"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Slowest Experiment in the World",
-   "url": "https://www.youtube.com/shorts/YhV6FDtTQ2g",
-   "thumb": "https://i.ytimg.com/vi/YhV6FDtTQ2g/hqdefault.jpg",
-   "id": "YhV6FDtTQ2g"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/1GclwlQgMSo/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/r5HbvqeXjlY/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
