@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T09:00:10-05:00",
- "updated_text": "Last updated December 25, 2026, 9:00 a.m. Eastern.",
+ "updated": "2026-12-25T09:30:09-05:00",
+ "updated_text": "Last updated December 25, 2026, 9:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 158 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 161 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Kecksburg Object: A UFO Theory",
+   "url": "https://www.youtube.com/shorts/8OaJnbSRhVA",
+   "thumb": "https://i.ytimg.com/vi/8OaJnbSRhVA/hqdefault.jpg",
+   "id": "8OaJnbSRhVA"
+  },
+  {
+   "label": "Night Files",
    "title": "The Aswang: A Filipino Folklore Tale",
    "url": "https://www.youtube.com/shorts/M6-JrFOOVEw",
    "thumb": "https://i.ytimg.com/vi/M6-JrFOOVEw/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/RnKBSkBLjz0",
    "thumb": "https://i.ytimg.com/vi/RnKBSkBLjz0/hqdefault.jpg",
    "id": "RnKBSkBLjz0"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery of Easter Island's Lost Script",
-   "url": "https://www.youtube.com/shorts/ooauWCs-dK0",
-   "thumb": "https://i.ytimg.com/vi/ooauWCs-dK0/hqdefault.jpg",
-   "id": "ooauWCs-dK0"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/M6-JrFOOVEw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/8OaJnbSRhVA/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
