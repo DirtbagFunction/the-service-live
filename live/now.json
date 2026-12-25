@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-24T18:00:09-05:00",
- "updated_text": "Last updated December 24, 2026, 6:00 p.m. Eastern.",
+ "updated": "2026-12-24T20:30:09-05:00",
+ "updated_text": "Last updated December 24, 2026, 8:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 66 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 81 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=mZj_ZayTPpg",
-   "thumb": "/assets/live/stream-now.webp?v=1798151409",
+   "thumb": "/assets/live/stream-now.webp?v=1798162209",
    "id": "mZj_ZayTPpg",
-   "note": "A real frame from the stream at 5:30 p.m. Eastern."
+   "note": "A real frame from the stream at 8:30 p.m. Eastern."
   },
   {
    "label": "Live: an AI agent playing",
@@ -23,6 +23,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Slowest Experiment in the World",
+   "url": "https://www.youtube.com/shorts/YhV6FDtTQ2g",
+   "thumb": "https://i.ytimg.com/vi/YhV6FDtTQ2g/hqdefault.jpg",
+   "id": "YhV6FDtTQ2g"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of the Tsuchinoko Snake",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/iGle_Id503c",
    "thumb": "https://i.ytimg.com/vi/iGle_Id503c/hqdefault.jpg",
    "id": "iGle_Id503c"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Kappa Legend: Can Good Manners Beat a River Imp?",
-   "url": "https://www.youtube.com/shorts/kbfULaIT08U",
-   "thumb": "https://i.ytimg.com/vi/kbfULaIT08U/hqdefault.jpg",
-   "id": "kbfULaIT08U"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/iChO40L35LY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/YhV6FDtTQ2g/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
