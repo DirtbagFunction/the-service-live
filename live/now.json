@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T04:30:09-05:00",
- "updated_text": "Last updated December 25, 2026, 4:30 a.m. Eastern.",
+ "updated": "2026-12-25T05:30:09-05:00",
+ "updated_text": "Last updated December 25, 2026, 5:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 131 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 137 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Mystery of Easter Island's Lost Script",
+   "url": "https://www.youtube.com/shorts/ooauWCs-dK0",
+   "thumb": "https://i.ytimg.com/vi/ooauWCs-dK0/hqdefault.jpg",
+   "id": "ooauWCs-dK0"
+  },
+  {
+   "label": "Night Files",
    "title": "Area 51: The Alien Theory and the Spy Planes",
    "url": "https://www.youtube.com/shorts/zCnkGYscKj0",
    "thumb": "https://i.ytimg.com/vi/zCnkGYscKj0/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/r5HbvqeXjlY",
    "thumb": "https://i.ytimg.com/vi/r5HbvqeXjlY/hqdefault.jpg",
    "id": "r5HbvqeXjlY"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Singing Sand Dunes",
-   "url": "https://www.youtube.com/shorts/1GclwlQgMSo",
-   "thumb": "https://i.ytimg.com/vi/1GclwlQgMSo/hqdefault.jpg",
-   "id": "1GclwlQgMSo"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/zCnkGYscKj0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ooauWCs-dK0/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
