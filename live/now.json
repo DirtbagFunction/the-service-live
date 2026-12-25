@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-25T05:30:09-05:00",
- "updated_text": "Last updated December 25, 2026, 5:30 a.m. Eastern.",
+ "updated": "2026-12-25T06:00:09-05:00",
+ "updated_text": "Last updated December 25, 2026, 6:00 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 137 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 141 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=mZj_ZayTPpg",
-   "thumb": "/assets/live/stream-now.webp?v=1798183810",
+   "thumb": "/assets/live/stream-now.webp?v=1798196409",
    "id": "mZj_ZayTPpg",
-   "note": "A real frame from the stream at 2:30 a.m. Eastern."
+   "note": "A real frame from the stream at 6:00 a.m. Eastern."
   },
   {
    "label": "Live: an AI agent playing",
