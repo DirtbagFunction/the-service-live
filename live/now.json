@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T06:30:09-05:00",
- "updated_text": "Last updated December 25, 2026, 6:30 a.m. Eastern.",
+ "updated": "2026-12-25T07:30:09-05:00",
+ "updated_text": "Last updated December 25, 2026, 7:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 143 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 149 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -17,12 +17,19 @@
   {
    "label": "Live: an AI agent playing",
    "title": "야쿤AI plays 스피키 키우기 | an AI agent learning to play Speaki RPG (LIVE)",
-   "url": "https://www.youtube.com/watch?v=9y5kyTBFcdI",
-   "thumb": "https://i.ytimg.com/vi/9y5kyTBFcdI/hqdefault_live.jpg",
-   "id": "9y5kyTBFcdI"
+   "url": "https://www.youtube.com/watch?v=tMdgowmbFyU",
+   "thumb": "https://i.ytimg.com/vi/tMdgowmbFyU/hqdefault_live.jpg",
+   "id": "tMdgowmbFyU"
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Pastry War",
+   "url": "https://www.youtube.com/shorts/WjH0AyqRFlc",
+   "thumb": "https://i.ytimg.com/vi/WjH0AyqRFlc/hqdefault.jpg",
+   "id": "WjH0AyqRFlc"
+  },
   {
    "label": "Night Files",
    "title": "Can Hot Water Freeze Faster Than Cold?",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/zCnkGYscKj0",
    "thumb": "https://i.ytimg.com/vi/zCnkGYscKj0/hqdefault.jpg",
    "id": "zCnkGYscKj0"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of the Gumiho Nine-Tailed Fox",
-   "url": "https://www.youtube.com/shorts/PDNH6q-VoWI",
-   "thumb": "https://i.ytimg.com/vi/PDNH6q-VoWI/hqdefault.jpg",
-   "id": "PDNH6q-VoWI"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/RnKBSkBLjz0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/WjH0AyqRFlc/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
