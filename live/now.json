@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T17:30:08-05:00",
- "updated_text": "Last updated December 25, 2026, 5:30 p.m. Eastern.",
+ "updated": "2026-12-25T18:30:08-05:00",
+ "updated_text": "Last updated December 25, 2026, 6:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "off",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Coral Castle and the Levitation Claim",
+   "url": "https://www.youtube.com/shorts/ntlNch_hJSM",
+   "thumb": "https://i.ytimg.com/vi/ntlNch_hJSM/hqdefault.jpg",
+   "id": "ntlNch_hJSM"
+  },
   {
    "label": "Night Files",
    "title": "The Kettle War: When a Shot Hit the Soup",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/4KaDkjOkK0g",
    "thumb": "https://i.ytimg.com/vi/4KaDkjOkK0g/hqdefault.jpg",
    "id": "4KaDkjOkK0g"
-  },
-  {
-   "label": "Night Files",
-   "title": "The War Between Michigan and Ohio",
-   "url": "https://www.youtube.com/shorts/KMYYHx_Z-bo",
-   "thumb": "https://i.ytimg.com/vi/KMYYHx_Z-bo/hqdefault.jpg",
-   "id": "KMYYHx_Z-bo"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/LYMPr6kAYls/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ntlNch_hJSM/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
