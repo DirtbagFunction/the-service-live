@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T04:30:08-05:00",
- "updated_text": "Last updated December 26, 2026, 4:30 a.m. Eastern.",
+ "updated": "2026-12-26T05:30:08-05:00",
+ "updated_text": "Last updated December 26, 2026, 5:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 215 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 221 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "Milky Seas: The Ocean That Glows All Night",
+   "url": "https://www.youtube.com/shorts/lpzQj_fDTBc",
+   "thumb": "https://i.ytimg.com/vi/lpzQj_fDTBc/hqdefault.jpg",
+   "id": "lpzQj_fDTBc"
+  },
+  {
+   "label": "Night Files",
    "title": "The Mystery of the Island That Wasn't There",
    "url": "https://www.youtube.com/shorts/iPY57jsDjOU",
    "thumb": "https://i.ytimg.com/vi/iPY57jsDjOU/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/yMm7vVpeLxY",
    "thumb": "https://i.ytimg.com/vi/yMm7vVpeLxY/hqdefault.jpg",
    "id": "yMm7vVpeLxY"
-  },
-  {
-   "label": "Night Files",
-   "title": "Did a Stray Dog Really Start a Border Crisis?",
-   "url": "https://www.youtube.com/shorts/zYpZuv9YK5s",
-   "thumb": "https://i.ytimg.com/vi/zYpZuv9YK5s/hqdefault.jpg",
-   "id": "zYpZuv9YK5s"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/iPY57jsDjOU/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/lpzQj_fDTBc/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
