@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T09:30:09-05:00",
- "updated_text": "Last updated December 26, 2026, 9:30 a.m. Eastern.",
+ "updated": "2026-12-26T10:30:08-05:00",
+ "updated_text": "Last updated December 26, 2026, 10:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 246 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 252 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Fairy Pictures That Charmed Conan Doyle",
+   "url": "https://www.youtube.com/shorts/ygxwF6gue-g",
+   "thumb": "https://i.ytimg.com/vi/ygxwF6gue-g/hqdefault.jpg",
+   "id": "ygxwF6gue-g"
+  },
   {
    "label": "Night Files",
    "title": "The Lake Where Lightning Barely Stops",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/qnuYWrte2YE",
    "thumb": "https://i.ytimg.com/vi/qnuYWrte2YE/hqdefault.jpg",
    "id": "qnuYWrte2YE"
-  },
-  {
-   "label": "Night Files",
-   "title": "They Dug a Well and Found a Giant",
-   "url": "https://www.youtube.com/shorts/9fCulIDftvA",
-   "thumb": "https://i.ytimg.com/vi/9fCulIDftvA/hqdefault.jpg",
-   "id": "9fCulIDftvA"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/idjKlXELsrg/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ygxwF6gue-g/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
