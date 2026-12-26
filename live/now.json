@@ -1,21 +1,28 @@
 {
- "updated": "2026-12-26T06:00:08-05:00",
- "updated_text": "Last updated December 26, 2026, 6:00 a.m. Eastern.",
+ "updated": "2026-12-26T06:30:08-05:00",
+ "updated_text": "Last updated December 26, 2026, 6:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 224 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 227 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=nENSB_oy_nQ",
-   "thumb": "/assets/live/stream-now.webp?v=1798273808",
+   "thumb": "/assets/live/stream-now.webp?v=1798284608",
    "id": "nENSB_oy_nQ",
-   "note": "A real frame from the stream at 3:30 a.m. Eastern."
+   "note": "A real frame from the stream at 6:30 a.m. Eastern."
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "They Dug a Well and Found a Giant",
+   "url": "https://www.youtube.com/shorts/9fCulIDftvA",
+   "thumb": "https://i.ytimg.com/vi/9fCulIDftvA/hqdefault.jpg",
+   "id": "9fCulIDftvA"
+  },
   {
    "label": "Night Files",
    "title": "Milky Seas: The Ocean That Glows All Night",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/rSERy7FVkUQ",
    "thumb": "https://i.ytimg.com/vi/rSERy7FVkUQ/hqdefault.jpg",
    "id": "rSERy7FVkUQ"
-  },
-  {
-   "label": "Night Files",
-   "title": "Anansi: The Tale of the Spider Who Won Stories",
-   "url": "https://www.youtube.com/shorts/yMm7vVpeLxY",
-   "thumb": "https://i.ytimg.com/vi/yMm7vVpeLxY/hqdefault.jpg",
-   "id": "yMm7vVpeLxY"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/lpzQj_fDTBc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/9fCulIDftvA/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
