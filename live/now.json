@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T14:30:08-05:00",
- "updated_text": "Last updated December 26, 2026, 2:30 p.m. Eastern.",
+ "updated": "2026-12-26T15:30:08-05:00",
+ "updated_text": "Last updated December 26, 2026, 3:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 277 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 283 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Missing Link That Was Part Orangutan",
+   "url": "https://www.youtube.com/shorts/j1qkoVlW0cQ",
+   "thumb": "https://i.ytimg.com/vi/j1qkoVlW0cQ/hqdefault.jpg",
+   "id": "j1qkoVlW0cQ"
+  },
   {
    "label": "Night Files",
    "title": "The Hum That Only Some People Can Hear",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/5hurHAJ_z0A",
    "thumb": "https://i.ytimg.com/vi/5hurHAJ_z0A/hqdefault.jpg",
    "id": "5hurHAJ_z0A"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Adze: A Folklore Tale of a Strange Firefly",
-   "url": "https://www.youtube.com/shorts/ltEgQDptioo",
-   "thumb": "https://i.ytimg.com/vi/ltEgQDptioo/hqdefault.jpg",
-   "id": "ltEgQDptioo"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/3ULJT8rMh98/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/j1qkoVlW0cQ/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
