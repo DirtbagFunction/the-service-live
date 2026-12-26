@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T10:30:08-05:00",
- "updated_text": "Last updated December 26, 2026, 10:30 a.m. Eastern.",
+ "updated": "2026-12-26T11:30:08-05:00",
+ "updated_text": "Last updated December 26, 2026, 11:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 252 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 259 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Adze: A Folklore Tale of a Strange Firefly",
+   "url": "https://www.youtube.com/shorts/ltEgQDptioo",
+   "thumb": "https://i.ytimg.com/vi/ltEgQDptioo/hqdefault.jpg",
+   "id": "ltEgQDptioo"
+  },
   {
    "label": "Night Files",
    "title": "The Fairy Pictures That Charmed Conan Doyle",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/IvIaE0I4bPQ",
    "thumb": "https://i.ytimg.com/vi/IvIaE0I4bPQ/hqdefault.jpg",
    "id": "IvIaE0I4bPQ"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of Mami Wata, the Water Spirit",
-   "url": "https://www.youtube.com/shorts/qnuYWrte2YE",
-   "thumb": "https://i.ytimg.com/vi/qnuYWrte2YE/hqdefault.jpg",
-   "id": "qnuYWrte2YE"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/ygxwF6gue-g/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ltEgQDptioo/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
