@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T00:00:09-05:00",
- "updated_text": "Last updated December 26, 2026, 12:00 a.m. Eastern.",
+ "updated": "2026-12-26T00:30:08-05:00",
+ "updated_text": "Last updated December 26, 2026, 12:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 187 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 190 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Sun Can Flash Green at Sunset",
+   "url": "https://www.youtube.com/shorts/xA2VtkyHsqg",
+   "thumb": "https://i.ytimg.com/vi/xA2VtkyHsqg/hqdefault.jpg",
+   "id": "xA2VtkyHsqg"
+  },
+  {
+   "label": "Night Files",
    "title": "The Mystery of the Treasure Map on Copper",
    "url": "https://www.youtube.com/shorts/QYK0bKhToI0",
    "thumb": "https://i.ytimg.com/vi/QYK0bKhToI0/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/-tU7FyG7l0Y",
    "thumb": "https://i.ytimg.com/vi/-tU7FyG7l0Y/hqdefault.jpg",
    "id": "-tU7FyG7l0Y"
-  },
-  {
-   "label": "Night Files",
-   "title": "St. Elmo's Fire: Blue Flames That Don't Burn",
-   "url": "https://www.youtube.com/shorts/kx_wQa-Utx0",
-   "thumb": "https://i.ytimg.com/vi/kx_wQa-Utx0/hqdefault.jpg",
-   "id": "kx_wQa-Utx0"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/QYK0bKhToI0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/xA2VtkyHsqg/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
