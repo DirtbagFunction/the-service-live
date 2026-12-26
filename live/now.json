@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T21:30:08-05:00",
- "updated_text": "Last updated December 25, 2026, 9:30 p.m. Eastern.",
+ "updated": "2026-12-25T22:30:08-05:00",
+ "updated_text": "Last updated December 25, 2026, 10:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "off",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Tikbalang: The Folklore Trickster of the Forest",
+   "url": "https://www.youtube.com/shorts/hhHVXSAiODs",
+   "thumb": "https://i.ytimg.com/vi/hhHVXSAiODs/hqdefault.jpg",
+   "id": "hhHVXSAiODs"
+  },
   {
    "label": "Night Files",
    "title": "The 335 Year War With No Shots Fired",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/ke_vNWsMfyM",
    "thumb": "https://i.ytimg.com/vi/ke_vNWsMfyM/hqdefault.jpg",
    "id": "ke_vNWsMfyM"
-  },
-  {
-   "label": "Night Files",
-   "title": "Coral Castle and the Levitation Claim",
-   "url": "https://www.youtube.com/shorts/ntlNch_hJSM",
-   "thumb": "https://i.ytimg.com/vi/ntlNch_hJSM/hqdefault.jpg",
-   "id": "ntlNch_hJSM"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/-tU7FyG7l0Y/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/hhHVXSAiODs/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
