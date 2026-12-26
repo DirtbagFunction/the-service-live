@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T22:30:08-05:00",
- "updated_text": "Last updated December 25, 2026, 10:30 p.m. Eastern.",
+ "updated": "2026-12-25T23:30:08-05:00",
+ "updated_text": "Last updated December 25, 2026, 11:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
- "mode": "off",
+ "mode": "game",
  "now": "",
  "streams": [
   {
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Mystery of the Treasure Map on Copper",
+   "url": "https://www.youtube.com/shorts/QYK0bKhToI0",
+   "thumb": "https://i.ytimg.com/vi/QYK0bKhToI0/hqdefault.jpg",
+   "id": "QYK0bKhToI0"
+  },
   {
    "label": "Night Files",
    "title": "Tikbalang: The Folklore Trickster of the Forest",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/kx_wQa-Utx0",
    "thumb": "https://i.ytimg.com/vi/kx_wQa-Utx0/hqdefault.jpg",
    "id": "kx_wQa-Utx0"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery of the 2000 Year Old Computer",
-   "url": "https://www.youtube.com/shorts/ke_vNWsMfyM",
-   "thumb": "https://i.ytimg.com/vi/ke_vNWsMfyM/hqdefault.jpg",
-   "id": "ke_vNWsMfyM"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/hhHVXSAiODs/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/QYK0bKhToI0/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
