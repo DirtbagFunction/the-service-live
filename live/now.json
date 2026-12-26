@@ -1,21 +1,28 @@
 {
- "updated": "2026-12-26T08:30:08-05:00",
- "updated_text": "Last updated December 26, 2026, 8:30 a.m. Eastern.",
+ "updated": "2026-12-26T09:30:09-05:00",
+ "updated_text": "Last updated December 26, 2026, 9:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 240 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 246 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=nENSB_oy_nQ",
-   "thumb": "/assets/live/stream-now.webp?v=1798284608",
+   "thumb": "/assets/live/stream-now.webp?v=1798295409",
    "id": "nENSB_oy_nQ",
-   "note": "A real frame from the stream at 6:30 a.m. Eastern."
+   "note": "A real frame from the stream at 9:30 a.m. Eastern."
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Lake Where Lightning Barely Stops",
+   "url": "https://www.youtube.com/shorts/idjKlXELsrg",
+   "thumb": "https://i.ytimg.com/vi/idjKlXELsrg/hqdefault.jpg",
+   "id": "idjKlXELsrg"
+  },
   {
    "label": "Night Files",
    "title": "The Theory of Mu, the Lost Pacific Continent",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/9fCulIDftvA",
    "thumb": "https://i.ytimg.com/vi/9fCulIDftvA/hqdefault.jpg",
    "id": "9fCulIDftvA"
-  },
-  {
-   "label": "Night Files",
-   "title": "Milky Seas: The Ocean That Glows All Night",
-   "url": "https://www.youtube.com/shorts/lpzQj_fDTBc",
-   "thumb": "https://i.ytimg.com/vi/lpzQj_fDTBc/hqdefault.jpg",
-   "id": "lpzQj_fDTBc"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/IvIaE0I4bPQ/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/idjKlXELsrg/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
