@@ -1,17 +1,25 @@
 {
- "updated": "2026-12-25T23:30:08-05:00",
- "updated_text": "Last updated December 25, 2026, 11:30 p.m. Eastern.",
+ "updated": "2026-12-26T00:00:09-05:00",
+ "updated_text": "Last updated December 26, 2026, 12:00 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 187 of this playthrough.",
  "streams": [
+  {
+   "label": "Live: Yakoon's Night Shift",
+   "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
+   "url": "https://www.youtube.com/watch?v=nENSB_oy_nQ",
+   "thumb": "/assets/live/stream-now.webp?v=1798261209",
+   "id": "nENSB_oy_nQ",
+   "note": "A real frame from the stream at 12:00 a.m. Eastern."
+  },
   {
    "label": "Live: an AI agent playing",
    "title": "야쿤AI plays 스피키 키우기 | an AI agent learning to play Speaki RPG (LIVE)",
-   "url": "https://www.youtube.com/watch?v=k9QoVCb7AFQ",
-   "thumb": "https://i.ytimg.com/vi/k9QoVCb7AFQ/hqdefault_live.jpg",
-   "id": "k9QoVCb7AFQ"
+   "url": "https://www.youtube.com/watch?v=IpNhMZro1cA",
+   "thumb": "https://i.ytimg.com/vi/IpNhMZro1cA/hqdefault_live.jpg",
+   "id": "IpNhMZro1cA"
   }
  ],
  "shorts": [
