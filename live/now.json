@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T00:30:08-05:00",
- "updated_text": "Last updated December 26, 2026, 12:30 a.m. Eastern.",
+ "updated": "2026-12-26T01:30:08-05:00",
+ "updated_text": "Last updated December 26, 2026, 1:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 190 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 196 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "Did a Stray Dog Really Start a Border Crisis?",
+   "url": "https://www.youtube.com/shorts/zYpZuv9YK5s",
+   "thumb": "https://i.ytimg.com/vi/zYpZuv9YK5s/hqdefault.jpg",
+   "id": "zYpZuv9YK5s"
+  },
+  {
+   "label": "Night Files",
    "title": "The Sun Can Flash Green at Sunset",
    "url": "https://www.youtube.com/shorts/xA2VtkyHsqg",
    "thumb": "https://i.ytimg.com/vi/xA2VtkyHsqg/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/hhHVXSAiODs",
    "thumb": "https://i.ytimg.com/vi/hhHVXSAiODs/hqdefault.jpg",
    "id": "hhHVXSAiODs"
-  },
-  {
-   "label": "Night Files",
-   "title": "The 335 Year War With No Shots Fired",
-   "url": "https://www.youtube.com/shorts/-tU7FyG7l0Y",
-   "thumb": "https://i.ytimg.com/vi/-tU7FyG7l0Y/hqdefault.jpg",
-   "id": "-tU7FyG7l0Y"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/xA2VtkyHsqg/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/zYpZuv9YK5s/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
