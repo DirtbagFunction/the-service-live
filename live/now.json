@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T19:30:08-05:00",
- "updated_text": "Last updated December 25, 2026, 7:30 p.m. Eastern.",
+ "updated": "2026-12-25T20:30:08-05:00",
+ "updated_text": "Last updated December 25, 2026, 8:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "off",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "St. Elmo's Fire: Blue Flames That Don't Burn",
+   "url": "https://www.youtube.com/shorts/kx_wQa-Utx0",
+   "thumb": "https://i.ytimg.com/vi/kx_wQa-Utx0/hqdefault.jpg",
+   "id": "kx_wQa-Utx0"
+  },
   {
    "label": "Night Files",
    "title": "The Mystery of the 2000 Year Old Computer",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/LYMPr6kAYls",
    "thumb": "https://i.ytimg.com/vi/LYMPr6kAYls/hqdefault.jpg",
    "id": "LYMPr6kAYls"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Cloud That Rolls Like a Giant Tube",
-   "url": "https://www.youtube.com/shorts/tOHgT2hd1eo",
-   "thumb": "https://i.ytimg.com/vi/tOHgT2hd1eo/hqdefault.jpg",
-   "id": "tOHgT2hd1eo"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/ke_vNWsMfyM/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/kx_wQa-Utx0/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
