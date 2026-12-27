@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T08:30:08-05:00",
- "updated_text": "Last updated December 27, 2026, 8:30 a.m. Eastern.",
+ "updated": "2026-12-27T09:30:08-05:00",
+ "updated_text": "Last updated December 27, 2026, 9:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 339 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 345 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Palenque 'Astronaut' Theory: Rocket or Tree?",
+   "url": "https://www.youtube.com/shorts/mjF2NYVVx0A",
+   "thumb": "https://i.ytimg.com/vi/mjF2NYVVx0A/hqdefault.jpg",
+   "id": "mjF2NYVVx0A"
+  },
   {
    "label": "Night Files",
    "title": "The Ninki Nanka Legend: A Dragon in the Swamps?",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/dQgOEQO51TE",
    "thumb": "https://i.ytimg.com/vi/dQgOEQO51TE/hqdefault.jpg",
    "id": "dQgOEQO51TE"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery of the Island Invented on a Map",
-   "url": "https://www.youtube.com/shorts/Mwu4mC6qSWE",
-   "thumb": "https://i.ytimg.com/vi/Mwu4mC6qSWE/hqdefault.jpg",
-   "id": "Mwu4mC6qSWE"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/-lSJ4xJbJi0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/mjF2NYVVx0A/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
