@@ -1,21 +1,28 @@
 {
- "updated": "2026-12-26T16:00:09-05:00",
- "updated_text": "Last updated December 26, 2026, 4:00 p.m. Eastern.",
+ "updated": "2026-12-27T01:00:09-05:00",
+ "updated_text": "Last updated December 27, 2026, 1:00 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 286 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 292 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
-   "url": "https://www.youtube.com/watch?v=nENSB_oy_nQ",
-   "thumb": "/assets/live/stream-now.webp?v=1798318809",
-   "id": "nENSB_oy_nQ",
-   "note": "A real frame from the stream at 4:00 p.m. Eastern."
+   "url": "https://www.youtube.com/watch?v=mAeG-Lv0G8E",
+   "thumb": "/assets/live/stream-now.webp?v=1798351209",
+   "id": "mAeG-Lv0G8E",
+   "note": "A real frame from the stream at 1:00 a.m. Eastern."
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Tokoloshe Legend: Why Raise a Bed on Bricks?",
+   "url": "https://www.youtube.com/shorts/LUWOBE0G6iA",
+   "thumb": "https://i.ytimg.com/vi/LUWOBE0G6iA/hqdefault.jpg",
+   "id": "LUWOBE0G6iA"
+  },
   {
    "label": "Night Files",
    "title": "The Missing Link That Was Part Orangutan",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/ZftUwyGx-sg",
    "thumb": "https://i.ytimg.com/vi/ZftUwyGx-sg/hqdefault.jpg",
    "id": "ZftUwyGx-sg"
-  },
-  {
-   "label": "Night Files",
-   "title": "Crop Circles: The Theory of Messages in the Wheat",
-   "url": "https://www.youtube.com/shorts/5hurHAJ_z0A",
-   "thumb": "https://i.ytimg.com/vi/5hurHAJ_z0A/hqdefault.jpg",
-   "id": "5hurHAJ_z0A"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/j1qkoVlW0cQ/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/LUWOBE0G6iA/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
