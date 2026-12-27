@@ -1,21 +1,28 @@
 {
- "updated": "2026-12-27T13:30:08-05:00",
- "updated_text": "Last updated December 27, 2026, 1:30 p.m. Eastern.",
+ "updated": "2026-12-27T14:30:09-05:00",
+ "updated_text": "Last updated December 27, 2026, 2:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 371 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 377 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=mAeG-Lv0G8E",
-   "thumb": "/assets/live/stream-now.webp?v=1798387209",
+   "thumb": "/assets/live/stream-now.webp?v=1798399809",
    "id": "mAeG-Lv0G8E",
-   "note": "A real frame from the stream at 11:00 a.m. Eastern."
+   "note": "A real frame from the stream at 2:30 p.m. Eastern."
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Story of the Greek City the Sea Swallowed",
+   "url": "https://www.youtube.com/shorts/Qv4KJmymDug",
+   "thumb": "https://i.ytimg.com/vi/Qv4KJmymDug/hqdefault.jpg",
+   "id": "Qv4KJmymDug"
+  },
   {
    "label": "Night Files",
    "title": "The Saqqara Bird Theory: Toy or Ancient Glider?",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/ZTOaxrGoWis",
    "thumb": "https://i.ytimg.com/vi/ZTOaxrGoWis/hqdefault.jpg",
    "id": "ZTOaxrGoWis"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery of the Land Under the North Sea",
-   "url": "https://www.youtube.com/shorts/cGyR0OdBu8k",
-   "thumb": "https://i.ytimg.com/vi/cGyR0OdBu8k/hqdefault.jpg",
-   "id": "cGyR0OdBu8k"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/VBTtISiykfI/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Qv4KJmymDug/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
