@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T01:00:09-05:00",
- "updated_text": "Last updated December 27, 2026, 1:00 a.m. Eastern.",
+ "updated": "2026-12-27T01:30:09-05:00",
+ "updated_text": "Last updated December 27, 2026, 1:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 292 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 296 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Dendera 'Lightbulb' Theory: What Is on That Wall?",
+   "url": "https://www.youtube.com/shorts/fEWo9AKhtPQ",
+   "thumb": "https://i.ytimg.com/vi/fEWo9AKhtPQ/hqdefault.jpg",
+   "id": "fEWo9AKhtPQ"
+  },
   {
    "label": "Night Files",
    "title": "The Tokoloshe Legend: Why Raise a Bed on Bricks?",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/3ULJT8rMh98",
    "thumb": "https://i.ytimg.com/vi/3ULJT8rMh98/hqdefault.jpg",
    "id": "3ULJT8rMh98"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of the Island That Appears Every Seven Years",
-   "url": "https://www.youtube.com/shorts/ZftUwyGx-sg",
-   "thumb": "https://i.ytimg.com/vi/ZftUwyGx-sg/hqdefault.jpg",
-   "id": "ZftUwyGx-sg"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/LUWOBE0G6iA/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/fEWo9AKhtPQ/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
