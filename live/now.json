@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T02:30:09-05:00",
- "updated_text": "Last updated December 27, 2026, 2:30 a.m. Eastern.",
+ "updated": "2026-12-27T03:30:09-05:00",
+ "updated_text": "Last updated December 27, 2026, 3:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 302 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 308 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Chess Machine With a Secret Inside",
+   "url": "https://www.youtube.com/shorts/ipNl92MHJ3E",
+   "thumb": "https://i.ytimg.com/vi/ipNl92MHJ3E/hqdefault.jpg",
+   "id": "ipNl92MHJ3E"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of the Island of Seven Cities",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/LUWOBE0G6iA",
    "thumb": "https://i.ytimg.com/vi/LUWOBE0G6iA/hqdefault.jpg",
    "id": "LUWOBE0G6iA"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Missing Link That Was Part Orangutan",
-   "url": "https://www.youtube.com/shorts/j1qkoVlW0cQ",
-   "thumb": "https://i.ytimg.com/vi/j1qkoVlW0cQ/hqdefault.jpg",
-   "id": "j1qkoVlW0cQ"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/raiRcSQ7oXM/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ipNl92MHJ3E/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
