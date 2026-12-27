@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T12:30:08-05:00",
- "updated_text": "Last updated December 27, 2026, 12:30 p.m. Eastern.",
+ "updated": "2026-12-27T13:30:08-05:00",
+ "updated_text": "Last updated December 27, 2026, 1:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 365 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 371 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Saqqara Bird Theory: Toy or Ancient Glider?",
+   "url": "https://www.youtube.com/shorts/VBTtISiykfI",
+   "thumb": "https://i.ytimg.com/vi/VBTtISiykfI/hqdefault.jpg",
+   "id": "VBTtISiykfI"
+  },
   {
    "label": "Night Files",
    "title": "Mokele-mbembe: The Legend of a Living Dinosaur",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/cGyR0OdBu8k",
    "thumb": "https://i.ytimg.com/vi/cGyR0OdBu8k/hqdefault.jpg",
    "id": "cGyR0OdBu8k"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Palenque 'Astronaut' Theory: Rocket or Tree?",
-   "url": "https://www.youtube.com/shorts/mjF2NYVVx0A",
-   "thumb": "https://i.ytimg.com/vi/mjF2NYVVx0A/hqdefault.jpg",
-   "id": "mjF2NYVVx0A"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/Oydu0POGyu8/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/VBTtISiykfI/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
