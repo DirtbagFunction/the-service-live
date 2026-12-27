@@ -1,21 +1,28 @@
 {
- "updated": "2026-12-27T06:30:08-05:00",
- "updated_text": "Last updated December 27, 2026, 6:30 a.m. Eastern.",
+ "updated": "2026-12-27T07:30:09-05:00",
+ "updated_text": "Last updated December 27, 2026, 7:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 327 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 333 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=mAeG-Lv0G8E",
-   "thumb": "/assets/live/stream-now.webp?v=1798362009",
+   "thumb": "/assets/live/stream-now.webp?v=1798374609",
    "id": "mAeG-Lv0G8E",
-   "note": "A real frame from the stream at 4:00 a.m. Eastern."
+   "note": "A real frame from the stream at 7:30 a.m. Eastern."
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Prank That Jammed a London Street",
+   "url": "https://www.youtube.com/shorts/M1_fselaOmI",
+   "thumb": "https://i.ytimg.com/vi/M1_fselaOmI/hqdefault.jpg",
+   "id": "M1_fselaOmI"
+  },
   {
    "label": "Night Files",
    "title": "Does Lake Natron Turn Animals to Stone?",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/isfH8st8BeQ",
    "thumb": "https://i.ytimg.com/vi/isfH8st8BeQ/hqdefault.jpg",
    "id": "isfH8st8BeQ"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Chess Machine With a Secret Inside",
-   "url": "https://www.youtube.com/shorts/ipNl92MHJ3E",
-   "thumb": "https://i.ytimg.com/vi/ipNl92MHJ3E/hqdefault.jpg",
-   "id": "ipNl92MHJ3E"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/dQgOEQO51TE/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/M1_fselaOmI/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
