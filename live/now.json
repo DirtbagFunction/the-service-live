@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T18:00:08-05:00",
- "updated_text": "Last updated December 27, 2026, 6:00 p.m. Eastern.",
+ "updated": "2026-12-27T18:30:08-05:00",
+ "updated_text": "Last updated December 27, 2026, 6:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 399 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 402 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Legendary Egyptian Port Found Under the Sea",
+   "url": "https://www.youtube.com/shorts/sUIlkg6E8QE",
+   "thumb": "https://i.ytimg.com/vi/sUIlkg6E8QE/hqdefault.jpg",
+   "id": "sUIlkg6E8QE"
+  },
   {
    "label": "Night Files",
    "title": "Golden Jets in Ancient Colombia? The Theory",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/sJGBB9n43h8",
    "thumb": "https://i.ytimg.com/vi/sJGBB9n43h8/hqdefault.jpg",
    "id": "sJGBB9n43h8"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Story of the Greek City the Sea Swallowed",
-   "url": "https://www.youtube.com/shorts/Qv4KJmymDug",
-   "thumb": "https://i.ytimg.com/vi/Qv4KJmymDug/hqdefault.jpg",
-   "id": "Qv4KJmymDug"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/N8VI6lvDqfQ/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/sUIlkg6E8QE/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
