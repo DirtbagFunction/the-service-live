@@ -1,21 +1,28 @@
 {
- "updated": "2026-12-28T02:30:08-05:00",
- "updated_text": "Last updated December 28, 2026, 2:30 a.m. Eastern.",
+ "updated": "2026-12-28T03:30:09-05:00",
+ "updated_text": "Last updated December 28, 2026, 3:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 427 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 433 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=PnIoQwMJd4Q",
-   "thumb": "/assets/live/stream-now.webp?v=1798434009",
+   "thumb": "/assets/live/stream-now.webp?v=1798446609",
    "id": "PnIoQwMJd4Q",
-   "note": "A real frame from the stream at 12:00 a.m. Eastern."
+   "note": "A real frame from the stream at 3:30 a.m. Eastern."
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Marfa Lights Theory: Visitors or Headlights?",
+   "url": "https://www.youtube.com/shorts/usTQbk32w5M",
+   "thumb": "https://i.ytimg.com/vi/usTQbk32w5M/hqdefault.jpg",
+   "id": "usTQbk32w5M"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of Kongamato, the Boat Breaker",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/KbD8eWYHMF4",
    "thumb": "https://i.ytimg.com/vi/KbD8eWYHMF4/hqdefault.jpg",
    "id": "KbD8eWYHMF4"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legendary Egyptian Port Found Under the Sea",
-   "url": "https://www.youtube.com/shorts/sUIlkg6E8QE",
-   "thumb": "https://i.ytimg.com/vi/sUIlkg6E8QE/hqdefault.jpg",
-   "id": "sUIlkg6E8QE"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/KSURKfSNfmw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/usTQbk32w5M/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
