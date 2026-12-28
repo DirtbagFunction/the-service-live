@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T17:30:08-05:00",
- "updated_text": "Last updated December 28, 2026, 5:30 p.m. Eastern.",
+ "updated": "2026-12-28T18:30:08-05:00",
+ "updated_text": "Last updated December 28, 2026, 6:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 519 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 526 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Seven Cities of Gold: A Story That Launched a Long March",
+   "url": "https://www.youtube.com/shorts/yQ_yEtcLL3c",
+   "thumb": "https://i.ytimg.com/vi/yQ_yEtcLL3c/hqdefault.jpg",
+   "id": "yQ_yEtcLL3c"
+  },
+  {
+   "label": "Night Files",
    "title": "The Theory Behind Radio Voices Reading Numbers at Night",
    "url": "https://www.youtube.com/shorts/IgMT_WpAUuQ",
    "thumb": "https://i.ytimg.com/vi/IgMT_WpAUuQ/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/BOf40Evml50",
    "thumb": "https://i.ytimg.com/vi/BOf40Evml50/hqdefault.jpg",
    "id": "BOf40Evml50"
-  },
-  {
-   "label": "Night Files",
-   "title": "Marie Antoinette Never Said It, as Far as We Know",
-   "url": "https://www.youtube.com/shorts/JBCjsrphyxo",
-   "thumb": "https://i.ytimg.com/vi/JBCjsrphyxo/hqdefault.jpg",
-   "id": "JBCjsrphyxo"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/IgMT_WpAUuQ/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/yQ_yEtcLL3c/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
