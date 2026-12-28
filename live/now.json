@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T17:00:08-05:00",
- "updated_text": "Last updated December 28, 2026, 5:00 p.m. Eastern.",
+ "updated": "2026-12-28T17:30:08-05:00",
+ "updated_text": "Last updated December 28, 2026, 5:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 516 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 519 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -17,12 +17,19 @@
   {
    "label": "Live: an AI agent playing",
    "title": "야쿤AI plays 스피키 키우기 | an AI agent learning to play Speaki RPG (LIVE)",
-   "url": "https://www.youtube.com/watch?v=-2MxTvK3P5M",
-   "thumb": "https://i.ytimg.com/vi/-2MxTvK3P5M/hqdefault_live.jpg",
-   "id": "-2MxTvK3P5M"
+   "url": "https://www.youtube.com/watch?v=mjB61e-IsII",
+   "thumb": "https://i.ytimg.com/vi/mjB61e-IsII/hqdefault_live.jpg",
+   "id": "mjB61e-IsII"
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Theory Behind Radio Voices Reading Numbers at Night",
+   "url": "https://www.youtube.com/shorts/IgMT_WpAUuQ",
+   "thumb": "https://i.ytimg.com/vi/IgMT_WpAUuQ/hqdefault.jpg",
+   "id": "IgMT_WpAUuQ"
+  },
   {
    "label": "Night Files",
    "title": "Nature Built Its Own Nuclear Reactor in Gabon",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/JBCjsrphyxo",
    "thumb": "https://i.ytimg.com/vi/JBCjsrphyxo/hqdefault.jpg",
    "id": "JBCjsrphyxo"
-  },
-  {
-   "label": "Night Files",
-   "title": "El Dorado: The Legend of a Man, Not a City",
-   "url": "https://www.youtube.com/shorts/faHBfHzwte4",
-   "thumb": "https://i.ytimg.com/vi/faHBfHzwte4/hqdefault.jpg",
-   "id": "faHBfHzwte4"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/5BYx9bkY46E/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/IgMT_WpAUuQ/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
