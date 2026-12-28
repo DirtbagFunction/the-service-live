@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-28T09:30:08-05:00",
- "updated_text": "Last updated December 28, 2026, 9:30 a.m. Eastern.",
+ "updated": "2026-12-28T10:30:09-05:00",
+ "updated_text": "Last updated December 28, 2026, 10:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 470 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 476 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=PnIoQwMJd4Q",
-   "thumb": "/assets/live/stream-now.webp?v=1798459262",
+   "thumb": "/assets/live/stream-now.webp?v=1798471809",
    "id": "PnIoQwMJd4Q",
-   "note": "A real frame from the stream at 7:01 a.m. Eastern."
+   "note": "A real frame from the stream at 10:30 a.m. Eastern."
   },
   {
    "label": "Live: an AI agent playing",
@@ -23,6 +23,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Giant Eye in the Sahara Desert",
+   "url": "https://www.youtube.com/shorts/FWP9UqyNDbY",
+   "thumb": "https://i.ytimg.com/vi/FWP9UqyNDbY/hqdefault.jpg",
+   "id": "FWP9UqyNDbY"
+  },
   {
    "label": "Night Files",
    "title": "Dunwich: The Tale of Bells Beneath the Sea",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/ZJYe4s-qFds",
    "thumb": "https://i.ytimg.com/vi/ZJYe4s-qFds/hqdefault.jpg",
    "id": "ZJYe4s-qFds"
-  },
-  {
-   "label": "Night Files",
-   "title": "Did Vikings Really Wear Horned Helmets?",
-   "url": "https://www.youtube.com/shorts/puAF-r7KxdM",
-   "thumb": "https://i.ytimg.com/vi/puAF-r7KxdM/hqdefault.jpg",
-   "id": "puAF-r7KxdM"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/Q_WHeZHSM08/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/FWP9UqyNDbY/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
