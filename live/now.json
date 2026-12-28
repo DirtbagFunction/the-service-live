@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T07:30:08-05:00",
- "updated_text": "Last updated December 28, 2026, 7:30 a.m. Eastern.",
+ "updated": "2026-12-28T08:31:09-05:00",
+ "updated_text": "Last updated December 28, 2026, 8:31 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 458 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 464 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Mystery Lights of Norway's Hessdalen Valley",
+   "url": "https://www.youtube.com/shorts/guQe_BMRgoU",
+   "thumb": "https://i.ytimg.com/vi/guQe_BMRgoU/hqdefault.jpg",
+   "id": "guQe_BMRgoU"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of the Bunyip and the Museum Skull",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/XAvZv3WoBVY",
    "thumb": "https://i.ytimg.com/vi/XAvZv3WoBVY/hqdefault.jpg",
    "id": "XAvZv3WoBVY"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Story of the Pirate Port That Sank",
-   "url": "https://www.youtube.com/shorts/1myR_baVn1w",
-   "thumb": "https://i.ytimg.com/vi/1myR_baVn1w/hqdefault.jpg",
-   "id": "1myR_baVn1w"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/ZJYe4s-qFds/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/guQe_BMRgoU/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
