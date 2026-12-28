@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T03:30:09-05:00",
- "updated_text": "Last updated December 28, 2026, 3:30 a.m. Eastern.",
+ "updated": "2026-12-28T04:30:08-05:00",
+ "updated_text": "Last updated December 28, 2026, 4:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 433 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 439 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Story of the Pirate Port That Sank",
+   "url": "https://www.youtube.com/shorts/1myR_baVn1w",
+   "thumb": "https://i.ytimg.com/vi/1myR_baVn1w/hqdefault.jpg",
+   "id": "1myR_baVn1w"
+  },
   {
    "label": "Night Files",
    "title": "The Marfa Lights Theory: Visitors or Headlights?",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/Lgc15iZLMLk",
    "thumb": "https://i.ytimg.com/vi/Lgc15iZLMLk/hqdefault.jpg",
    "id": "Lgc15iZLMLk"
-  },
-  {
-   "label": "Night Files",
-   "title": "Booms From a Clear Sky: What Makes Them?",
-   "url": "https://www.youtube.com/shorts/KbD8eWYHMF4",
-   "thumb": "https://i.ytimg.com/vi/KbD8eWYHMF4/hqdefault.jpg",
-   "id": "KbD8eWYHMF4"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/usTQbk32w5M/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/1myR_baVn1w/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
