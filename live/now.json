@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T14:00:08-05:00",
- "updated_text": "Last updated December 28, 2026, 2:00 p.m. Eastern.",
+ "updated": "2026-12-28T14:30:08-05:00",
+ "updated_text": "Last updated December 28, 2026, 2:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 497 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 500 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "Marie Antoinette Never Said It, as Far as We Know",
+   "url": "https://www.youtube.com/shorts/JBCjsrphyxo",
+   "thumb": "https://i.ytimg.com/vi/JBCjsrphyxo/hqdefault.jpg",
+   "id": "JBCjsrphyxo"
+  },
+  {
+   "label": "Night Files",
    "title": "El Dorado: The Legend of a Man, Not a City",
    "url": "https://www.youtube.com/shorts/faHBfHzwte4",
    "thumb": "https://i.ytimg.com/vi/faHBfHzwte4/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/y8pChcMFUjI",
    "thumb": "https://i.ytimg.com/vi/y8pChcMFUjI/hqdefault.jpg",
    "id": "y8pChcMFUjI"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Giant Eye in the Sahara Desert",
-   "url": "https://www.youtube.com/shorts/FWP9UqyNDbY",
-   "thumb": "https://i.ytimg.com/vi/FWP9UqyNDbY/hqdefault.jpg",
-   "id": "FWP9UqyNDbY"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/faHBfHzwte4/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/JBCjsrphyxo/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
