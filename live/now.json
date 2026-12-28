@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T01:30:08-05:00",
- "updated_text": "Last updated December 28, 2026, 1:30 a.m. Eastern.",
+ "updated": "2026-12-28T02:30:08-05:00",
+ "updated_text": "Last updated December 28, 2026, 2:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 421 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 427 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Legend of Kongamato, the Boat Breaker",
+   "url": "https://www.youtube.com/shorts/KSURKfSNfmw",
+   "thumb": "https://i.ytimg.com/vi/KSURKfSNfmw/hqdefault.jpg",
+   "id": "KSURKfSNfmw"
+  },
   {
    "label": "Night Files",
    "title": "The Businessman Who Let Readers Add the Punctuation",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/sUIlkg6E8QE",
    "thumb": "https://i.ytimg.com/vi/sUIlkg6E8QE/hqdefault.jpg",
    "id": "sUIlkg6E8QE"
-  },
-  {
-   "label": "Night Files",
-   "title": "Golden Jets in Ancient Colombia? The Theory",
-   "url": "https://www.youtube.com/shorts/N8VI6lvDqfQ",
-   "thumb": "https://i.ytimg.com/vi/N8VI6lvDqfQ/hqdefault.jpg",
-   "id": "N8VI6lvDqfQ"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/Lgc15iZLMLk/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/KSURKfSNfmw/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
