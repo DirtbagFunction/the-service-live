@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T05:30:08-05:00",
- "updated_text": "Last updated December 28, 2026, 5:30 a.m. Eastern.",
+ "updated": "2026-12-28T06:30:08-05:00",
+ "updated_text": "Last updated December 28, 2026, 6:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 446 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 452 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Did Vikings Really Wear Horned Helmets?",
+   "url": "https://www.youtube.com/shorts/puAF-r7KxdM",
+   "thumb": "https://i.ytimg.com/vi/puAF-r7KxdM/hqdefault.jpg",
+   "id": "puAF-r7KxdM"
+  },
   {
    "label": "Night Files",
    "title": "Why Does This Antarctic Glacier Look Like It Bleeds?",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/usTQbk32w5M",
    "thumb": "https://i.ytimg.com/vi/usTQbk32w5M/hqdefault.jpg",
    "id": "usTQbk32w5M"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of Kongamato, the Boat Breaker",
-   "url": "https://www.youtube.com/shorts/KSURKfSNfmw",
-   "thumb": "https://i.ytimg.com/vi/KSURKfSNfmw/hqdefault.jpg",
-   "id": "KSURKfSNfmw"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/XAvZv3WoBVY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/puAF-r7KxdM/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
