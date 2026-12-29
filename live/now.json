@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T04:30:08-05:00",
- "updated_text": "Last updated December 29, 2026, 4:30 a.m. Eastern.",
+ "updated": "2026-12-29T05:30:08-05:00",
+ "updated_text": "Last updated December 29, 2026, 5:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Nighttime Serenity”.",
+ "now": "On the main stream now: the music radio, playing “Evacuate! Evacuate!”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -22,6 +22,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Can You See the Great Wall From the Moon?",
+   "url": "https://www.youtube.com/shorts/9GFHdbh6GL0",
+   "thumb": "https://i.ytimg.com/vi/9GFHdbh6GL0/hqdefault.jpg",
+   "id": "9GFHdbh6GL0"
+  },
   {
    "label": "Night Files",
    "title": "The Day Night Fell at Noon in New England",
@@ -42,13 +49,6 @@
    "url": "https://www.youtube.com/shorts/Hu4dk1tVLew",
    "thumb": "https://i.ytimg.com/vi/Hu4dk1tVLew/hqdefault.jpg",
    "id": "Hu4dk1tVLew"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of How Maui Slowed the Sun",
-   "url": "https://www.youtube.com/shorts/NbgqGB6CDR4",
-   "thumb": "https://i.ytimg.com/vi/NbgqGB6CDR4/hqdefault.jpg",
-   "id": "NbgqGB6CDR4"
   }
  ],
  "workbench": [
@@ -70,7 +70,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/zFXZmRzVK54/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/9GFHdbh6GL0/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
