@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-28T22:30:08-05:00",
- "updated_text": "Last updated December 28, 2026, 10:30 p.m. Eastern.",
+ "updated": "2026-12-28T23:00:08-05:00",
+ "updated_text": "Last updated December 28, 2026, 11:00 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
- "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 550 of this playthrough.",
+ "mode": "radio",
+ "now": "On the main stream now: the music radio, playing “Waves of Serenity (storybook ver.)”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
-   "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
+   "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · AI music radio",
    "url": "https://www.youtube.com/watch?v=PnIoQwMJd4Q",
-   "thumb": "/assets/live/stream-now.webp?v=1798506009",
-   "id": "PnIoQwMJd4Q",
-   "note": "A real frame from the stream at 8:00 p.m. Eastern."
+   "thumb": "https://i.ytimg.com/vi/PnIoQwMJd4Q/hqdefault_live.jpg",
+   "id": "PnIoQwMJd4Q"
   },
   {
    "label": "Live: an AI agent playing",
