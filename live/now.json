@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T23:00:08-05:00",
- "updated_text": "Last updated December 28, 2026, 11:00 p.m. Eastern.",
+ "updated": "2026-12-28T23:30:08-05:00",
+ "updated_text": "Last updated December 28, 2026, 11:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Waves of Serenity (storybook ver.)”.",
+ "now": "On the main stream now: the music radio, playing “Whispering Pads”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -22,6 +22,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Night the Sky Lit Up and Telegraphs Threw Sparks",
+   "url": "https://www.youtube.com/shorts/KQmAx5UPEtY",
+   "thumb": "https://i.ytimg.com/vi/KQmAx5UPEtY/hqdefault.jpg",
+   "id": "KQmAx5UPEtY"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of a Pillared City Lost Beneath the Sands",
@@ -42,13 +49,6 @@
    "url": "https://www.youtube.com/shorts/J11djHaJD80",
    "thumb": "https://i.ytimg.com/vi/J11djHaJD80/hqdefault.jpg",
    "id": "J11djHaJD80"
-  },
-  {
-   "label": "Night Files",
-   "title": "The War of the Worlds Panic Was Smaller Than the Story",
-   "url": "https://www.youtube.com/shorts/GHcgJMeCgrE",
-   "thumb": "https://i.ytimg.com/vi/GHcgJMeCgrE/hqdefault.jpg",
-   "id": "GHcgJMeCgrE"
   }
  ],
  "workbench": [
@@ -70,7 +70,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/OoUXFOlmniY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/KQmAx5UPEtY/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
