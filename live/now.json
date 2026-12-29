@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T00:00:08-05:00",
- "updated_text": "Last updated December 29, 2026, 12:00 a.m. Eastern.",
+ "updated": "2026-12-29T00:30:08-05:00",
+ "updated_text": "Last updated December 29, 2026, 12:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Nightfall Harmonies (sneaky ver.)”.",
+ "now": "On the main stream now: the music radio, playing “Ten-Pull Prayer (Korean ver.)”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -22,6 +22,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Did Einstein Really Fail Math?",
+   "url": "https://www.youtube.com/shorts/TK34VYvDowU",
+   "thumb": "https://i.ytimg.com/vi/TK34VYvDowU/hqdefault.jpg",
+   "id": "TK34VYvDowU"
+  },
   {
    "label": "Night Files",
    "title": "The Night the Sky Lit Up and Telegraphs Threw Sparks",
@@ -42,13 +49,6 @@
    "url": "https://www.youtube.com/shorts/9iGlBXbs2ds",
    "thumb": "https://i.ytimg.com/vi/9iGlBXbs2ds/hqdefault.jpg",
    "id": "9iGlBXbs2ds"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of the Builders Who Worked in a Single Night",
-   "url": "https://www.youtube.com/shorts/J11djHaJD80",
-   "thumb": "https://i.ytimg.com/vi/J11djHaJD80/hqdefault.jpg",
-   "id": "J11djHaJD80"
   }
  ],
  "workbench": [
@@ -70,7 +70,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/KQmAx5UPEtY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/TK34VYvDowU/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
