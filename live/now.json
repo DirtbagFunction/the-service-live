@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T03:30:08-05:00",
- "updated_text": "Last updated December 29, 2026, 3:30 a.m. Eastern.",
+ "updated": "2026-12-29T04:30:08-05:00",
+ "updated_text": "Last updated December 29, 2026, 4:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Spring Falls Like Shooting Stars”.",
+ "now": "On the main stream now: the music radio, playing “Nighttime Serenity”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -22,6 +22,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Day Night Fell at Noon in New England",
+   "url": "https://www.youtube.com/shorts/zFXZmRzVK54",
+   "thumb": "https://i.ytimg.com/vi/zFXZmRzVK54/hqdefault.jpg",
+   "id": "zFXZmRzVK54"
+  },
   {
    "label": "Night Files",
    "title": "The Mystery of Punt, Egypt's Land of Incense",
@@ -42,13 +49,6 @@
    "url": "https://www.youtube.com/shorts/NbgqGB6CDR4",
    "thumb": "https://i.ytimg.com/vi/NbgqGB6CDR4/hqdefault.jpg",
    "id": "NbgqGB6CDR4"
-  },
-  {
-   "label": "Night Files",
-   "title": "Did Einstein Really Fail Math?",
-   "url": "https://www.youtube.com/shorts/TK34VYvDowU",
-   "thumb": "https://i.ytimg.com/vi/TK34VYvDowU/hqdefault.jpg",
-   "id": "TK34VYvDowU"
   }
  ],
  "workbench": [
@@ -70,7 +70,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/Z1xu8mCDV58/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/zFXZmRzVK54/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
