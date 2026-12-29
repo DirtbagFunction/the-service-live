@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T06:30:08-05:00",
- "updated_text": "Last updated December 29, 2026, 6:30 a.m. Eastern.",
+ "updated": "2026-12-29T07:30:09-05:00",
+ "updated_text": "Last updated December 29, 2026, 7:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Fantasy Tune”.",
+ "now": "On the main stream now: the music radio, playing “Spring Falls Like Shooting Stars”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,9 +16,9 @@
   {
    "label": "Live: an AI agent playing",
    "title": "야쿤AI plays 스피키 키우기 | an AI agent learning to play Speaki RPG (LIVE)",
-   "url": "https://www.youtube.com/watch?v=jMCkLn7ICoU",
-   "thumb": "https://i.ytimg.com/vi/jMCkLn7ICoU/hqdefault_live.jpg",
-   "id": "jMCkLn7ICoU"
+   "url": "https://www.youtube.com/watch?v=M-WMHwnuDlc",
+   "thumb": "https://i.ytimg.com/vi/M-WMHwnuDlc/hqdefault_live.jpg",
+   "id": "M-WMHwnuDlc"
   }
  ],
  "shorts": [
