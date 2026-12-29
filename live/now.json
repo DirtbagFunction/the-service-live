@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T20:00:09-05:00",
- "updated_text": "Last updated December 28, 2026, 8:00 p.m. Eastern.",
+ "updated": "2026-12-28T20:30:08-05:00",
+ "updated_text": "Last updated December 28, 2026, 8:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 535 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 538 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -25,6 +25,13 @@
  "shorts": [
   {
    "label": "Night Files",
+   "title": "The Legend of the Builders Who Worked in a Single Night",
+   "url": "https://www.youtube.com/shorts/J11djHaJD80",
+   "thumb": "https://i.ytimg.com/vi/J11djHaJD80/hqdefault.jpg",
+   "id": "J11djHaJD80"
+  },
+  {
+   "label": "Night Files",
    "title": "The War of the Worlds Panic Was Smaller Than the Story",
    "url": "https://www.youtube.com/shorts/GHcgJMeCgrE",
    "thumb": "https://i.ytimg.com/vi/GHcgJMeCgrE/hqdefault.jpg",
@@ -43,13 +50,6 @@
    "url": "https://www.youtube.com/shorts/IgMT_WpAUuQ",
    "thumb": "https://i.ytimg.com/vi/IgMT_WpAUuQ/hqdefault.jpg",
    "id": "IgMT_WpAUuQ"
-  },
-  {
-   "label": "Night Files",
-   "title": "Nature Built Its Own Nuclear Reactor in Gabon",
-   "url": "https://www.youtube.com/shorts/5BYx9bkY46E",
-   "thumb": "https://i.ytimg.com/vi/5BYx9bkY46E/hqdefault.jpg",
-   "id": "5BYx9bkY46E"
   }
  ],
  "workbench": [
@@ -71,7 +71,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/GHcgJMeCgrE/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/J11djHaJD80/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
