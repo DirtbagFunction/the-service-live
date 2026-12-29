@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T07:30:09-05:00",
- "updated_text": "Last updated December 29, 2026, 7:30 a.m. Eastern.",
+ "updated": "2026-12-29T11:30:09-05:00",
+ "updated_text": "Last updated December 29, 2026, 11:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Spring Falls Like Shooting Stars”.",
+ "now": "On the main stream now: the music radio, playing “Misty Noon (swing ver.)”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -22,6 +22,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Did Caligula Really Make His Horse a Consul?",
+   "url": "https://www.youtube.com/shorts/UyKPW_kNnAc",
+   "thumb": "https://i.ytimg.com/vi/UyKPW_kNnAc/hqdefault.jpg",
+   "id": "UyKPW_kNnAc"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of Pele and the Rocks That Get Mailed Home",
@@ -42,13 +49,6 @@
    "url": "https://www.youtube.com/shorts/zFXZmRzVK54",
    "thumb": "https://i.ytimg.com/vi/zFXZmRzVK54/hqdefault.jpg",
    "id": "zFXZmRzVK54"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery of Punt, Egypt's Land of Incense",
-   "url": "https://www.youtube.com/shorts/Z1xu8mCDV58",
-   "thumb": "https://i.ytimg.com/vi/Z1xu8mCDV58/hqdefault.jpg",
-   "id": "Z1xu8mCDV58"
   }
  ],
  "workbench": [
@@ -70,7 +70,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/TjBAryoTCyk/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/UyKPW_kNnAc/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
