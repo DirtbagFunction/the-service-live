@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T05:00:09-05:00",
- "updated_text": "Last updated December 30, 2026, 5:00 a.m. Eastern.",
+ "updated": "2026-12-30T05:30:09-05:00",
+ "updated_text": "Last updated December 30, 2026, 5:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 591 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 593 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Theory of a Viking Stone in Minnesota",
+   "url": "https://www.youtube.com/shorts/JWIvivpcO20",
+   "thumb": "https://i.ytimg.com/vi/JWIvivpcO20/hqdefault.jpg",
+   "id": "JWIvivpcO20"
+  },
   {
    "label": "Night Files",
    "title": "Nero Could Not Have Fiddled While Rome Burned",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/HrlHLgwCEO4",
    "thumb": "https://i.ytimg.com/vi/HrlHLgwCEO4/hqdefault.jpg",
    "id": "HrlHLgwCEO4"
-  },
-  {
-   "label": "Night Files",
-   "title": "Did Caligula Really Make His Horse a Consul?",
-   "url": "https://www.youtube.com/shorts/UyKPW_kNnAc",
-   "thumb": "https://i.ytimg.com/vi/UyKPW_kNnAc/hqdefault.jpg",
-   "id": "UyKPW_kNnAc"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/J2eTNbQ4amU/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/JWIvivpcO20/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
