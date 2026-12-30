@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T02:00:09-05:00",
- "updated_text": "Last updated December 30, 2026, 2:00 a.m. Eastern.",
+ "updated": "2026-12-30T03:30:09-05:00",
+ "updated_text": "Last updated December 30, 2026, 3:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 572 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 581 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Mystery of Genghis Khan's Hidden Grave",
+   "url": "https://www.youtube.com/shorts/K7LzgvBnT9s",
+   "thumb": "https://i.ytimg.com/vi/K7LzgvBnT9s/hqdefault.jpg",
+   "id": "K7LzgvBnT9s"
+  },
   {
    "label": "Night Files",
    "title": "The Theory That Centuries of History Never Happened",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/TjBAryoTCyk",
    "thumb": "https://i.ytimg.com/vi/TjBAryoTCyk/hqdefault.jpg",
    "id": "TjBAryoTCyk"
-  },
-  {
-   "label": "Night Files",
-   "title": "Can You See the Great Wall From the Moon?",
-   "url": "https://www.youtube.com/shorts/9GFHdbh6GL0",
-   "thumb": "https://i.ytimg.com/vi/9GFHdbh6GL0/hqdefault.jpg",
-   "id": "9GFHdbh6GL0"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/HrlHLgwCEO4/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/K7LzgvBnT9s/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
