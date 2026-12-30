@@ -1,20 +1,28 @@
 {
- "updated": "2026-12-29T21:30:09-05:00",
- "updated_text": "Last updated December 29, 2026, 9:30 p.m. Eastern.",
+ "updated": "2026-12-30T02:00:09-05:00",
+ "updated_text": "Last updated December 30, 2026, 2:00 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
- "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Nite Lights”.",
+ "mode": "game",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 572 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · AI music radio",
    "url": "https://www.youtube.com/watch?v=PnIoQwMJd4Q",
-   "thumb": "https://i.ytimg.com/vi/PnIoQwMJd4Q/hqdefault_live.jpg",
-   "id": "PnIoQwMJd4Q"
+   "thumb": "/assets/live/stream-now.webp?v=1798614009",
+   "id": "PnIoQwMJd4Q",
+   "note": "A real frame from the stream at 2:00 a.m. Eastern."
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Theory That Centuries of History Never Happened",
+   "url": "https://www.youtube.com/shorts/HrlHLgwCEO4",
+   "thumb": "https://i.ytimg.com/vi/HrlHLgwCEO4/hqdefault.jpg",
+   "id": "HrlHLgwCEO4"
+  },
   {
    "label": "Night Files",
    "title": "Did Caligula Really Make His Horse a Consul?",
@@ -35,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/9GFHdbh6GL0",
    "thumb": "https://i.ytimg.com/vi/9GFHdbh6GL0/hqdefault.jpg",
    "id": "9GFHdbh6GL0"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Day Night Fell at Noon in New England",
-   "url": "https://www.youtube.com/shorts/zFXZmRzVK54",
-   "thumb": "https://i.ytimg.com/vi/zFXZmRzVK54/hqdefault.jpg",
-   "id": "zFXZmRzVK54"
   }
  ],
  "workbench": [
@@ -63,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/UyKPW_kNnAc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/HrlHLgwCEO4/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
