@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T12:30:09-05:00",
- "updated_text": "Last updated December 30, 2026, 12:30 p.m. Eastern.",
+ "updated": "2026-12-30T13:30:09-05:00",
+ "updated_text": "Last updated December 30, 2026, 1:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Astral Light”.",
+ "now": "On the main stream now: the music radio, playing “Rhodes Reverie”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Mystery of the Vanished Amber Room",
+   "url": "https://www.youtube.com/shorts/pUxsz_QEkt8",
+   "thumb": "https://i.ytimg.com/vi/pUxsz_QEkt8/hqdefault.jpg",
+   "id": "pUxsz_QEkt8"
+  },
   {
    "label": "Night Files",
    "title": "The Sphinx Water Theory: Can Rain Reveal Age?",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/4CwYOc7mxKQ",
    "thumb": "https://i.ytimg.com/vi/4CwYOc7mxKQ/hqdefault.jpg",
    "id": "4CwYOc7mxKQ"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Island Trees That Bleed Red",
-   "url": "https://www.youtube.com/shorts/RV9f3sAbPbc",
-   "thumb": "https://i.ytimg.com/vi/RV9f3sAbPbc/hqdefault.jpg",
-   "id": "RV9f3sAbPbc"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/Vo9n25rVtdQ/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/pUxsz_QEkt8/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
