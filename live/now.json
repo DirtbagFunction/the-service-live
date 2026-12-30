@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T04:00:09-05:00",
- "updated_text": "Last updated December 30, 2026, 4:00 a.m. Eastern.",
+ "updated": "2026-12-30T04:30:09-05:00",
+ "updated_text": "Last updated December 30, 2026, 4:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 584 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 587 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Nero Could Not Have Fiddled While Rome Burned",
+   "url": "https://www.youtube.com/shorts/J2eTNbQ4amU",
+   "thumb": "https://i.ytimg.com/vi/J2eTNbQ4amU/hqdefault.jpg",
+   "id": "J2eTNbQ4amU"
+  },
   {
    "label": "Night Files",
    "title": "The Mystery of Genghis Khan's Hidden Grave",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/UyKPW_kNnAc",
    "thumb": "https://i.ytimg.com/vi/UyKPW_kNnAc/hqdefault.jpg",
    "id": "UyKPW_kNnAc"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of Pele and the Rocks That Get Mailed Home",
-   "url": "https://www.youtube.com/shorts/TjBAryoTCyk",
-   "thumb": "https://i.ytimg.com/vi/TjBAryoTCyk/hqdefault.jpg",
-   "id": "TjBAryoTCyk"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/K7LzgvBnT9s/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/J2eTNbQ4amU/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
