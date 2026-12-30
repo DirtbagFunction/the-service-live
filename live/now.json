@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T15:30:09-05:00",
- "updated_text": "Last updated December 30, 2026, 3:30 p.m. Eastern.",
+ "updated": "2026-12-30T16:30:08-05:00",
+ "updated_text": "Last updated December 30, 2026, 4:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Soft Serenity”.",
+ "now": "On the main stream now: the music radio, playing “Chill N Sip (swing ver.)”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Puma Punku: The Alien Stone Theory",
+   "url": "https://www.youtube.com/shorts/T4O4xGngg3A",
+   "thumb": "https://i.ytimg.com/vi/T4O4xGngg3A/hqdefault.jpg",
+   "id": "T4O4xGngg3A"
+  },
   {
    "label": "Night Files",
    "title": "The Tale of the Hodag Hoax",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/pUxsz_QEkt8",
    "thumb": "https://i.ytimg.com/vi/pUxsz_QEkt8/hqdefault.jpg",
    "id": "pUxsz_QEkt8"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Sphinx Water Theory: Can Rain Reveal Age?",
-   "url": "https://www.youtube.com/shorts/Vo9n25rVtdQ",
-   "thumb": "https://i.ytimg.com/vi/Vo9n25rVtdQ/hqdefault.jpg",
-   "id": "Vo9n25rVtdQ"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/KDT5qMjNATM/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/T4O4xGngg3A/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
