@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T02:30:08-05:00",
- "updated_text": "Last updated December 31, 2026, 2:30 a.m. Eastern.",
+ "updated": "2026-12-31T03:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 3:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 624 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 630 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Theory of Delhi's Rustless Iron Pillar",
+   "url": "https://www.youtube.com/shorts/v8EZ5thJIIs",
+   "thumb": "https://i.ytimg.com/vi/v8EZ5thJIIs/hqdefault.jpg",
+   "id": "v8EZ5thJIIs"
+  },
   {
    "label": "Night Files",
    "title": "The Yeti Legend Meets the DNA Files",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/gFpS_A6Cqxk",
    "thumb": "https://i.ytimg.com/vi/gFpS_A6Cqxk/hqdefault.jpg",
    "id": "gFpS_A6Cqxk"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Theory Behind the Giant Stones of Baalbek",
-   "url": "https://www.youtube.com/shorts/BPwZgQ-VkqY",
-   "thumb": "https://i.ytimg.com/vi/BPwZgQ-VkqY/hqdefault.jpg",
-   "id": "BPwZgQ-VkqY"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/K82YiIXGTe0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/v8EZ5thJIIs/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
