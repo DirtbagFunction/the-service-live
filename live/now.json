@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T16:30:08-05:00",
- "updated_text": "Last updated December 31, 2026, 4:30 p.m. Eastern.",
+ "updated": "2026-12-31T17:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 5:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Chibi Chimes”.",
+ "now": "On the main stream now: the music radio, playing “Dusty Echo”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Mystery of Japan's Missing Samurai Sword",
+   "url": "https://www.youtube.com/shorts/8IWrAcr3Mb0",
+   "thumb": "https://i.ytimg.com/vi/8IWrAcr3Mb0/hqdefault.jpg",
+   "id": "8IWrAcr3Mb0"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of Sumatra's Short, Upright Ape",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/ww1v0Nt4tuA",
    "thumb": "https://i.ytimg.com/vi/ww1v0Nt4tuA/hqdefault.jpg",
    "id": "ww1v0Nt4tuA"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery of King John's Treasure in the Mud",
-   "url": "https://www.youtube.com/shorts/b5zfeAV15KE",
-   "thumb": "https://i.ytimg.com/vi/b5zfeAV15KE/hqdefault.jpg",
-   "id": "b5zfeAV15KE"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/i342iQOkNoQ/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/8IWrAcr3Mb0/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
