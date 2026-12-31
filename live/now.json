@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T02:00:09-05:00",
- "updated_text": "Last updated December 31, 2026, 2:00 a.m. Eastern.",
+ "updated": "2026-12-31T02:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 2:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 621 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 624 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Yeti Legend Meets the DNA Files",
+   "url": "https://www.youtube.com/shorts/K82YiIXGTe0",
+   "thumb": "https://i.ytimg.com/vi/K82YiIXGTe0/hqdefault.jpg",
+   "id": "K82YiIXGTe0"
+  },
   {
    "label": "Night Files",
    "title": "The Lost Secret of Damascus Steel",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/BPwZgQ-VkqY",
    "thumb": "https://i.ytimg.com/vi/BPwZgQ-VkqY/hqdefault.jpg",
    "id": "BPwZgQ-VkqY"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of the Jersey Devil",
-   "url": "https://www.youtube.com/shorts/mAUlKCulaig",
-   "thumb": "https://i.ytimg.com/vi/mAUlKCulaig/hqdefault.jpg",
-   "id": "mAUlKCulaig"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/hnXNwve1YLc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/K82YiIXGTe0/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
