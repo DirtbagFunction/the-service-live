@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T06:30:08-05:00",
- "updated_text": "Last updated December 31, 2026, 6:30 a.m. Eastern.",
+ "updated": "2026-12-31T07:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 7:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Evening Melt (swing ver.)”.",
+ "now": "On the main stream now: the music radio, playing “Gentle Resonance”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Bigfoot Story and the Wooden Feet",
+   "url": "https://www.youtube.com/shorts/Y1B2_YKddrY",
+   "thumb": "https://i.ytimg.com/vi/Y1B2_YKddrY/hqdefault.jpg",
+   "id": "Y1B2_YKddrY"
+  },
   {
    "label": "Night Files",
    "title": "Who Really Burned the Library of Alexandria?",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/ZVyapyUqj2Q",
    "thumb": "https://i.ytimg.com/vi/ZVyapyUqj2Q/hqdefault.jpg",
    "id": "ZVyapyUqj2Q"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Theory of Delhi's Rustless Iron Pillar",
-   "url": "https://www.youtube.com/shorts/v8EZ5thJIIs",
-   "thumb": "https://i.ytimg.com/vi/v8EZ5thJIIs/hqdefault.jpg",
-   "id": "v8EZ5thJIIs"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/zhoFHJPusV0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Y1B2_YKddrY/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
