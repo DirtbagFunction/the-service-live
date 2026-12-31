@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T20:30:08-05:00",
- "updated_text": "Last updated December 30, 2026, 8:30 p.m. Eastern.",
+ "updated": "2026-12-30T21:30:08-05:00",
+ "updated_text": "Last updated December 30, 2026, 9:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Birdsong Bliss (storybook ver.)”.",
+ "now": "On the main stream now: the music radio, playing “Fantasy Frolic”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Space Rock Too Heavy to Move",
+   "url": "https://www.youtube.com/shorts/z8fKZ1PdEhU",
+   "thumb": "https://i.ytimg.com/vi/z8fKZ1PdEhU/hqdefault.jpg",
+   "id": "z8fKZ1PdEhU"
+  },
   {
    "label": "Night Files",
    "title": "Sacsayhuaman: The Theory of Impossible Walls",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/gQOuL-AhDeA",
    "thumb": "https://i.ytimg.com/vi/gQOuL-AhDeA/hqdefault.jpg",
    "id": "gQOuL-AhDeA"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery of China's Missing Jade Seal",
-   "url": "https://www.youtube.com/shorts/e5Sm7s_TfvA",
-   "thumb": "https://i.ytimg.com/vi/e5Sm7s_TfvA/hqdefault.jpg",
-   "id": "e5Sm7s_TfvA"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/OMElUf2qS3Q/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/z8fKZ1PdEhU/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
