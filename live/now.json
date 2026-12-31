@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T23:30:08-05:00",
- "updated_text": "Last updated December 30, 2026, 11:30 p.m. Eastern.",
+ "updated": "2026-12-31T00:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 12:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 605 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 612 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Fairy Circles of the Namib",
+   "url": "https://www.youtube.com/shorts/gFpS_A6Cqxk",
+   "thumb": "https://i.ytimg.com/vi/gFpS_A6Cqxk/hqdefault.jpg",
+   "id": "gFpS_A6Cqxk"
+  },
   {
    "label": "Night Files",
    "title": "The Theory Behind the Giant Stones of Baalbek",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/z8fKZ1PdEhU",
    "thumb": "https://i.ytimg.com/vi/z8fKZ1PdEhU/hqdefault.jpg",
    "id": "z8fKZ1PdEhU"
-  },
-  {
-   "label": "Night Files",
-   "title": "Sacsayhuaman: The Theory of Impossible Walls",
-   "url": "https://www.youtube.com/shorts/OMElUf2qS3Q",
-   "thumb": "https://i.ytimg.com/vi/OMElUf2qS3Q/hqdefault.jpg",
-   "id": "OMElUf2qS3Q"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/BPwZgQ-VkqY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/gFpS_A6Cqxk/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
