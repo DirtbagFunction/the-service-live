@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T08:30:08-05:00",
- "updated_text": "Last updated December 31, 2026, 8:30 a.m. Eastern.",
+ "updated": "2026-12-31T09:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 9:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Your Heart Is Showing”.",
+ "now": "On the main stream now: the music radio, playing “Gentle Melt”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Tiny Animal That Survived Space",
+   "url": "https://www.youtube.com/shorts/E9CFeRr8Ddo",
+   "thumb": "https://i.ytimg.com/vi/E9CFeRr8Ddo/hqdefault.jpg",
+   "id": "E9CFeRr8Ddo"
+  },
   {
    "label": "Night Files",
    "title": "The Mystery of the Stolen Irish Crown Jewels",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/zhoFHJPusV0",
    "thumb": "https://i.ytimg.com/vi/zhoFHJPusV0/hqdefault.jpg",
    "id": "zhoFHJPusV0"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Icy Finger That Grows Under Polar Seas",
-   "url": "https://www.youtube.com/shorts/JHeS7rKe6UA",
-   "thumb": "https://i.ytimg.com/vi/JHeS7rKe6UA/hqdefault.jpg",
-   "id": "JHeS7rKe6UA"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/q6aIksTz3lo/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/E9CFeRr8Ddo/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
