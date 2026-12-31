@@ -1,20 +1,28 @@
 {
- "updated": "2026-12-30T22:00:09-05:00",
- "updated_text": "Last updated December 30, 2026, 10:00 p.m. Eastern.",
+ "updated": "2026-12-30T22:30:09-05:00",
+ "updated_text": "Last updated December 30, 2026, 10:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 597 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 599 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
-   "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · AI music radio",
+   "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=PnIoQwMJd4Q",
-   "thumb": "https://i.ytimg.com/vi/PnIoQwMJd4Q/hqdefault_live.jpg",
-   "id": "PnIoQwMJd4Q"
+   "thumb": "/assets/live/stream-now.webp?v=1798687809",
+   "id": "PnIoQwMJd4Q",
+   "note": "A real frame from the stream at 10:30 p.m. Eastern."
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Legend of the Jersey Devil",
+   "url": "https://www.youtube.com/shorts/mAUlKCulaig",
+   "thumb": "https://i.ytimg.com/vi/mAUlKCulaig/hqdefault.jpg",
+   "id": "mAUlKCulaig"
+  },
   {
    "label": "Night Files",
    "title": "The Space Rock Too Heavy to Move",
@@ -35,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/UWUgaUxHnEw",
    "thumb": "https://i.ytimg.com/vi/UWUgaUxHnEw/hqdefault.jpg",
    "id": "UWUgaUxHnEw"
-  },
-  {
-   "label": "Night Files",
-   "title": "Are These Giant Beach Boulders Dragon Eggs?",
-   "url": "https://www.youtube.com/shorts/gQOuL-AhDeA",
-   "thumb": "https://i.ytimg.com/vi/gQOuL-AhDeA/hqdefault.jpg",
-   "id": "gQOuL-AhDeA"
   }
  ],
  "workbench": [
@@ -63,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/z8fKZ1PdEhU/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/mAUlKCulaig/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
