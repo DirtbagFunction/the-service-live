@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T03:30:08-05:00",
- "updated_text": "Last updated December 31, 2026, 3:30 a.m. Eastern.",
+ "updated": "2026-12-31T04:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 4:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 630 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 636 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Mystery of the Vanishing Florentine Diamond",
+   "url": "https://www.youtube.com/shorts/ZVyapyUqj2Q",
+   "thumb": "https://i.ytimg.com/vi/ZVyapyUqj2Q/hqdefault.jpg",
+   "id": "ZVyapyUqj2Q"
+  },
   {
    "label": "Night Files",
    "title": "The Theory of Delhi's Rustless Iron Pillar",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/hnXNwve1YLc",
    "thumb": "https://i.ytimg.com/vi/hnXNwve1YLc/hqdefault.jpg",
    "id": "hnXNwve1YLc"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Fairy Circles of the Namib",
-   "url": "https://www.youtube.com/shorts/gFpS_A6Cqxk",
-   "thumb": "https://i.ytimg.com/vi/gFpS_A6Cqxk/hqdefault.jpg",
-   "id": "gFpS_A6Cqxk"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/v8EZ5thJIIs/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ZVyapyUqj2Q/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
