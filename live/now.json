@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T04:30:08-05:00",
- "updated_text": "Last updated December 31, 2026, 4:30 a.m. Eastern.",
+ "updated": "2026-12-31T05:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 5:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 636 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 642 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Icy Finger That Grows Under Polar Seas",
+   "url": "https://www.youtube.com/shorts/JHeS7rKe6UA",
+   "thumb": "https://i.ytimg.com/vi/JHeS7rKe6UA/hqdefault.jpg",
+   "id": "JHeS7rKe6UA"
+  },
   {
    "label": "Night Files",
    "title": "The Mystery of the Vanishing Florentine Diamond",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/K82YiIXGTe0",
    "thumb": "https://i.ytimg.com/vi/K82YiIXGTe0/hqdefault.jpg",
    "id": "K82YiIXGTe0"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Lost Secret of Damascus Steel",
-   "url": "https://www.youtube.com/shorts/hnXNwve1YLc",
-   "thumb": "https://i.ytimg.com/vi/hnXNwve1YLc/hqdefault.jpg",
-   "id": "hnXNwve1YLc"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/ZVyapyUqj2Q/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/JHeS7rKe6UA/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
