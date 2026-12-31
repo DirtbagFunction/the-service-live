@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T00:30:08-05:00",
- "updated_text": "Last updated December 31, 2026, 12:30 a.m. Eastern.",
+ "updated": "2026-12-31T01:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 1:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 612 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 618 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Lost Secret of Damascus Steel",
+   "url": "https://www.youtube.com/shorts/hnXNwve1YLc",
+   "thumb": "https://i.ytimg.com/vi/hnXNwve1YLc/hqdefault.jpg",
+   "id": "hnXNwve1YLc"
+  },
   {
    "label": "Night Files",
    "title": "The Fairy Circles of the Namib",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/mAUlKCulaig",
    "thumb": "https://i.ytimg.com/vi/mAUlKCulaig/hqdefault.jpg",
    "id": "mAUlKCulaig"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Space Rock Too Heavy to Move",
-   "url": "https://www.youtube.com/shorts/z8fKZ1PdEhU",
-   "thumb": "https://i.ytimg.com/vi/z8fKZ1PdEhU/hqdefault.jpg",
-   "id": "z8fKZ1PdEhU"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/gFpS_A6Cqxk/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/hnXNwve1YLc/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
