@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T14:30:08-05:00",
- "updated_text": "Last updated December 31, 2026, 2:30 p.m. Eastern.",
+ "updated": "2026-12-31T15:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 3:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Washed Away (swing ver.)”.",
+ "now": "On the main stream now: the music radio, playing “Whispered Keys (storybook ver.)”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Ancient Steam Engine That Spun a Ball",
+   "url": "https://www.youtube.com/shorts/4qgh2_NabA0",
+   "thumb": "https://i.ytimg.com/vi/4qgh2_NabA0/hqdefault.jpg",
+   "id": "4qgh2_NabA0"
+  },
   {
    "label": "Night Files",
    "title": "The Jellyfish That Turns Young Again",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/w-XQ5I59jps",
    "thumb": "https://i.ytimg.com/vi/w-XQ5I59jps/hqdefault.jpg",
    "id": "w-XQ5I59jps"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of the Yowie, Australia's Wild Man",
-   "url": "https://www.youtube.com/shorts/0J5r_T90Ifc",
-   "thumb": "https://i.ytimg.com/vi/0J5r_T90Ifc/hqdefault.jpg",
-   "id": "0J5r_T90Ifc"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/ww1v0Nt4tuA/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/4qgh2_NabA0/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
