@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T07:30:08-05:00",
- "updated_text": "Last updated January 1, 2027, 7:30 a.m. Eastern.",
+ "updated": "2027-01-01T08:30:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 8:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Chill Twilight”.",
+ "now": "On the main stream now: the music radio, playing “Spring Falls Like Shooting Stars”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Claim of Machine-Made Balls in Ancient Rock",
+   "url": "https://www.youtube.com/shorts/CakU81j6ISc",
+   "thumb": "https://i.ytimg.com/vi/CakU81j6ISc/hqdefault.jpg",
+   "id": "CakU81j6ISc"
+  },
   {
    "label": "Night Files",
    "title": "Did Archimedes Really Burn a Fleet With Mirrors?",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/3jHqUNgPQtU",
    "thumb": "https://i.ytimg.com/vi/3jHqUNgPQtU/hqdefault.jpg",
    "id": "3jHqUNgPQtU"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Story of the Dropa Spaceship Discs",
-   "url": "https://www.youtube.com/shorts/tyfEW6NIRRw",
-   "thumb": "https://i.ytimg.com/vi/tyfEW6NIRRw/hqdefault.jpg",
-   "id": "tyfEW6NIRRw"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/DWCy9R6Y7QY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/CakU81j6ISc/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
