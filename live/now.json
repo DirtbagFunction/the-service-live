@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T20:30:08-05:00",
- "updated_text": "Last updated December 31, 2026, 8:30 p.m. Eastern.",
+ "updated": "2026-12-31T21:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 9:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “City Lights Echo”.",
+ "now": "On the main stream now: the music radio, playing “Snowflake Serenade”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Shrimp Whose Punch Makes Bubbles Flash",
+   "url": "https://www.youtube.com/shorts/bt50E8s6dGI",
+   "thumb": "https://i.ytimg.com/vi/bt50E8s6dGI/hqdefault.jpg",
+   "id": "bt50E8s6dGI"
+  },
   {
    "label": "Night Files",
    "title": "The Money Pit Mystery: What Lies Under Oak Island?",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/0KhY1AXuXrI",
    "thumb": "https://i.ytimg.com/vi/0KhY1AXuXrI/hqdefault.jpg",
    "id": "0KhY1AXuXrI"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery of Japan's Missing Samurai Sword",
-   "url": "https://www.youtube.com/shorts/8IWrAcr3Mb0",
-   "thumb": "https://i.ytimg.com/vi/8IWrAcr3Mb0/hqdefault.jpg",
-   "id": "8IWrAcr3Mb0"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/Ku4X7VE8nE0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/bt50E8s6dGI/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
