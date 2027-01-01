@@ -1,20 +1,27 @@
 {
- "updated": "2027-01-01T06:00:08-05:00",
- "updated_text": "Last updated January 1, 2027, 6:00 a.m. Eastern.",
+ "updated": "2027-01-01T06:30:08-05:00",
+ "updated_text": "Last updated January 1, 2027, 6:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Birdsong Serenade”.",
+ "now": "On the main stream now: the music radio, playing “Mellow Swings (storybook ver.)”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
-   "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
+   "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · AI music radio",
    "url": "https://www.youtube.com/watch?v=PnIoQwMJd4Q",
    "thumb": "https://i.ytimg.com/vi/PnIoQwMJd4Q/hqdefault_live.jpg",
    "id": "PnIoQwMJd4Q"
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Bird That Copies Chainsaws",
+   "url": "https://www.youtube.com/shorts/UGpg7_isZns",
+   "thumb": "https://i.ytimg.com/vi/UGpg7_isZns/hqdefault.jpg",
+   "id": "UGpg7_isZns"
+  },
   {
    "label": "Night Files",
    "title": "The Mystery of the Beale Treasure Code",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/WsfqFVC1uAc",
    "thumb": "https://i.ytimg.com/vi/WsfqFVC1uAc/hqdefault.jpg",
    "id": "WsfqFVC1uAc"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Elephant That Told the Time",
-   "url": "https://www.youtube.com/shorts/YOS7_UBb4ak",
-   "thumb": "https://i.ytimg.com/vi/YOS7_UBb4ak/hqdefault.jpg",
-   "id": "YOS7_UBb4ak"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/3jHqUNgPQtU/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/UGpg7_isZns/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
