@@ -1,18 +1,17 @@
 {
- "updated": "2027-01-01T05:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 5:30 a.m. Eastern.",
+ "updated": "2027-01-01T06:00:08-05:00",
+ "updated_text": "Last updated January 1, 2027, 6:00 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
- "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 690 of this playthrough.",
+ "mode": "radio",
+ "now": "On the main stream now: the music radio, playing “Birdsong Serenade”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=PnIoQwMJd4Q",
-   "thumb": "/assets/live/stream-now.webp?v=1798799409",
-   "id": "PnIoQwMJd4Q",
-   "note": "A real frame from the stream at 5:30 a.m. Eastern."
+   "thumb": "https://i.ytimg.com/vi/PnIoQwMJd4Q/hqdefault_live.jpg",
+   "id": "PnIoQwMJd4Q"
   }
  ],
  "shorts": [
