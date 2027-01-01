@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T16:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 4:30 p.m. Eastern.",
+ "updated": "2027-01-01T17:30:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 5:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Faded Melodies (storybook ver.)”.",
+ "now": "On the main stream now: the music radio, playing “Three More Nights”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Flatwoods Monster Story: Visitor or Owl?",
+   "url": "https://www.youtube.com/shorts/oPj8lNm1nEM",
+   "thumb": "https://i.ytimg.com/vi/oPj8lNm1nEM/hqdefault.jpg",
+   "id": "oPj8lNm1nEM"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of Champ, the Lake Champlain Beast",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/VAjNjdLEkz0",
    "thumb": "https://i.ytimg.com/vi/VAjNjdLEkz0/hqdefault.jpg",
    "id": "VAjNjdLEkz0"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Theory of the Men in Black",
-   "url": "https://www.youtube.com/shorts/R_V3KSe2KkQ",
-   "thumb": "https://i.ytimg.com/vi/R_V3KSe2KkQ/hqdefault.jpg",
-   "id": "R_V3KSe2KkQ"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/ZbfHRFVXWjA/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/oPj8lNm1nEM/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
