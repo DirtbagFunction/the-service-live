@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T03:30:08-05:00",
- "updated_text": "Last updated January 1, 2027, 3:30 a.m. Eastern.",
+ "updated": "2027-01-01T04:30:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 4:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 678 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 684 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Story of the Dropa Spaceship Discs",
+   "url": "https://www.youtube.com/shorts/tyfEW6NIRRw",
+   "thumb": "https://i.ytimg.com/vi/tyfEW6NIRRw/hqdefault.jpg",
+   "id": "tyfEW6NIRRw"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of Mongolia's Wild People",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/mkfZascwRMw",
    "thumb": "https://i.ytimg.com/vi/mkfZascwRMw/hqdefault.jpg",
    "id": "mkfZascwRMw"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of the Gold Mine Nobody Can Find",
-   "url": "https://www.youtube.com/shorts/tHMR2Lvqxb8",
-   "thumb": "https://i.ytimg.com/vi/tHMR2Lvqxb8/hqdefault.jpg",
-   "id": "tHMR2Lvqxb8"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/WsfqFVC1uAc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/tyfEW6NIRRw/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
