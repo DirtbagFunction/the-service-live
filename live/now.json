@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T17:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 5:30 p.m. Eastern.",
+ "updated": "2027-01-01T18:30:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 6:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Three More Nights”.",
+ "now": "On the main stream now: the music radio, playing “Dew Kissed Dusk”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Mystery of the Giant Nazca Drawings",
+   "url": "https://www.youtube.com/shorts/qIj1hBQdhiY",
+   "thumb": "https://i.ytimg.com/vi/qIj1hBQdhiY/hqdefault.jpg",
+   "id": "qIj1hBQdhiY"
+  },
   {
    "label": "Night Files",
    "title": "The Flatwoods Monster Story: Visitor or Owl?",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/wu9zHuTCAKk",
    "thumb": "https://i.ytimg.com/vi/wu9zHuTCAKk/hqdefault.jpg",
    "id": "wu9zHuTCAKk"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Fish That Came Back From the Dead",
-   "url": "https://www.youtube.com/shorts/VAjNjdLEkz0",
-   "thumb": "https://i.ytimg.com/vi/VAjNjdLEkz0/hqdefault.jpg",
-   "id": "VAjNjdLEkz0"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/oPj8lNm1nEM/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/qIj1hBQdhiY/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
