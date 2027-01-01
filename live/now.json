@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T02:30:08-05:00",
- "updated_text": "Last updated January 1, 2027, 2:30 a.m. Eastern.",
+ "updated": "2027-01-01T03:30:08-05:00",
+ "updated_text": "Last updated January 1, 2027, 3:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 672 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 678 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Legend of Mongolia's Wild People",
+   "url": "https://www.youtube.com/shorts/WsfqFVC1uAc",
+   "thumb": "https://i.ytimg.com/vi/WsfqFVC1uAc/hqdefault.jpg",
+   "id": "WsfqFVC1uAc"
+  },
   {
    "label": "Night Files",
    "title": "The Elephant That Told the Time",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/tHMR2Lvqxb8",
    "thumb": "https://i.ytimg.com/vi/tHMR2Lvqxb8/hqdefault.jpg",
    "id": "tHMR2Lvqxb8"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of the Hungry Little Cave People",
-   "url": "https://www.youtube.com/shorts/vO5iLrzZ8Ww",
-   "thumb": "https://i.ytimg.com/vi/vO5iLrzZ8Ww/hqdefault.jpg",
-   "id": "vO5iLrzZ8Ww"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/YOS7_UBb4ak/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/WsfqFVC1uAc/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
