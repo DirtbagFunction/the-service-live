@@ -1,21 +1,28 @@
 {
- "updated": "2027-01-01T04:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 4:30 a.m. Eastern.",
+ "updated": "2027-01-01T05:30:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 5:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 684 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 690 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=PnIoQwMJd4Q",
-   "thumb": "/assets/live/stream-now.webp?v=1798786809",
+   "thumb": "/assets/live/stream-now.webp?v=1798799409",
    "id": "PnIoQwMJd4Q",
-   "note": "A real frame from the stream at 2:00 a.m. Eastern."
+   "note": "A real frame from the stream at 5:30 a.m. Eastern."
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Mystery of the Beale Treasure Code",
+   "url": "https://www.youtube.com/shorts/3jHqUNgPQtU",
+   "thumb": "https://i.ytimg.com/vi/3jHqUNgPQtU/hqdefault.jpg",
+   "id": "3jHqUNgPQtU"
+  },
   {
    "label": "Night Files",
    "title": "The Story of the Dropa Spaceship Discs",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/YOS7_UBb4ak",
    "thumb": "https://i.ytimg.com/vi/YOS7_UBb4ak/hqdefault.jpg",
    "id": "YOS7_UBb4ak"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Beetle That Fires Boiling Spray",
-   "url": "https://www.youtube.com/shorts/mkfZascwRMw",
-   "thumb": "https://i.ytimg.com/vi/mkfZascwRMw/hqdefault.jpg",
-   "id": "mkfZascwRMw"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/tyfEW6NIRRw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/3jHqUNgPQtU/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
