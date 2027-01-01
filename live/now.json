@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T19:30:08-05:00",
- "updated_text": "Last updated December 31, 2026, 7:30 p.m. Eastern.",
+ "updated": "2026-12-31T20:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 8:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Year-End Roll Call”.",
+ "now": "On the main stream now: the music radio, playing “City Lights Echo”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Money Pit Mystery: What Lies Under Oak Island?",
+   "url": "https://www.youtube.com/shorts/Ku4X7VE8nE0",
+   "thumb": "https://i.ytimg.com/vi/Ku4X7VE8nE0/hqdefault.jpg",
+   "id": "Ku4X7VE8nE0"
+  },
   {
    "label": "Night Files",
    "title": "The Acambaro Figurines: A Dinosaur Theory in Clay?",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/8IWrAcr3Mb0",
    "thumb": "https://i.ytimg.com/vi/8IWrAcr3Mb0/hqdefault.jpg",
    "id": "8IWrAcr3Mb0"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Legend of Sumatra's Short, Upright Ape",
-   "url": "https://www.youtube.com/shorts/i342iQOkNoQ",
-   "thumb": "https://i.ytimg.com/vi/i342iQOkNoQ/hqdefault.jpg",
-   "id": "i342iQOkNoQ"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/Osfa5yniNic/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Ku4X7VE8nE0/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
