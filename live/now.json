@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T22:30:09-05:00",
- "updated_text": "Last updated December 31, 2026, 10:30 p.m. Eastern.",
+ "updated": "2026-12-31T23:30:08-05:00",
+ "updated_text": "Last updated December 31, 2026, 11:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 647 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 654 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Legend of the Hungry Little Cave People",
+   "url": "https://www.youtube.com/shorts/vO5iLrzZ8Ww",
+   "thumb": "https://i.ytimg.com/vi/vO5iLrzZ8Ww/hqdefault.jpg",
+   "id": "vO5iLrzZ8Ww"
+  },
   {
    "label": "Night Files",
    "title": "The Dragon Jar That Felt Distant Earthquakes",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/Ku4X7VE8nE0",
    "thumb": "https://i.ytimg.com/vi/Ku4X7VE8nE0/hqdefault.jpg",
    "id": "Ku4X7VE8nE0"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Acambaro Figurines: A Dinosaur Theory in Clay?",
-   "url": "https://www.youtube.com/shorts/Osfa5yniNic",
-   "thumb": "https://i.ytimg.com/vi/Osfa5yniNic/hqdefault.jpg",
-   "id": "Osfa5yniNic"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/ojem6D6Pb44/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/vO5iLrzZ8Ww/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
