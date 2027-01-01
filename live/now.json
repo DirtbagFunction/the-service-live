@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T14:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 2:30 p.m. Eastern.",
+ "updated": "2027-01-01T15:30:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 3:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Dreamy Dusk”.",
+ "now": "On the main stream now: the music radio, playing “Spring Falls Like Shooting Stars”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Leonardo's Robot Knight",
+   "url": "https://www.youtube.com/shorts/wu9zHuTCAKk",
+   "thumb": "https://i.ytimg.com/vi/wu9zHuTCAKk/hqdefault.jpg",
+   "id": "wu9zHuTCAKk"
+  },
   {
    "label": "Night Files",
    "title": "The Fish That Came Back From the Dead",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/970t5vMCtvc",
    "thumb": "https://i.ytimg.com/vi/970t5vMCtvc/hqdefault.jpg",
    "id": "970t5vMCtvc"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Colossus Never Straddled the Harbour",
-   "url": "https://www.youtube.com/shorts/jc8kJtdQosU",
-   "thumb": "https://i.ytimg.com/vi/jc8kJtdQosU/hqdefault.jpg",
-   "id": "jc8kJtdQosU"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/VAjNjdLEkz0/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/wu9zHuTCAKk/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
