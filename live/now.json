@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T10:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 10:30 a.m. Eastern.",
+ "updated": "2027-01-01T11:30:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 11:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Only One Cheek Game (Korean ver.)”.",
+ "now": "On the main stream now: the music radio, playing “Ring Ring, Don't Hang Up”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Colossus Never Straddled the Harbour",
+   "url": "https://www.youtube.com/shorts/jc8kJtdQosU",
+   "thumb": "https://i.ytimg.com/vi/jc8kJtdQosU/hqdefault.jpg",
+   "id": "jc8kJtdQosU"
+  },
   {
    "label": "Night Files",
    "title": "The Animal Scientists Thought Was Fake",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/CakU81j6ISc",
    "thumb": "https://i.ytimg.com/vi/CakU81j6ISc/hqdefault.jpg",
    "id": "CakU81j6ISc"
-  },
-  {
-   "label": "Night Files",
-   "title": "Did Archimedes Really Burn a Fleet With Mirrors?",
-   "url": "https://www.youtube.com/shorts/DWCy9R6Y7QY",
-   "thumb": "https://i.ytimg.com/vi/DWCy9R6Y7QY/hqdefault.jpg",
-   "id": "DWCy9R6Y7QY"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/mRh8dLc52ZM/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/jc8kJtdQosU/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
