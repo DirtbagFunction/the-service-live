@@ -1,20 +1,28 @@
 {
- "updated": "2026-12-31T22:00:09-05:00",
- "updated_text": "Last updated December 31, 2026, 10:00 p.m. Eastern.",
+ "updated": "2026-12-31T22:30:09-05:00",
+ "updated_text": "Last updated December 31, 2026, 10:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 645 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 647 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
-   "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · AI music radio",
+   "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · Clock Out, Yakoon!",
    "url": "https://www.youtube.com/watch?v=PnIoQwMJd4Q",
-   "thumb": "https://i.ytimg.com/vi/PnIoQwMJd4Q/hqdefault_live.jpg",
-   "id": "PnIoQwMJd4Q"
+   "thumb": "/assets/live/stream-now.webp?v=1798774209",
+   "id": "PnIoQwMJd4Q",
+   "note": "A real frame from the stream at 10:30 p.m. Eastern."
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Dragon Jar That Felt Distant Earthquakes",
+   "url": "https://www.youtube.com/shorts/ojem6D6Pb44",
+   "thumb": "https://i.ytimg.com/vi/ojem6D6Pb44/hqdefault.jpg",
+   "id": "ojem6D6Pb44"
+  },
   {
    "label": "Night Files",
    "title": "The Shrimp Whose Punch Makes Bubbles Flash",
@@ -35,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/Osfa5yniNic",
    "thumb": "https://i.ytimg.com/vi/Osfa5yniNic/hqdefault.jpg",
    "id": "Osfa5yniNic"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Frog That Freezes Solid and Hops Away",
-   "url": "https://www.youtube.com/shorts/0KhY1AXuXrI",
-   "thumb": "https://i.ytimg.com/vi/0KhY1AXuXrI/hqdefault.jpg",
-   "id": "0KhY1AXuXrI"
   }
  ],
  "workbench": [
@@ -63,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/bt50E8s6dGI/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/ojem6D6Pb44/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
