@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T00:30:08-05:00",
- "updated_text": "Last updated January 1, 2027, 12:30 a.m. Eastern.",
+ "updated": "2027-01-01T01:30:08-05:00",
+ "updated_text": "Last updated January 1, 2027, 1:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 660 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 666 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Beetle That Fires Boiling Spray",
+   "url": "https://www.youtube.com/shorts/mkfZascwRMw",
+   "thumb": "https://i.ytimg.com/vi/mkfZascwRMw/hqdefault.jpg",
+   "id": "mkfZascwRMw"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of the Gold Mine Nobody Can Find",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/ojem6D6Pb44",
    "thumb": "https://i.ytimg.com/vi/ojem6D6Pb44/hqdefault.jpg",
    "id": "ojem6D6Pb44"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Shrimp Whose Punch Makes Bubbles Flash",
-   "url": "https://www.youtube.com/shorts/bt50E8s6dGI",
-   "thumb": "https://i.ytimg.com/vi/bt50E8s6dGI/hqdefault.jpg",
-   "id": "bt50E8s6dGI"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/tHMR2Lvqxb8/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/mkfZascwRMw/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
