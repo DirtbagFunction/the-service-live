@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T12:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 12:30 p.m. Eastern.",
+ "updated": "2027-01-01T13:30:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 1:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Spring Falls Like Shooting Stars”.",
+ "now": "On the main stream now: the music radio, playing “Muted Memories”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Theory of the Men in Black",
+   "url": "https://www.youtube.com/shorts/R_V3KSe2KkQ",
+   "thumb": "https://i.ytimg.com/vi/R_V3KSe2KkQ/hqdefault.jpg",
+   "id": "R_V3KSe2KkQ"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of Ogopogo, the Lake Serpent",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/mRh8dLc52ZM",
    "thumb": "https://i.ytimg.com/vi/mRh8dLc52ZM/hqdefault.jpg",
    "id": "mRh8dLc52ZM"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mystery Note a Composer Left Unsolved",
-   "url": "https://www.youtube.com/shorts/D-AdxndTj2I",
-   "thumb": "https://i.ytimg.com/vi/D-AdxndTj2I/hqdefault.jpg",
-   "id": "D-AdxndTj2I"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/970t5vMCtvc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/R_V3KSe2KkQ/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
