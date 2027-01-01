@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T02:00:09-05:00",
- "updated_text": "Last updated January 1, 2027, 2:00 a.m. Eastern.",
+ "updated": "2027-01-01T02:30:08-05:00",
+ "updated_text": "Last updated January 1, 2027, 2:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "game",
- "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 669 of this playthrough.",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 672 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -16,6 +16,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Elephant That Told the Time",
+   "url": "https://www.youtube.com/shorts/YOS7_UBb4ak",
+   "thumb": "https://i.ytimg.com/vi/YOS7_UBb4ak/hqdefault.jpg",
+   "id": "YOS7_UBb4ak"
+  },
   {
    "label": "Night Files",
    "title": "The Beetle That Fires Boiling Spray",
@@ -36,13 +43,6 @@
    "url": "https://www.youtube.com/shorts/vO5iLrzZ8Ww",
    "thumb": "https://i.ytimg.com/vi/vO5iLrzZ8Ww/hqdefault.jpg",
    "id": "vO5iLrzZ8Ww"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Dragon Jar That Felt Distant Earthquakes",
-   "url": "https://www.youtube.com/shorts/ojem6D6Pb44",
-   "thumb": "https://i.ytimg.com/vi/ojem6D6Pb44/hqdefault.jpg",
-   "id": "ojem6D6Pb44"
   }
  ],
  "workbench": [
@@ -64,7 +64,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/mkfZascwRMw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/YOS7_UBb4ak/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
