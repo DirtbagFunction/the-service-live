@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T18:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 6:30 p.m. Eastern.",
+ "updated": "2027-01-01T19:30:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 7:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Dew Kissed Dusk”.",
+ "now": "On the main stream now: the music radio, playing “Rumours Come Alive”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Dinosaur-Age Family Tree Hiding in a Canyon",
+   "url": "https://www.youtube.com/shorts/BR_nwKq4oTQ",
+   "thumb": "https://i.ytimg.com/vi/BR_nwKq4oTQ/hqdefault.jpg",
+   "id": "BR_nwKq4oTQ"
+  },
   {
    "label": "Night Files",
    "title": "The Mystery of the Giant Nazca Drawings",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/ZbfHRFVXWjA",
    "thumb": "https://i.ytimg.com/vi/ZbfHRFVXWjA/hqdefault.jpg",
    "id": "ZbfHRFVXWjA"
-  },
-  {
-   "label": "Night Files",
-   "title": "Leonardo's Robot Knight",
-   "url": "https://www.youtube.com/shorts/wu9zHuTCAKk",
-   "thumb": "https://i.ytimg.com/vi/wu9zHuTCAKk/hqdefault.jpg",
-   "id": "wu9zHuTCAKk"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/qIj1hBQdhiY/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/BR_nwKq4oTQ/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
