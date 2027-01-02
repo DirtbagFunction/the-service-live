@@ -1,12 +1,19 @@
 {
- "updated": "2027-01-02T04:30:08-05:00",
- "updated_text": "Last updated January 2, 2027, 4:30 a.m. Eastern.",
+ "updated": "2027-01-02T05:30:08-05:00",
+ "updated_text": "Last updated January 2, 2027, 5:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "off",
  "now": "",
  "streams": [],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Legend of the Monster as Big as an Island",
+   "url": "https://www.youtube.com/shorts/RGJ-EWZ5LU8",
+   "thumb": "https://i.ytimg.com/vi/RGJ-EWZ5LU8/hqdefault.jpg",
+   "id": "RGJ-EWZ5LU8"
+  },
   {
    "label": "Night Files",
    "title": "The Doll From the 1770s That Can Still Write",
@@ -27,13 +34,6 @@
    "url": "https://www.youtube.com/shorts/5WkxZo3AXuc",
    "thumb": "https://i.ytimg.com/vi/5WkxZo3AXuc/hqdefault.jpg",
    "id": "5WkxZo3AXuc"
-  },
-  {
-   "label": "Night Files",
-   "title": "Loch Ness: The Legend and the Toy Submarine",
-   "url": "https://www.youtube.com/shorts/MsMQHLyZMAk",
-   "thumb": "https://i.ytimg.com/vi/MsMQHLyZMAk/hqdefault.jpg",
-   "id": "MsMQHLyZMAk"
   }
  ],
  "workbench": [
@@ -55,7 +55,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/Y7jNwxEUuMw/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/RGJ-EWZ5LU8/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
