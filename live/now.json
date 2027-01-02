@@ -1,17 +1,17 @@
 {
- "updated": "2027-01-01T21:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 9:30 p.m. Eastern.",
+ "updated": "2027-01-01T22:00:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 10:00 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
- "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Chibi Chimes”.",
+ "mode": "game",
+ "now": "On the main stream now: Clock Out, Yakoon! is playing itself, night 694 of this playthrough.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
    "title": "Yakoon's Night Shift 🦝 cozy games + music · live 24/7 · AI music radio",
-   "url": "https://www.youtube.com/watch?v=PnIoQwMJd4Q",
-   "thumb": "https://i.ytimg.com/vi/PnIoQwMJd4Q/hqdefault_live.jpg",
-   "id": "PnIoQwMJd4Q"
+   "url": "https://www.youtube.com/watch?v=vBmxZCB6jmY",
+   "thumb": "https://i.ytimg.com/vi/vBmxZCB6jmY/hqdefault_live.jpg",
+   "id": "vBmxZCB6jmY"
   }
  ],
  "shorts": [
