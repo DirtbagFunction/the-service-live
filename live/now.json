@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T20:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 8:30 p.m. Eastern.",
+ "updated": "2027-01-01T21:30:09-05:00",
+ "updated_text": "Last updated January 1, 2027, 9:30 p.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "radio",
- "now": "On the main stream now: the music radio, playing “Your Heart Is Showing”.",
+ "now": "On the main stream now: the music radio, playing “Chibi Chimes”.",
  "streams": [
   {
    "label": "Live: Yakoon's Night Shift",
@@ -15,6 +15,13 @@
   }
  ],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "Loch Ness: The Legend and the Toy Submarine",
+   "url": "https://www.youtube.com/shorts/MsMQHLyZMAk",
+   "thumb": "https://i.ytimg.com/vi/MsMQHLyZMAk/hqdefault.jpg",
+   "id": "MsMQHLyZMAk"
+  },
   {
    "label": "Night Files",
    "title": "The Mechanical Duck That Faked Its Dinner",
@@ -35,13 +42,6 @@
    "url": "https://www.youtube.com/shorts/qIj1hBQdhiY",
    "thumb": "https://i.ytimg.com/vi/qIj1hBQdhiY/hqdefault.jpg",
    "id": "qIj1hBQdhiY"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Flatwoods Monster Story: Visitor or Owl?",
-   "url": "https://www.youtube.com/shorts/oPj8lNm1nEM",
-   "thumb": "https://i.ytimg.com/vi/oPj8lNm1nEM/hqdefault.jpg",
-   "id": "oPj8lNm1nEM"
   }
  ],
  "workbench": [
@@ -63,7 +63,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/6-E5lEivRBc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/MsMQHLyZMAk/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
