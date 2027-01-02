@@ -1,12 +1,19 @@
 {
- "updated": "2027-01-01T22:30:09-05:00",
- "updated_text": "Last updated January 1, 2027, 10:30 p.m. Eastern.",
+ "updated": "2027-01-02T03:30:08-05:00",
+ "updated_text": "Last updated January 2, 2027, 3:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "off",
  "now": "",
  "streams": [],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Little Bell That Has Rung Since 1840",
+   "url": "https://www.youtube.com/shorts/MxGhrZiQ8sQ",
+   "thumb": "https://i.ytimg.com/vi/MxGhrZiQ8sQ/hqdefault.jpg",
+   "id": "MxGhrZiQ8sQ"
+  },
   {
    "label": "Night Files",
    "title": "The Story of the Hopkinsville Goblins",
@@ -27,13 +34,6 @@
    "url": "https://www.youtube.com/shorts/6-E5lEivRBc",
    "thumb": "https://i.ytimg.com/vi/6-E5lEivRBc/hqdefault.jpg",
    "id": "6-E5lEivRBc"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Dinosaur-Age Family Tree Hiding in a Canyon",
-   "url": "https://www.youtube.com/shorts/BR_nwKq4oTQ",
-   "thumb": "https://i.ytimg.com/vi/BR_nwKq4oTQ/hqdefault.jpg",
-   "id": "BR_nwKq4oTQ"
   }
  ],
  "workbench": [
@@ -55,7 +55,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/5WkxZo3AXuc/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/MxGhrZiQ8sQ/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
