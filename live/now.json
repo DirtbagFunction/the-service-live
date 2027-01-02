@@ -1,12 +1,19 @@
 {
- "updated": "2027-01-02T05:30:08-05:00",
- "updated_text": "Last updated January 2, 2027, 5:30 a.m. Eastern.",
+ "updated": "2027-01-02T06:30:08-05:00",
+ "updated_text": "Last updated January 2, 2027, 6:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "off",
  "now": "",
  "streams": [],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Story of the 1897 Airship Crash in Texas",
+   "url": "https://www.youtube.com/shorts/CN4Hbiht0V8",
+   "thumb": "https://i.ytimg.com/vi/CN4Hbiht0V8/hqdefault.jpg",
+   "id": "CN4Hbiht0V8"
+  },
   {
    "label": "Night Files",
    "title": "The Legend of the Monster as Big as an Island",
@@ -27,13 +34,6 @@
    "url": "https://www.youtube.com/shorts/MxGhrZiQ8sQ",
    "thumb": "https://i.ytimg.com/vi/MxGhrZiQ8sQ/hqdefault.jpg",
    "id": "MxGhrZiQ8sQ"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Story of the Hopkinsville Goblins",
-   "url": "https://www.youtube.com/shorts/5WkxZo3AXuc",
-   "thumb": "https://i.ytimg.com/vi/5WkxZo3AXuc/hqdefault.jpg",
-   "id": "5WkxZo3AXuc"
   }
  ],
  "workbench": [
@@ -55,7 +55,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/RGJ-EWZ5LU8/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/CN4Hbiht0V8/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
