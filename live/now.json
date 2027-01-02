@@ -1,12 +1,19 @@
 {
- "updated": "2027-01-02T03:30:08-05:00",
- "updated_text": "Last updated January 2, 2027, 3:30 a.m. Eastern.",
+ "updated": "2027-01-02T04:30:08-05:00",
+ "updated_text": "Last updated January 2, 2027, 4:30 a.m. Eastern.",
  "channel": "https://www.youtube.com/@NightshiftRacoon",
  "playlist": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ",
  "mode": "off",
  "now": "",
  "streams": [],
  "shorts": [
+  {
+   "label": "Night Files",
+   "title": "The Doll From the 1770s That Can Still Write",
+   "url": "https://www.youtube.com/shorts/Y7jNwxEUuMw",
+   "thumb": "https://i.ytimg.com/vi/Y7jNwxEUuMw/hqdefault.jpg",
+   "id": "Y7jNwxEUuMw"
+  },
   {
    "label": "Night Files",
    "title": "The Little Bell That Has Rung Since 1840",
@@ -27,13 +34,6 @@
    "url": "https://www.youtube.com/shorts/MsMQHLyZMAk",
    "thumb": "https://i.ytimg.com/vi/MsMQHLyZMAk/hqdefault.jpg",
    "id": "MsMQHLyZMAk"
-  },
-  {
-   "label": "Night Files",
-   "title": "The Mechanical Duck That Faked Its Dinner",
-   "url": "https://www.youtube.com/shorts/6-E5lEivRBc",
-   "thumb": "https://i.ytimg.com/vi/6-E5lEivRBc/hqdefault.jpg",
-   "id": "6-E5lEivRBc"
   }
  ],
  "workbench": [
@@ -55,7 +55,7 @@
    "label": "Every hour",
    "title": "Yakoon's Night Files",
    "note": "One-minute stories about weird history and old legends, told by Yakoon. Made with AI.",
-   "thumb": "https://i.ytimg.com/vi/MxGhrZiQ8sQ/hqdefault.jpg",
+   "thumb": "https://i.ytimg.com/vi/Y7jNwxEUuMw/hqdefault.jpg",
    "url": "https://www.youtube.com/playlist?list=PLAFJmOJAbESQ"
   },
   {
